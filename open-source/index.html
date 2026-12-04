@@ -105,6 +105,29 @@
       "author": {
         "@id": "https://ideatorlabs.github.io/#organization"
       }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Leadbell",
+      "description": "Lead capture and business alerts. Website lead capture with consent (wording version stored), a spam trap, rate limiting and first-touch source, plus one card per sign-up, lead or payment in Discord, Slack or any webhook.",
+      "codeRepository": "https://github.com/ideatorlabs/leadbell",
+      "programmingLanguage": "Python",
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "author": {
+        "@id": "https://ideatorlabs.github.io/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Answerable",
+      "description": "Search and AI-answer visibility. Evidence-first SEO, AEO and GEO checks: AI-crawler access in robots.txt, llms.txt, structured data and answer-first pages, with every finding sourced and dated; plus a draft linter, an AI-answer test log and a daily research routine. CLI, Python library and Agent Skill.",
+      "codeRepository": "https://github.com/ideatorlabs/answerable",
+      "url": "https://ideatorlabs.github.io/answerable/",
+      "programmingLanguage": "Python",
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "author": {
+        "@id": "https://ideatorlabs.github.io/#organization"
+      }
     }
   ]
 }
@@ -152,7 +175,7 @@
         <span class="sec-eyebrow">Open source</span>
         <h1 class="sec-title" style="max-width:24ch;">Open source, built to be used.</h1>
         <p class="sec-subtitle" style="max-width:720px;">
-          Code we use in our own products, published for anyone to use. CORTEX for building AI agents and the tools they call, plus five Python packages: WhatsApp messaging, POS and spreadsheet sync, personal message lines, exception alerts with server watch, and lead capture. Clone them, build on them, and send us issues and pull requests. We also publish <a href="#packages">four small Python packages</a>.
+          Code we use in our own products, published for anyone to use. CORTEX for building AI agents and the tools they call, plus six Python packages: WhatsApp messaging, POS and spreadsheet sync, personal message lines, exception alerts with server watch, lead capture, and search and AI-answer visibility. Clone them, build on them, and send us issues and pull requests.
         </p>
         <a href="https://github.com/ideatorlabs" target="_blank" rel="noopener" class="btn-hero-secondary">github.com/ideatorlabs &#8599;</a>
       </div>
@@ -247,7 +270,7 @@
         <div class="reveal" style="margin-bottom:28px;">
           <span class="sec-eyebrow">Python packages</span>
           <h2 class="section-heading">Small tools from our products, free to use</h2>
-          <p style="font-size:15px;color:var(--text-secondary);line-height:1.65;max-width:66ch;margin-top:8px;">Five plug-and-play Python packages taken from the software we build. Each has its own documentation, runs on Python 3.10 and newer, is tested on every change and is Apache-2.0 licensed.</p>
+          <p style="font-size:15px;color:var(--text-secondary);line-height:1.65;max-width:66ch;margin-top:8px;">Six plug-and-play Python packages from our own products and practice. Each has its own documentation, runs on Python 3.10 and newer, is tested on every change and is Apache-2.0 licensed.</p>
         </div>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px;">
 
@@ -346,6 +369,26 @@
             </div>
             <div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap;">
               <a href="https://github.com/ideatorlabs/leadbell" target="_blank" rel="noopener" class="arrow-link">GitHub &#8599;</a>
+            </div>
+          </article>
+
+          <article class="card reveal" id="answerable" style="padding:28px;">
+            <div style="display:flex;gap:16px;align-items:center;margin-bottom:14px;">
+              <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true" style="flex:none;"><rect width="56" height="56" rx="13" fill="#14161B"/><circle cx="24" cy="24" r="10" fill="none" stroke="#F59E0B" stroke-width="2.6"/><path d="M31.5 31.5 L40 40" fill="none" stroke="#F59E0B" stroke-width="2.6" stroke-linecap="round"/><path d="M19.5 24.3 L22.8 27.6 L28.6 21.2" fill="none" stroke="#F59E0B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <div>
+                <span class="sec-eyebrow" style="margin-bottom:4px;">Search and AI-answer visibility</span>
+                <h3 style="font-size:20px;font-weight:700;letter-spacing:-0.02em;margin:0;">
+                  <a href="https://ideatorlabs.github.io/answerable/" target="_blank" rel="noopener" style="color:var(--text-primary);">Answerable</a>
+                </h3>
+              </div>
+            </div>
+            <p style="font-size:14.5px;color:var(--text-secondary);line-height:1.65;margin-bottom:16px;">Check whether search engines and AI answer engines can read a website and quote it: which AI crawlers robots.txt lets in, llms.txt, structured data and answer-first pages. Every finding names its source and the date it was checked. It also lints drafts for unsourced numbers, logs what AI engines say about you each month and runs a daily research routine. Ships as a CLI, a Python library and an Agent Skill.</p>
+            <div style="background:#0F172A;border-radius:10px;padding:12px 16px;margin-bottom:18px;font-family:var(--font-mono);font-size:12.5px;color:#CBD5E1;overflow-x:auto;white-space:nowrap;">
+              <span style="color:#38BDF8;">$</span> pip install "answerable @ git+https://github.com/ideatorlabs/answerable"
+            </div>
+            <div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap;">
+              <a href="https://ideatorlabs.github.io/answerable/" target="_blank" rel="noopener" class="arrow-link">Documentation &#8599;</a>
+              <a href="https://github.com/ideatorlabs/answerable" target="_blank" rel="noopener" class="arrow-link">GitHub &#8599;</a>
             </div>
           </article>
 
