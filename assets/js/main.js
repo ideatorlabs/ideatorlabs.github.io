@@ -35,6 +35,7 @@
   const searchIndex = [
     // blog:start (written by scripts/build_blog.py)
     { title: "Blog", category: "Blog", url: "/blog/", desc: "Plain articles on AI, data, business intelligence and our sectors." },
+    { title: "Data engineering articles", category: "Blog", url: "/blog/data-engineering/", desc: "How business data moves, breaks and gets fixed: feeds, pipelines and the checks that keep reports honest." },
     { title: "Innovation articles", category: "Blog", url: "/blog/innovation/", desc: "Picking, testing and shipping new tools without a big IT project, and knowing when not to." },
     { title: "QSR and caf\u00e9 chains articles", category: "Blog", url: "/blog/qsr-chains/", desc: "Running many outlets on the same numbers: stock variance, cash, audits and licences, outlet by outlet." },
     { title: "CA and accounting firms articles", category: "Blog", url: "/blog/ca-firms/", desc: "Where accounting practices lose hours to matching, re-typing and chasing, and how to win them back." },
@@ -52,6 +53,7 @@
     { title: "Your D2C brand\u2019s real problem isn\u2019t ads, it\u2019s true margin per order", category: "Blog", url: "/blog/d2c-true-margin-per-order.html", desc: "Before you change the ads, find out what each order really leaves you with." },
     { title: "Why furniture showrooms lose walk-in buyers, and how to follow up", category: "Blog", url: "/blog/furnitrail/furniture-showroom-walk-in-follow-up.html", desc: "What to capture at the door, what to send, and when." },
     { title: "How to tell if a new tool will pay off in your business", category: "Blog", url: "/blog/evaluate-technology-for-your-business.html", desc: "A simple way to judge a tool against how things work today." },
+    { title: "When a data feed breaks, your reports go quietly wrong", category: "Blog", url: "/blog/when-a-data-feed-breaks.html", desc: "Simple checks that catch a broken feed before anyone decides on bad numbers." },
     { title: "Why clinics lose follow-ups, balances and claims, and how to keep each one moving", category: "Blog", url: "/blog/carecadence/clinic-follow-ups-balances-claims.html", desc: "Give every recall, balance and claim an owner, a due date and proof, until a visit, payment or settlement closes it." },
     { title: "How credit teams spot edited bank statements before sanction", category: "Blog", url: "/blog/cashtrail/spot-edited-bank-statements-before-sanction.html", desc: "The checks that catch an edited statement, and the notes and sign-off that prove you ran them." },
     { title: "Why salons lose regular clients and money on packages and commission, and how to stop it", category: "Blog", url: "/blog/chairside/salon-packages-due-back-commission.html", desc: "Three leaks in one salon: clients who drift away, package uses nobody can prove, and commission argued at month-end." },
