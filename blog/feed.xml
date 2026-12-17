@@ -4,8 +4,17 @@
   <link href="https://ideatorlabs.github.io/blog/"/>
   <link rel="self" href="https://ideatorlabs.github.io/blog/feed.xml"/>
   <id>https://ideatorlabs.github.io/blog/</id>
-  <updated>2026-12-15T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
   <author><name>Ideator Labs</name></author>
+  <entry>
+    <title>Spreadsheet or software for CA firm due dates? The options compared</title>
+    <link href="https://ideatorlabs.github.io/blog/ca-firm-due-dates-spreadsheet-vs-software.html"/>
+    <id>https://ideatorlabs.github.io/blog/ca-firm-due-dates-spreadsheet-vs-software.html</id>
+    <published>2026-12-17T00:00:00Z</published>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>What a shared sheet, an Excel tracker and four practice tools say they do for GST, TDS and ROC dates, with prices from their own pages.</summary>
+    <category term="CA and accounting firms"/>
+  </entry>
   <entry>
     <title>When a data feed breaks, your reports go quietly wrong</title>
     <link href="https://ideatorlabs.github.io/blog/when-a-data-feed-breaks.html"/>

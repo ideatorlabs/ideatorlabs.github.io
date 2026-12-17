@@ -63,6 +63,7 @@
     { title: "Find the SKUs, ads and COD pincodes that lose money", category: "Blog", url: "/blog/profora/find-loss-making-skus-campaigns-cod-pincodes.html", desc: "Where a D2C brand loses money after returns, RTO, shipping and fees, and what to do about each." },
     { title: "Cut machine downtime and late deliveries", category: "Blog", url: "/blog/taktline/measure-machine-downtime-late-deliveries.html", desc: "What to log on the floor, what to review each week and what it costs, for plants that keep their books in Tally." },
     { title: "What is stock variance in a restaurant, and how do you work it out?", category: "Blog", url: "/blog/what-is-stock-variance-in-a-restaurant.html", desc: "The formula, a worked example, what causes the gap and how big is too big." },
+    { title: "Spreadsheet or software for CA firm due dates? The options compared", category: "Blog", url: "/blog/ca-firm-due-dates-spreadsheet-vs-software.html", desc: "What a shared sheet, an Excel tracker and four practice tools say they do for GST, TDS and ROC dates, with prices from their own pages." },
     // blog:end
     { title: "Ideator Labs home", category: "Home", url: "/", desc: "A studio for AI and data advisory, innovation and business intelligence." },
     { title: "How we work", category: "Home", url: "/#approach", desc: "Research, then a small working prototype, then a product for that sector." },

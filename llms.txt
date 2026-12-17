@@ -57,6 +57,7 @@ Sectors we work in today, with the product made for each: retail (FurniTrail), m
 - [Find the SKUs, ads and COD pincodes that lose money](https://ideatorlabs.github.io/blog/profora/find-loss-making-skus-campaigns-cod-pincodes.html): Where a D2C brand loses money after returns, RTO, shipping and fees, and what to do about each.
 - [Cut machine downtime and late deliveries](https://ideatorlabs.github.io/blog/taktline/measure-machine-downtime-late-deliveries.html): What to log on the floor, what to review each week and what it costs, for plants that keep their books in Tally.
 - [What is stock variance in a restaurant, and how do you work it out?](https://ideatorlabs.github.io/blog/what-is-stock-variance-in-a-restaurant.html): The formula, a worked example, what causes the gap and how big is too big.
+- [Spreadsheet or software for CA firm due dates? The options compared](https://ideatorlabs.github.io/blog/ca-firm-due-dates-spreadsheet-vs-software.html): What a shared sheet, an Excel tracker and four practice tools say they do for GST, TDS and ROC dates, with prices from their own pages.
 
 ## Company
 
