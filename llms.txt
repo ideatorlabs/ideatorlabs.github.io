@@ -2,7 +2,7 @@
 
 > Ideator Labs is a studio at the intersection of AI and data advisory, innovation and business intelligence: we help businesses use AI and data to decide better, and build the tools and products that make it happen.
 
-Sectors we work in today, with the product made for each: retail (FurniTrail), multi-location restaurant, salon and retail chains (Plumbline), salons and spas (Chairside), B2B companies and agencies (PollenRev), accounting and CA firms (Docketbox), D2C brands (Profora), clinics and healthcare practices (CareCadence), finance and lending (Cashtrail), manufacturing (Taktline), and logistics and supply chain (FreightProof); advisory in every sector. More sectors follow as each product is ready.
+Sectors we work in today, with the product made for each: retail (FurniTrail), QSR and café chains (Plumbline), salons and spas (Chairside), B2B companies and agencies (PollenRev), accounting and CA firms (Docketbox), D2C brands (Profora), clinics and healthcare practices (CareCadence), finance and lending (Cashtrail), manufacturing (Taktline), and logistics and supply chain (FreightProof); advisory in every sector. More sectors follow as each product is ready.
 
 ## Products
 
@@ -31,6 +31,7 @@ Sectors we work in today, with the product made for each: retail (FurniTrail), m
 - [How we write](https://ideatorlabs.github.io/blog/how-we-write/): How articles are researched, checked and corrected.
 - [Data engineering](https://ideatorlabs.github.io/blog/data-engineering/): How business data moves, breaks and gets fixed: feeds, pipelines and the checks that keep reports honest.
 - [Innovation](https://ideatorlabs.github.io/blog/innovation/): Picking, testing and shipping new tools without a big IT project, and knowing when not to.
+- [Advisory](https://ideatorlabs.github.io/blog/advisory/): How a fixed-fee diagnostic works, what it looks at, and how firms decide what to fix first.
 - [QSR and café chains](https://ideatorlabs.github.io/blog/qsr-chains/): Running many outlets on the same numbers: stock variance, cash, audits and licences, outlet by outlet.
 - [CA and accounting firms](https://ideatorlabs.github.io/blog/ca-firms/): Where accounting practices lose hours to matching, re-typing and chasing, and how to win them back.
 - [D2C brands](https://ideatorlabs.github.io/blog/d2c/): The real margin on each order, after returns, shipping, fees and ads.
@@ -58,6 +59,7 @@ Sectors we work in today, with the product made for each: retail (FurniTrail), m
 - [Cut machine downtime and late deliveries](https://ideatorlabs.github.io/blog/taktline/measure-machine-downtime-late-deliveries.html): What to log on the floor, what to review each week and what it costs, for plants that keep their books in Tally.
 - [What is stock variance in a restaurant, and how do you work it out?](https://ideatorlabs.github.io/blog/what-is-stock-variance-in-a-restaurant.html): The formula, a worked example, what causes the gap and how big is too big.
 - [Spreadsheet or software for CA firm due dates? The options compared](https://ideatorlabs.github.io/blog/ca-firm-due-dates-spreadsheet-vs-software.html): What a shared sheet, an Excel tracker and four practice tools say they do for GST, TDS and ROC dates, with prices from their own pages.
+- [What is an AI readiness diagnostic, and does a small firm need one?](https://ideatorlabs.github.io/blog/what-is-an-ai-readiness-diagnostic.html): What it looks at, what you should get at the end, and when you can skip it.
 
 ## Company
 

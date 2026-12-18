@@ -37,6 +37,7 @@
     { title: "Blog", category: "Blog", url: "/blog/", desc: "Plain articles on AI, data, business intelligence and our sectors." },
     { title: "Data engineering articles", category: "Blog", url: "/blog/data-engineering/", desc: "How business data moves, breaks and gets fixed: feeds, pipelines and the checks that keep reports honest." },
     { title: "Innovation articles", category: "Blog", url: "/blog/innovation/", desc: "Picking, testing and shipping new tools without a big IT project, and knowing when not to." },
+    { title: "Advisory articles", category: "Blog", url: "/blog/advisory/", desc: "How a fixed-fee diagnostic works, what it looks at, and how firms decide what to fix first." },
     { title: "QSR and caf\u00e9 chains articles", category: "Blog", url: "/blog/qsr-chains/", desc: "Running many outlets on the same numbers: stock variance, cash, audits and licences, outlet by outlet." },
     { title: "CA and accounting firms articles", category: "Blog", url: "/blog/ca-firms/", desc: "Where accounting practices lose hours to matching, re-typing and chasing, and how to win them back." },
     { title: "D2C brands articles", category: "Blog", url: "/blog/d2c/", desc: "The real margin on each order, after returns, shipping, fees and ads." },
@@ -64,6 +65,7 @@
     { title: "Cut machine downtime and late deliveries", category: "Blog", url: "/blog/taktline/measure-machine-downtime-late-deliveries.html", desc: "What to log on the floor, what to review each week and what it costs, for plants that keep their books in Tally." },
     { title: "What is stock variance in a restaurant, and how do you work it out?", category: "Blog", url: "/blog/what-is-stock-variance-in-a-restaurant.html", desc: "The formula, a worked example, what causes the gap and how big is too big." },
     { title: "Spreadsheet or software for CA firm due dates? The options compared", category: "Blog", url: "/blog/ca-firm-due-dates-spreadsheet-vs-software.html", desc: "What a shared sheet, an Excel tracker and four practice tools say they do for GST, TDS and ROC dates, with prices from their own pages." },
+    { title: "What is an AI readiness diagnostic, and does a small firm need one?", category: "Blog", url: "/blog/what-is-an-ai-readiness-diagnostic.html", desc: "What it looks at, what you should get at the end, and when you can skip it." },
     // blog:end
     { title: "Ideator Labs home", category: "Home", url: "/", desc: "A studio for AI and data advisory, innovation and business intelligence." },
     { title: "How we work", category: "Home", url: "/#approach", desc: "Research, then a small working prototype, then a product for that sector." },
