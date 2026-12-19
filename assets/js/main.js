@@ -42,6 +42,7 @@
     { title: "CA and accounting firms articles", category: "Blog", url: "/blog/ca-firms/", desc: "Where accounting practices lose hours to matching, re-typing and chasing, and how to win them back." },
     { title: "D2C brands articles", category: "Blog", url: "/blog/d2c/", desc: "The real margin on each order, after returns, shipping, fees and ads." },
     { title: "FurniTrail articles", category: "Blog", url: "/blog/furnitrail/", desc: "For furniture showroom owners: turning walk-in visitors into buyers with timely, personal follow-up." },
+    { title: "PollenRev articles", category: "Blog", url: "/blog/pollenrev/", desc: "For small sales teams: finding the right leads, writing the first message and keeping every deal moving." },
     { title: "Plumbline articles", category: "Blog", url: "/blog/plumbline/", desc: "For QSR and caf\u00e9 chain operators: audits, stock variance, cash and supply across every outlet, each issue closed with proof." },
     { title: "Chairside articles", category: "Blog", url: "/blog/chairside/", desc: "For salon and spa owners: packages, regular clients coming back on time, and commission everyone trusts." },
     { title: "Docketbox articles", category: "Blog", url: "/blog/docketbox/", desc: "For CA firms: every client deadline, paper and approval tracked until the return is filed." },
@@ -66,6 +67,7 @@
     { title: "What is stock variance in a restaurant, and how do you work it out?", category: "Blog", url: "/blog/what-is-stock-variance-in-a-restaurant.html", desc: "The formula, a worked example, what causes the gap and how big is too big." },
     { title: "Spreadsheet or software for CA firm due dates? The options compared", category: "Blog", url: "/blog/ca-firm-due-dates-spreadsheet-vs-software.html", desc: "What a shared sheet, an Excel tracker and four practice tools say they do for GST, TDS and ROC dates, with prices from their own pages." },
     { title: "What is an AI readiness diagnostic, and does a small firm need one?", category: "Blog", url: "/blog/what-is-an-ai-readiness-diagnostic.html", desc: "What it looks at, what you should get at the end, and when you can skip it." },
+    { title: "How small businesses find, score and follow up B2B leads", category: "Blog", url: "/blog/pollenrev/find-score-follow-up-b2b-leads.html", desc: "Where leads come from, who to contact first, the outreach rules and follow-ups." },
     // blog:end
     { title: "Ideator Labs home", category: "Home", url: "/", desc: "A studio for AI and data advisory, innovation and business intelligence." },
     { title: "How we work", category: "Home", url: "/#approach", desc: "Research, then a small working prototype, then a product for that sector." },

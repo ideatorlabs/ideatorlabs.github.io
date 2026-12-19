@@ -36,6 +36,7 @@ Sectors we work in today, with the product made for each: retail (FurniTrail), Q
 - [CA and accounting firms](https://ideatorlabs.github.io/blog/ca-firms/): Where accounting practices lose hours to matching, re-typing and chasing, and how to win them back.
 - [D2C brands](https://ideatorlabs.github.io/blog/d2c/): The real margin on each order, after returns, shipping, fees and ads.
 - [FurniTrail](https://ideatorlabs.github.io/blog/furnitrail/): For furniture showroom owners: turning walk-in visitors into buyers with timely, personal follow-up.
+- [PollenRev](https://ideatorlabs.github.io/blog/pollenrev/): For small sales teams: finding the right leads, writing the first message and keeping every deal moving.
 - [Plumbline](https://ideatorlabs.github.io/blog/plumbline/): For QSR and café chain operators: audits, stock variance, cash and supply across every outlet, each issue closed with proof.
 - [Chairside](https://ideatorlabs.github.io/blog/chairside/): For salon and spa owners: packages, regular clients coming back on time, and commission everyone trusts.
 - [Docketbox](https://ideatorlabs.github.io/blog/docketbox/): For CA firms: every client deadline, paper and approval tracked until the return is filed.
@@ -60,6 +61,7 @@ Sectors we work in today, with the product made for each: retail (FurniTrail), Q
 - [What is stock variance in a restaurant, and how do you work it out?](https://ideatorlabs.github.io/blog/what-is-stock-variance-in-a-restaurant.html): The formula, a worked example, what causes the gap and how big is too big.
 - [Spreadsheet or software for CA firm due dates? The options compared](https://ideatorlabs.github.io/blog/ca-firm-due-dates-spreadsheet-vs-software.html): What a shared sheet, an Excel tracker and four practice tools say they do for GST, TDS and ROC dates, with prices from their own pages.
 - [What is an AI readiness diagnostic, and does a small firm need one?](https://ideatorlabs.github.io/blog/what-is-an-ai-readiness-diagnostic.html): What it looks at, what you should get at the end, and when you can skip it.
+- [How small businesses find, score and follow up B2B leads](https://ideatorlabs.github.io/blog/pollenrev/find-score-follow-up-b2b-leads.html): Where leads come from, who to contact first, the outreach rules and follow-ups.
 
 ## Company
 
