@@ -5,6 +5,7 @@
 - Sector: B2B companies and agencies
 - Made by: Ideator Labs, a studio for AI and data advisory, innovation and business intelligence (https://ideatorlabs.github.io/)
 - Page: https://ideatorlabs.github.io/products/pollenrev/
+- Articles: https://ideatorlabs.github.io/blog/pollenrev/
 - Demo: https://ideatorlabs.github.io/contact/?topic=pollenrev
 
 ## Around the product

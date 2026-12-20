@@ -14,7 +14,7 @@
   <meta property="og:url" content="https://ideatorlabs.github.io/blog/d2c-true-margin-per-order.html">
   <meta property="og:image" content="https://ideatorlabs.github.io/og-image.png">
   <meta property="article:published_time" content="2026-07-27">
-  <meta property="article:modified_time" content="2026-11-17">
+  <meta property="article:modified_time" content="2026-12-20">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Your D2C brand's real problem isn't ads, it's true margin per order">
   <meta name="twitter:description" content="Many D2C brands can't see what each order earns after product, shipping, fees, returns and ads. How to work out true margin per order before you scale.">
@@ -34,7 +34,7 @@
       "description": "Many D2C brands can't see what each order earns after product, shipping, fees, returns and ads. How to work out true margin per order before you scale.",
       "image": "https://ideatorlabs.github.io/og-image.png",
       "datePublished": "2026-07-27",
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-20",
       "author": {
         "@type": "Organization",
         "@id": "https://ideatorlabs.github.io/#organization",
@@ -78,6 +78,35 @@
           "position": 4,
           "name": "Your D2C brand’s real problem isn’t ads, it’s true margin per order",
           "item": "https://ideatorlabs.github.io/blog/d2c-true-margin-per-order.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is true margin per order for a D2C brand?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is what one order leaves you with after every cost that order caused: product cost, packing, shipping, the payment gateway fee, the ad spend it took to win the order, and an allowance for returns and RTO. Work it out on what the customer paid after discounts, before GST."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why don't the sales in Meta and Google Ads add up to my store's orders?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each platform credits sales using only the ad interactions it records and its own attribution rules, so one order can be claimed by more than one platform. Google Ads, for example, uses data-driven attribution as the default for most conversion actions. Use your store's orders as the one count and check ad spend against them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should returns and RTO go into the margin sum?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Use your own return and RTO history to set an allowance per order. The Consumer Protection (E-Commerce) Rules, 2020 also stop an online seller from refusing a refund for goods that are defective or not as advertised, so some returns are a cost you can't avoid, only reduce."
+          }
         }
       ]
     }
@@ -226,10 +255,10 @@
           </nav>
         <div class="article-meta">
           <span class="badge-pill badge-proto">D2C brands</span>
-          <span class="article-meta-text">Published <time datetime="2026-07-27">27 Jul 2026</time> &middot; Updated <time datetime="2026-11-17">17 Nov 2026</time> &middot; 4 min read</span>
+          <span class="article-meta-text">Published <time datetime="2026-07-27">27 Jul 2026</time> &middot; Updated <time datetime="2026-12-20">20 Dec 2026</time> &middot; 8 min read</span>
         </div>
         <h1 class="sec-title" style="font-size:clamp(30px, 4.2vw, 44px);line-height:1.18;">
-          Your D2C brand&rsquo;s real problem isn&rsquo;t ads &mdash; it&rsquo;s true margin per order
+          Your D2C brand&rsquo;s real problem isn&rsquo;t ads, it&rsquo;s true margin per order
         </h1>
         <p class="sec-subtitle" style="font-size:18px;margin-bottom:0;">
           Before you change the ads, find out what each order really leaves you with.
@@ -237,72 +266,101 @@
       </div>
       <!-- cover:start (written by scripts/build_blog.py) -->
       <figure class="post-cover" data-cluster="d2c"><img src="/assets/images/blog/d2c-true-margin-per-order.svg" alt="" width="1200" height="630" fetchpriority="high"></figure>
-      <nav class="post-toc" aria-label="In this article"><span class="post-toc-title">In this article</span><ol><li><a href="#why-margin-per-order-is-hard-to-see">Why margin per order is hard to see</a></li><li><a href="#how-to-work-out-true-margin-per-order">How to work out true margin per order</a></li><li><a href="#what-one-data-layer-does">What one data layer does</a></li><li><a href="#how-to-start">How to start</a></li><li><a href="#how-we-can-help">How we can help</a></li></ol></nav>
+      <nav class="post-toc" aria-label="In this article"><span class="post-toc-title">In this article</span><ol><li><a href="#in-short">In short</a></li><li><a href="#why-margin-per-order-is-hard-to-see">Why can’t I see what each order earns?</a></li><li><a href="#how-to-work-out-true-margin-per-order">How do I work out true margin per order?</a></li><li><a href="#why-ad-dashboards-dont-add-up">Why don’t my ad dashboards add up to my orders?</a></li><li><a href="#returns-and-rto">How should returns and RTO go into the sum?</a></li><li><a href="#marketplace-orders">What changes for orders on marketplaces?</a></li><li><a href="#spreadsheet-enough">When is a spreadsheet enough?</a></li><li><a href="#how-to-start">How do I start?</a></li><li><a href="#questions-owners-ask">Questions owners ask</a></li></ol></nav>
       <!-- cover:end -->
       <div class="article-content reveal reveal-up delay-1">
         <p>For many D2C brands, the thing holding growth back is not the ads. It is not knowing how much each order really earns once product cost, packing, shipping, payment fees, returns and ad spend are taken out. Until you can see that margin per order, by product and by channel, you can&rsquo;t tell which ads and products deserve more money.</p>
 
         <div class="article-takeaways">
-          <h2>Key takeaways</h2>
+          <h2 id="in-short">In short</h2>
           <ul>
             <li>Revenue is easy to see. What is left per order after every cost usually isn&rsquo;t, because the costs sit in different tools and invoices.</li>
-            <li>Each ad platform reports its own conversions, so adding them up can count the same order more than once.</li>
-            <li>Bring orders, costs and ad spend into one place, work out margin per order, and only then decide where to spend.</li>
+            <li>Each ad platform credits sales by its own rules, so adding up their dashboards can count the same order more than once. Your store&rsquo;s orders are the one count to trust.</li>
+            <li>Work out margin per order by hand for your top products first, then decide where to spend, and automate the sum only once you trust it.</li>
           </ul>
         </div>
 
-        <h2 id="why-margin-per-order-is-hard-to-see">Why margin per order is hard to see</h2>
+        <h2 id="why-margin-per-order-is-hard-to-see">Why can&rsquo;t I see what each order earns?</h2>
         <p>Your store shows revenue. Meta and Google each show the sales they think they drove. Courier and warehouse charges, RTO (return to origin) fees and payment gateway fees arrive as separate invoices or sit in spreadsheets. Nobody sees all of it for one order.</p>
         <ul>
-          <li><strong>Ad platforms overlap.</strong> Each platform takes credit using its own rules, so the same order can show up as a win in more than one dashboard. Spend gets moved on numbers that don&rsquo;t add up.</li>
           <li><strong>Per-order costs are hidden.</strong> A best seller can lose money on every order once shipping, discounts and returns are counted, and you won&rsquo;t see it from revenue alone.</li>
           <li><strong>Cash gets stuck in the wrong stock.</strong> Without margin by product, it is easy to run out of the products that make money while holding too much of the ones that don&rsquo;t.</li>
           <li><strong>Reports take hours to build.</strong> Someone exports CSV files from each tool every week and stitches them together by hand, and the sheet is out of date soon after.</li>
         </ul>
 
-        <h2 id="how-to-work-out-true-margin-per-order">How to work out true margin per order</h2>
+        <h2 id="how-to-work-out-true-margin-per-order">How do I work out true margin per order?</h2>
         <p>Start with what the customer paid, then take out every cost that order caused:</p>
         <ul>
           <li>Money received, after discounts (and before GST)</li>
           <li>Minus product cost and packing</li>
-          <li>Minus shipping, and the payment gateway fee</li>
+          <li>Minus shipping, and the payment gateway fee. Use the rate on your own gateway invoice: as one example, Razorpay&rsquo;s pricing page lists a standard platform fee of 2% plus GST per successful domestic transaction, and offers change.</li>
           <li>Minus the ad spend it took to win that order</li>
           <li>Minus an allowance for returns and RTO, based on your own return history</li>
         </ul>
         <div class="article-example">
-          <p><strong>For example</strong> (made-up numbers, to show the sum, all before GST): an order brings in &#8377;1,000 after discount. Product cost is &#8377;400, packing &#8377;30, shipping &#8377;70 and the gateway fee &#8377;20. Ad spend per order on that channel is &#8377;250. If 1 in 10 orders comes back and each return costs you &#8377;150, that is &#8377;15 per order. The order leaves you &#8377;215, not the &#8377;1,000 the store dashboard shows. Run the same sum per product and per channel and the picture often changes.</p>
+          <p><strong>For example</strong> (made-up numbers, to show the sum, all before GST): an order brings in &#8377;1,000 after discount. Product cost is &#8377;400, packing &#8377;30, shipping &#8377;70 and the gateway fee &#8377;20 (2% of &#8377;1,000). Ad spend per order on that channel is &#8377;250. If 1 in 10 orders comes back and each return costs you &#8377;150, that is &#8377;15 per order. The order leaves you &#8377;215, not the &#8377;1,000 the store dashboard shows. Run the same sum per product and per channel and the picture often changes.</p>
         </div>
 
-        <h2 id="what-one-data-layer-does">What one data layer does</h2>
-        <p>You don&rsquo;t need another dashboard subscription. You need your numbers in one place:</p>
-        <ul>
-          <li><strong>Pull the data in.</strong> Orders from your store, fees from your payment gateway, charges from your courier or warehouse, and spend from your ad accounts, all into one database.</li>
-          <li><strong>Work out margin per order every day</strong>, with the same rules each time, including returns.</li>
-          <li><strong>Show what earns money.</strong> A simple view of which products and channels make money after all costs, so spend decisions rest on numbers you trust.</li>
-        </ul>
+        <h2 id="why-ad-dashboards-dont-add-up">Why don&rsquo;t my ad dashboards add up to my orders?</h2>
+        <p>Each ad platform decides which of its own ads gets credit for a sale, using its own rules. Google Ads, for example, now offers two attribution models, last click and data-driven, and data-driven is the default for most conversion actions; it spreads credit across the Google ad interactions it recorded before the sale. Meta credits sales by its own attribution setting. Neither platform sees the other&rsquo;s ads, so when a customer clicked both, both can claim the order.</p>
+        <p>The fix is not a better dashboard. Count orders once, from your store, and divide each channel&rsquo;s spend by the orders you can actually tie to it. Treat the platforms&rsquo; own numbers as a guide to which ads work inside that platform, not as a sales total.</p>
 
-        <h2 id="how-to-start">How to start</h2>
+        <h2 id="returns-and-rto">How should returns and RTO go into the sum?</h2>
+        <p>Use your own history: what share of orders comes back, by product and by payment method, and what each return or RTO costs you in shipping both ways and stock you can&rsquo;t resell. Spread that over every order as an allowance, as in the example above.</p>
+        <p>Some returns can&rsquo;t be avoided by policy. The Consumer Protection (E-Commerce) Rules, 2020 require an online seller to show its return, refund and exchange terms clearly, and an inventory e-commerce entity (a brand selling its own stock on its own site) must also show the cost of return shipping. The rules also say a seller can&rsquo;t refuse a refund for goods that are defective, deficient, spurious or not as advertised. That cost belongs in the sum; you reduce it with better product pages and packing, not with a stricter policy.</p>
+
+        <h2 id="marketplace-orders">What changes for orders on marketplaces?</h2>
+        <p>On a marketplace, the money you receive is the payout after the marketplace&rsquo;s commission and fees, and the marketplace also collects GST TCS (tax collected at source) on your sales. The central GST part of that TCS was cut from half a per cent to 0.25% by Notification No. 15/2024&ndash;Central Tax, dated 10 July 2024. TCS is tax collected in advance, not a fee, so keep it out of the cost lines; but your payout is smaller until you claim it, which matters for cash. Work out marketplace orders as their own channel, starting from the payout statement.</p>
+
+        <h2 id="spreadsheet-enough">When is a spreadsheet enough?</h2>
+        <p>If you ship a few hundred orders a month from one store and one or two ad accounts, a monthly spreadsheet with the sum above is enough. Software starts to pay when you sell on several channels, when the weekly exports take hours, or when you want to see margin by product and pincode every day rather than once a month.</p>
+
+        <h2 id="how-to-start">How do I start?</h2>
         <ol>
           <li><strong>Take last month&rsquo;s orders</strong> and the matching invoices from your courier, gateway and ad accounts.</li>
           <li><strong>Work out margin per order</strong> for your top-selling products using the sum above.</li>
           <li><strong>Compare it with what your ad dashboards say</strong> each channel earned.</li>
           <li><strong>Automate the sum</strong> only once you trust it by hand.</li>
         </ol>
+        <p>Next, find which products, campaigns and COD pincode areas lose money: <a href="/blog/profora/find-loss-making-skus-campaigns-cod-pincodes.html">how to find loss-making SKUs, campaigns and COD pincodes</a>.</p>
 
-        <h2 id="how-we-can-help">How we can help</h2>
-        <p>Our advisory starts with a free 25-minute call. If there is something worth looking at, a fixed-fee diagnostic finds where your brand loses margin and what to fix first. If the diagnostic doesn&rsquo;t find something worth fixing, we say so plainly.</p>
+        <h2 id="questions-owners-ask">Questions owners ask</h2>
+        <details>
+          <summary>What is true margin per order for a D2C brand?</summary>
+          <p>It is what one order leaves you with after every cost that order caused: product cost, packing, shipping, the payment gateway fee, the ad spend it took to win the order, and an allowance for returns and RTO. Work it out on what the customer paid after discounts, before GST.</p>
+        </details>
+        <details>
+          <summary>Why don&rsquo;t the sales in Meta and Google Ads add up to my store&rsquo;s orders?</summary>
+          <p>Each platform credits sales using only the ad interactions it records and its own attribution rules, so one order can be claimed by more than one platform. Google Ads, for example, uses data-driven attribution as the default for most conversion actions. Use your store&rsquo;s orders as the one count and check ad spend against them.</p>
+        </details>
+        <details>
+          <summary>Should returns and RTO go into the margin sum?</summary>
+          <p>Yes. Use your own return and RTO history to set an allowance per order. The Consumer Protection (E-Commerce) Rules, 2020 also stop an online seller from refusing a refund for goods that are defective or not as advertised, so some returns are a cost you can&rsquo;t avoid, only reduce.</p>
+        </details>
 
         <div class="step-card article-cta">
-          <span class="sec-eyebrow">Free 25-minute call</span>
+          <span class="sec-eyebrow">Profora by Ideator Labs</span>
           <h3 style="font-size:22px;font-weight:700;color:var(--text-primary);margin-bottom:10px;">Not sure what each order really earns?</h3>
           <p style="font-size:14.5px;color:var(--text-secondary);line-height:1.6;margin-bottom:20px;">
-            Tell us where your order, cost and ad data lives today. In 25 minutes we will tell you what it would take to see margin per order, and whether it is worth doing now.
+            Profit leak tracking for D2C brands: loss-making products, campaigns and COD pincode areas, each with an owner, a deadline, proof of the fix and a measured payback.
           </p>
           <div class="article-cta-actions">
-            <a href="/contact/" class="btn-pill btn-primary">Book the free 25-minute call <span class="arrow-slide">&rarr;</span></a>
-            <a href="/solutions/" class="btn-pill btn-secondary">See Advisory</a>
+            <a href="/products/profora/" class="btn-pill btn-primary">See how Profora works <span class="arrow-slide">&rarr;</span></a>
+            <a href="/solutions/" class="btn-pill btn-secondary">Or start with a free advisory call</a>
           </div>
         </div>
+
+        <div class="article-sources">
+          <h2>Sources</h2>
+          <ul>
+            <li>Google Ads Help, <a href="https://support.google.com/google-ads/answer/6259715?hl=en" target="_blank" rel="noopener">About attribution models</a>: last click and data-driven are the models offered; first click, linear, time decay and position-based are no longer supported; data-driven is the default for most conversion actions (checked 2026-12-20).</li>
+            <li>Razorpay, <a href="https://razorpay.com/pricing/" target="_blank" rel="noopener">pricing page</a> (vendor&rsquo;s own claim): standard platform fee of 2% + GST per successful domestic transaction; a time-limited fee-free offer is also shown (checked 2026-12-20).</li>
+            <li>Ministry of Consumer Affairs, Food and Public Distribution, <a href="https://egazette.gov.in/WriteReadData/2020/220661.pdf" target="_blank" rel="noopener">Consumer Protection (E-Commerce) Rules, 2020</a>, G.S.R. 462(E), 23 July 2020: rules 5 and 7 on return, refund and exchange information, cost of return shipping, and no refusal of refunds for defective, deficient, spurious or not-as-advertised goods (checked 2026-12-20; later amendments not checked). Not legal advice.</li>
+            <li>Ministry of Finance, <a href="https://gstcouncil.gov.in/sites/default/files/2024-09/central-tax-15-2024-11072024.pdf" target="_blank" rel="noopener">Notification No. 15/2024&ndash;Central Tax</a>, 10 July 2024: TCS rate under section 52 of the CGST Act changed from &ldquo;half per cent&rdquo; to 0.25% (checked 2026-12-20).</li>
+          </ul>
+          <p>Changelog: 20 Dec 2026, added dated sources, the sections on ad attribution, returns rules and marketplace orders, and a short FAQ.</p>
+        </div>
+        <p>Read next: <a href="/blog/d2c/">all D2C articles</a> &middot; <a href="/blog/profora/">all Profora articles</a> &middot; <a href="/blog/evaluate-technology-for-your-business.html">how to tell if a new tool will pay off</a> &middot; <a href="/solutions/">AI and data advisory</a>.</p>
       </div>
       <!-- related:start (written by scripts/build_blog.py) -->
           <aside class="post-related" aria-label="Related articles">

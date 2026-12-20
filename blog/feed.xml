@@ -4,8 +4,17 @@
   <link href="https://ideatorlabs.github.io/blog/"/>
   <link rel="self" href="https://ideatorlabs.github.io/blog/feed.xml"/>
   <id>https://ideatorlabs.github.io/blog/</id>
-  <updated>2026-12-19T00:00:00Z</updated>
+  <updated>2026-12-20T00:00:00Z</updated>
   <author><name>Ideator Labs</name></author>
+  <entry>
+    <title>Your D2C brand’s real problem isn’t ads, it’s true margin per order</title>
+    <link href="https://ideatorlabs.github.io/blog/d2c-true-margin-per-order.html"/>
+    <id>https://ideatorlabs.github.io/blog/d2c-true-margin-per-order.html</id>
+    <published>2026-07-27T00:00:00Z</published>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>Before you change the ads, find out what each order really leaves you with.</summary>
+    <category term="D2C brands"/>
+  </entry>
   <entry>
     <title>How small businesses find, score and follow up B2B leads</title>
     <link href="https://ideatorlabs.github.io/blog/pollenrev/find-score-follow-up-b2b-leads.html"/>
@@ -149,14 +158,5 @@
     <updated>2026-11-17T00:00:00Z</updated>
     <summary>The time goes into data work, not advice. Here is where it hides and how to win it back one task at a time.</summary>
     <category term="CA and accounting firms"/>
-  </entry>
-  <entry>
-    <title>Your D2C brand’s real problem isn’t ads, it’s true margin per order</title>
-    <link href="https://ideatorlabs.github.io/blog/d2c-true-margin-per-order.html"/>
-    <id>https://ideatorlabs.github.io/blog/d2c-true-margin-per-order.html</id>
-    <published>2026-07-27T00:00:00Z</published>
-    <updated>2026-11-17T00:00:00Z</updated>
-    <summary>Before you change the ads, find out what each order really leaves you with.</summary>
-    <category term="D2C brands"/>
   </entry>
 </feed>
