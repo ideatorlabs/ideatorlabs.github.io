@@ -29,6 +29,7 @@ Sectors we work in today, with the product made for each: retail (FurniTrail), Q
 
 - [Ideator Labs blog](https://ideatorlabs.github.io/blog/): Plain-language articles on AI, data engineering, business intelligence and the sectors we work in. Every fact sourced and dated.
 - [How we write](https://ideatorlabs.github.io/blog/how-we-write/): How articles are researched, checked and corrected.
+- [AI](https://ideatorlabs.github.io/blog/ai/): Where AI earns its keep in a real business: what it can take over, what it can't, and how to check it worked.
 - [Data engineering](https://ideatorlabs.github.io/blog/data-engineering/): How business data moves, breaks and gets fixed: feeds, pipelines and the checks that keep reports honest.
 - [Innovation](https://ideatorlabs.github.io/blog/innovation/): Picking, testing and shipping new tools without a big IT project, and knowing when not to.
 - [Advisory](https://ideatorlabs.github.io/blog/advisory/): How a fixed-fee diagnostic works, what it looks at, and how firms decide what to fix first.
@@ -62,6 +63,7 @@ Sectors we work in today, with the product made for each: retail (FurniTrail), Q
 - [Spreadsheet or software for CA firm due dates? The options compared](https://ideatorlabs.github.io/blog/ca-firm-due-dates-spreadsheet-vs-software.html): What a shared sheet, an Excel tracker and four practice tools say they do for GST, TDS and ROC dates, with prices from their own pages.
 - [What is an AI readiness diagnostic, and does a small firm need one?](https://ideatorlabs.github.io/blog/what-is-an-ai-readiness-diagnostic.html): What it looks at, what you should get at the end, and when you can skip it.
 - [How small businesses find, score and follow up B2B leads](https://ideatorlabs.github.io/blog/pollenrev/find-score-follow-up-b2b-leads.html): Where leads come from, who to contact first, the outreach rules and follow-ups.
+- [How many businesses use AI, and for what? What official surveys show](https://ideatorlabs.github.io/blog/how-many-businesses-use-ai.html): Government and World Bank surveys from 2026, side by side: who uses AI, what for, and what holds the rest back.
 
 ## Company
 

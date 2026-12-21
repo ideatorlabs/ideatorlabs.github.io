@@ -35,6 +35,7 @@
   const searchIndex = [
     // blog:start (written by scripts/build_blog.py)
     { title: "Blog", category: "Blog", url: "/blog/", desc: "Plain articles on AI, data, business intelligence and our sectors." },
+    { title: "AI articles", category: "Blog", url: "/blog/ai/", desc: "Where AI earns its keep in a real business: what it can take over, what it can't, and how to check it worked." },
     { title: "Data engineering articles", category: "Blog", url: "/blog/data-engineering/", desc: "How business data moves, breaks and gets fixed: feeds, pipelines and the checks that keep reports honest." },
     { title: "Innovation articles", category: "Blog", url: "/blog/innovation/", desc: "Picking, testing and shipping new tools without a big IT project, and knowing when not to." },
     { title: "Advisory articles", category: "Blog", url: "/blog/advisory/", desc: "How a fixed-fee diagnostic works, what it looks at, and how firms decide what to fix first." },
@@ -68,6 +69,7 @@
     { title: "Spreadsheet or software for CA firm due dates? The options compared", category: "Blog", url: "/blog/ca-firm-due-dates-spreadsheet-vs-software.html", desc: "What a shared sheet, an Excel tracker and four practice tools say they do for GST, TDS and ROC dates, with prices from their own pages." },
     { title: "What is an AI readiness diagnostic, and does a small firm need one?", category: "Blog", url: "/blog/what-is-an-ai-readiness-diagnostic.html", desc: "What it looks at, what you should get at the end, and when you can skip it." },
     { title: "How small businesses find, score and follow up B2B leads", category: "Blog", url: "/blog/pollenrev/find-score-follow-up-b2b-leads.html", desc: "Where leads come from, who to contact first, the outreach rules and follow-ups." },
+    { title: "How many businesses use AI, and for what? What official surveys show", category: "Blog", url: "/blog/how-many-businesses-use-ai.html", desc: "Government and World Bank surveys from 2026, side by side: who uses AI, what for, and what holds the rest back." },
     // blog:end
     { title: "Ideator Labs home", category: "Home", url: "/", desc: "A studio for AI and data advisory, innovation and business intelligence." },
     { title: "How we work", category: "Home", url: "/#approach", desc: "Research, then a small working prototype, then a product for that sector." },

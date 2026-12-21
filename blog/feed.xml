@@ -4,8 +4,26 @@
   <link href="https://ideatorlabs.github.io/blog/"/>
   <link rel="self" href="https://ideatorlabs.github.io/blog/feed.xml"/>
   <id>https://ideatorlabs.github.io/blog/</id>
-  <updated>2026-12-20T00:00:00Z</updated>
+  <updated>2026-12-21T00:00:00Z</updated>
   <author><name>Ideator Labs</name></author>
+  <entry>
+    <title>What is an AI readiness diagnostic, and does a small firm need one?</title>
+    <link href="https://ideatorlabs.github.io/blog/what-is-an-ai-readiness-diagnostic.html"/>
+    <id>https://ideatorlabs.github.io/blog/what-is-an-ai-readiness-diagnostic.html</id>
+    <published>2026-12-18T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>What it looks at, what you should get at the end, and when you can skip it.</summary>
+    <category term="Advisory"/>
+  </entry>
+  <entry>
+    <title>How many businesses use AI, and for what? What official surveys show</title>
+    <link href="https://ideatorlabs.github.io/blog/how-many-businesses-use-ai.html"/>
+    <id>https://ideatorlabs.github.io/blog/how-many-businesses-use-ai.html</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Government and World Bank surveys from 2026, side by side: who uses AI, what for, and what holds the rest back.</summary>
+    <category term="AI"/>
+  </entry>
   <entry>
     <title>Your D2C brand’s real problem isn’t ads, it’s true margin per order</title>
     <link href="https://ideatorlabs.github.io/blog/d2c-true-margin-per-order.html"/>
@@ -23,15 +41,6 @@
     <updated>2026-12-19T00:00:00Z</updated>
     <summary>Where leads come from, who to contact first, the outreach rules and follow-ups.</summary>
     <category term="PollenRev"/>
-  </entry>
-  <entry>
-    <title>What is an AI readiness diagnostic, and does a small firm need one?</title>
-    <link href="https://ideatorlabs.github.io/blog/what-is-an-ai-readiness-diagnostic.html"/>
-    <id>https://ideatorlabs.github.io/blog/what-is-an-ai-readiness-diagnostic.html</id>
-    <published>2026-12-18T00:00:00Z</published>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary>What it looks at, what you should get at the end, and when you can skip it.</summary>
-    <category term="Advisory"/>
   </entry>
   <entry>
     <title>Spreadsheet or software for CA firm due dates? The options compared</title>
