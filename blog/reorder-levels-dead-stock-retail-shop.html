@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reorder levels and dead stock: a shop guide | Ideator Labs</title>
+  <meta name="description" content="How a shop works out a reorder level for each item, finds dead stock, and clears it without tripping GST stock-record and input tax credit rules.">
+  <link rel="canonical" href="https://ideatorlabs.github.io/blog/reorder-levels-dead-stock-retail-shop.html">
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Ideator Labs">
+  <meta property="og:title" content="How a shop sets reorder levels and clears dead stock: a step-by-step guide">
+  <meta property="og:description" content="How a shop works out a reorder level for each item, finds dead stock, and clears it without tripping GST stock-record and input tax credit rules.">
+  <meta property="og:url" content="https://ideatorlabs.github.io/blog/reorder-levels-dead-stock-retail-shop.html">
+  <meta property="og:image" content="https://ideatorlabs.github.io/og-image.png">
+  <meta property="article:published_time" content="2026-12-22">
+  <meta property="article:modified_time" content="2026-12-22">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How a shop sets reorder levels and clears dead stock: a step-by-step guide">
+  <meta name="twitter:description" content="How a shop works out a reorder level for each item, finds dead stock, and clears it without tripping GST stock-record and input tax credit rules.">
+  <meta name="twitter:image" content="https://ideatorlabs.github.io/og-image.png">
+  <link rel="stylesheet" href="/assets/css/main.css?v=20261125a">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#FFFFFF">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "How a shop sets reorder levels and clears dead stock: a step-by-step guide",
+      "description": "How a shop works out a reorder level for each item, finds dead stock, and clears it without tripping GST stock-record and input tax credit rules.",
+      "image": "https://ideatorlabs.github.io/og-image.png",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "about": {
+        "@type": "Thing",
+        "name": "Retail inventory management: reorder levels and dead stock"
+      },
+      "mentions": {
+        "@type": "Service",
+        "@id": "https://ideatorlabs.github.io/solutions/#service",
+        "name": "Ideator Labs advisory"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://ideatorlabs.github.io/blog/reorder-levels-dead-stock-retail-shop.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://ideatorlabs.github.io/#organization",
+        "name": "Ideator Labs",
+        "url": "https://ideatorlabs.github.io/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://ideatorlabs.github.io/#organization",
+        "name": "Ideator Labs",
+        "url": "https://ideatorlabs.github.io/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ideatorlabs.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://ideatorlabs.github.io/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Retail",
+          "item": "https://ideatorlabs.github.io/blog/retail/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "How a shop sets reorder levels and clears dead stock: a step-by-step guide",
+          "item": "https://ideatorlabs.github.io/blog/reorder-levels-dead-stock-retail-shop.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I calculate a reorder level for a shop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Multiply the most units of the item you sell in a day by the longest number of days your supplier takes to deliver. If an item sells up to 12 a day and delivery takes up to 5 days, the reorder level is 60. This is the maximum consumption times maximum re-order period formula used in ICAI’s material costing practice questions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long before stock counts as dead stock?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no official cut-off. Pick one window that suits your trade, such as 90 days without a sale, keep it fixed, and list every item that crosses it each month, sorted by the money tied up."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I claim GST input tax credit on stock I write off or give away?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Section 17(5)(h) of the CGST Act says input tax credit is not available on goods lost, stolen, destroyed, written off or disposed of by way of gift or free samples. Rule 56(2) also expects these goods to appear in your stock account. Ask your CA how to reverse the credit."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    #readingProgress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      background: #14161B;
+      z-index: 9999;
+      width: 0%;
+      transition: width 0.1s ease;
+    }
+    .article-wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 56px 24px 80px;
+    }
+    .article-meta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .article-meta-text {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+    .article-content {
+      font-size: 16.5px;
+      line-height: 1.8;
+      color: var(--text-secondary);
+    }
+    .article-content h2 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin: 40px 0 16px;
+    }
+    .article-content p {
+      margin-bottom: 20px;
+    }
+    .article-content details {
+      border-bottom: 1px solid var(--border-light);
+      padding: 10px 0;
+    }
+    .article-content summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .article-content details p {
+      margin: 10px 0 6px;
+    }
+    .article-content ul,
+    .article-content ol {
+      margin: 0 0 24px 24px;
+      display: grid;
+      gap: 10px;
+    }
+    .article-content li strong {
+      color: var(--text-primary);
+    }
+    .article-content a {
+      color: var(--accent-purple);
+      font-weight: 600;
+    }
+    .article-takeaways {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-left: 3px solid var(--accent-purple);
+      border-radius: 0 12px 12px 0;
+      padding: 20px 24px 4px;
+      margin: 8px 0 32px;
+    }
+    .article-takeaways h2 {
+      font-size: 17px;
+      margin: 0 0 10px;
+    }
+    .article-example {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 20px 24px 4px;
+      margin: 8px 0 28px;
+      font-size: 15.5px;
+    }
+    .article-sources {
+      border-top: 1px solid var(--border-light);
+      margin-top: 40px;
+      padding-top: 8px;
+      font-size: 14px;
+    }
+    .article-sources h2 {
+      font-size: 17px;
+      margin: 20px 0 10px;
+    }
+    .article-cta {
+      background: var(--bg-secondary);
+      margin: 48px 0 0;
+      padding: 32px;
+      border: 1px solid #CBD5E1;
+    }
+    .article-cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .table-scroll {
+      overflow-x: auto;
+      margin: 8px 0 24px;
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+    }
+    .compare-table {
+      width: 100%;
+      min-width: 640px;
+      border-collapse: collapse;
+      font-size: 14px;
+      line-height: 1.55;
+    }
+    .compare-table th,
+    .compare-table td {
+      text-align: left;
+      vertical-align: top;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border-light);
+    }
+    .compare-table tr:last-child td {
+      border-bottom: 0;
+    }
+  </style>
+  <link rel="alternate" type="application/atom+xml" title="Ideator Labs blog" href="/blog/feed.xml">
+</head>
+<body>
+
+  <div id="readingProgress" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="topbar">
+    <div class="container nav-wrap">
+      <a href="/" class="brand-area" aria-label="Ideator Labs Home">
+        <svg class="brand-hex" viewBox="0 0 32 32" aria-hidden="true"><path class="bh-hex" d="M16 2.2 27.9 9.1v13.8L16 29.8 4.1 22.9V9.1z"/><path class="bh-net" d="M11 15.2 16 9.4l5 3.8z"/><rect class="bh-bar" x="9.5" y="17" width="3" height="6.4" rx="1.5"/><rect class="bh-bar" x="14.5" y="12.4" width="3" height="11" rx="1.5"/><rect class="bh-bar" x="19.5" y="15" width="3" height="8.4" rx="1.5"/><circle class="bh-node" cx="11" cy="15.2" r="1.5"/><circle class="bh-node bh-i" cx="16" cy="9.4" r="1.9"/><circle class="bh-node" cx="21" cy="13.2" r="1.5"/></svg>
+        <span>Ideator Labs</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Primary Navigation" data-shell="2"><div class="nx-drop"><a href="/products/" aria-haspopup="true">Products<svg class="nx-chev" width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="nx-panel nx-wide" role="group" aria-label="Products"><p class="nx-head">Products by sector</p><ul class="nx-grid"><li><a class="nx-item" href="/products/furnitrail/"><span class="nx-mono" style="--mc:#1E4D3B;width:30px;height:30px" aria-hidden="true">F</span><span><b>FurniTrail</b><small>Showroom operations for furniture stores</small></span></a></li><li><a class="nx-item" href="/products/plumbline/"><span class="nx-mono" style="--mc:#0E3B43;width:30px;height:30px" aria-hidden="true">P</span><span><b>Plumbline</b><small>Operations suite for QSR and café chains</small></span></a></li><li><a class="nx-item" href="/products/chairside/"><span class="nx-mono" style="--mc:#6B2D55;width:30px;height:30px" aria-hidden="true">C</span><span><b>Chairside</b><small>Packages, due-backs and commission for salons</small></span></a></li><li><a class="nx-item" href="/products/pollenrev/"><span class="nx-mono" style="--mc:#3563D5;width:30px;height:30px" aria-hidden="true">P</span><span><b>PollenRev</b><small>Lead finding, outreach and deal pipeline</small></span></a></li><li><a class="nx-item" href="/products/docketbox/"><span class="nx-mono" style="--mc:#0F766E;width:30px;height:30px" aria-hidden="true">D</span><span><b>Docketbox</b><small>Compliance task tracker for CA firms</small></span></a></li><li><a class="nx-item" href="/products/profora/"><span class="nx-mono" style="--mc:#2350C8;width:30px;height:30px" aria-hidden="true">P</span><span><b>Profora</b><small>Profit leak tracking for D2C brands</small></span></a></li><li><a class="nx-item" href="/products/carecadence/"><span class="nx-mono" style="--mc:#BE123C;width:30px;height:30px" aria-hidden="true">C</span><span><b>CareCadence</b><small>Follow-ups, dues and claims for clinics</small></span></a></li><li><a class="nx-item" href="/products/cashtrail/"><span class="nx-mono" style="--mc:#047857;width:30px;height:30px" aria-hidden="true">C</span><span><b>Cashtrail</b><small>Bank statement review for credit teams</small></span></a></li><li><a class="nx-item" href="/products/taktline/"><span class="nx-mono" style="--mc:#C2410C;width:30px;height:30px" aria-hidden="true">T</span><span><b>Taktline</b><small>Stops, maintenance and stock for plants</small></span></a></li><li><a class="nx-item" href="/products/freightproof/"><span class="nx-mono" style="--mc:#B45309;width:30px;height:30px" aria-hidden="true">F</span><span><b>FreightProof</b><small>Freight bill claims tracked to recovery</small></span></a></li></ul><a class="nx-all" href="/products/">All products &rarr;</a></div></div><a href="/solutions/">Advisory</a><div class="nx-drop"><a href="/industries/" aria-haspopup="true">Sectors<svg class="nx-chev" width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="nx-panel" role="group" aria-label="Sectors"><p class="nx-head">Who we build for</p><ul class="nx-list"><li><a class="nx-item nx-plain" href="/industries/#furniture"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Furniture showrooms</b></a></li><li><a class="nx-item nx-plain" href="/industries/#chains"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>QSR and café chains</b></a></li><li><a class="nx-item nx-plain" href="/industries/#salons"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Salons and spas</b></a></li><li><a class="nx-item nx-plain" href="/industries/#retail"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Sales teams and agencies</b></a></li><li><a class="nx-item nx-plain" href="/industries/#accounting"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>CA firms</b></a></li><li><a class="nx-item nx-plain" href="/industries/#healthcare"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Clinics</b></a></li><li><a class="nx-item nx-plain" href="/industries/#finance"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Lenders and credit teams</b></a></li><li><a class="nx-item nx-plain" href="/industries/#manufacturing"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Manufacturing plants</b></a></li><li><a class="nx-item nx-plain" href="/industries/#logistics"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Logistics and freight</b></a></li></ul><a class="nx-all" href="/industries/">All sectors &rarr;</a></div></div><a href="/research/">Research</a><a href="/open-source/">Open source</a><a href="/blog/" class="active">Blog</a><a href="/about/">About</a></nav>
+
+      <div class="nav-right">
+        <button class="btn-search" id="searchTrigger" aria-label="Search (Cmd+K)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+        <a href="/contact/" class="btn-nav-cta">
+          Talk to us &rarr;
+        </a>
+        <button class="nav-toggle-btn" id="mobileNavToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-drawer" id="mobileDrawer" data-shell="2"><details class="md-group"><summary>Products</summary><a class="md-sub" href="/products/furnitrail/"><span class="nx-mono" style="--mc:#1E4D3B;width:22px;height:22px" aria-hidden="true">F</span>FurniTrail</a><a class="md-sub" href="/products/plumbline/"><span class="nx-mono" style="--mc:#0E3B43;width:22px;height:22px" aria-hidden="true">P</span>Plumbline</a><a class="md-sub" href="/products/chairside/"><span class="nx-mono" style="--mc:#6B2D55;width:22px;height:22px" aria-hidden="true">C</span>Chairside</a><a class="md-sub" href="/products/pollenrev/"><span class="nx-mono" style="--mc:#3563D5;width:22px;height:22px" aria-hidden="true">P</span>PollenRev</a><a class="md-sub" href="/products/docketbox/"><span class="nx-mono" style="--mc:#0F766E;width:22px;height:22px" aria-hidden="true">D</span>Docketbox</a><a class="md-sub" href="/products/profora/"><span class="nx-mono" style="--mc:#2350C8;width:22px;height:22px" aria-hidden="true">P</span>Profora</a><a class="md-sub" href="/products/carecadence/"><span class="nx-mono" style="--mc:#BE123C;width:22px;height:22px" aria-hidden="true">C</span>CareCadence</a><a class="md-sub" href="/products/cashtrail/"><span class="nx-mono" style="--mc:#047857;width:22px;height:22px" aria-hidden="true">C</span>Cashtrail</a><a class="md-sub" href="/products/taktline/"><span class="nx-mono" style="--mc:#C2410C;width:22px;height:22px" aria-hidden="true">T</span>Taktline</a><a class="md-sub" href="/products/freightproof/"><span class="nx-mono" style="--mc:#B45309;width:22px;height:22px" aria-hidden="true">F</span>FreightProof</a><a class="md-sub" href="/products/">All products &rarr;</a></details><a href="/industries/">Sectors</a><a href="/solutions/">Advisory</a><a href="/research/">Research</a><a href="/open-source/">Open source</a><a href="/blog/">Blog</a><a href="/about/">About</a><a href="/contact/" class="md-cta">Talk to us &rarr;</a></div>
+
+  <main>
+
+    <article class="article-wrap post-grid">
+      <div class="reveal" style="margin-bottom:32px;">
+        <nav aria-label="Breadcrumb" style="font-size:13px;color:var(--text-muted);margin-bottom:16px;">
+            <a href="/" style="color:var(--text-muted);">Home</a> &rsaquo;
+            <a href="/blog/" style="color:var(--text-muted);">Blog</a> &rsaquo;
+            <a href="/blog/retail/" style="color:var(--text-muted);">Retail</a>
+          </nav>
+        <div class="article-meta">
+          <span class="article-meta-text"><em>Retail</em> &middot; <em>Playbook</em></span>
+          <span class="article-meta-text">Published <time datetime="2026-12-22">22 Dec 2026</time> &middot; Updated <time datetime="2026-12-22">22 Dec 2026</time> &middot; 9 min read</span>
+        </div>
+        <h1 class="sec-title" style="font-size:clamp(30px, 4.2vw, 44px);line-height:1.18;">
+          How a shop sets reorder levels and clears dead stock: a step-by-step guide
+        </h1>
+        <p class="sec-subtitle" style="font-size:18px;margin-bottom:0;">
+          Work out when to reorder each item, spot the stock that has stopped selling, and clear it the way GST and your books expect.
+        </p>
+      </div>
+      <!-- cover:start (written by scripts/build_blog.py) -->
+      <figure class="post-cover" data-cluster="retail"><img src="/assets/images/blog/reorder-levels-dead-stock-retail-shop.svg" alt="" width="1200" height="630" fetchpriority="high"></figure>
+      <nav class="post-toc" aria-label="In this article"><span class="post-toc-title">In this article</span><ol><li><a href="#in-short">In short</a></li><li><a href="#what-is-a-reorder-level">What is a reorder level, and how do you work it out?</a></li><li><a href="#what-you-need">What do you need before you start?</a></li><li><a href="#steps">How do you set reorder levels, step by step?</a></li><li><a href="#find-dead-stock">How do you find dead stock?</a></li><li><a href="#clear-dead-stock">What can you do with dead stock?</a></li><li><a href="#gst-stock-records">What does GST expect of your stock records?</a></li><li><a href="#value-dead-stock">How should dead stock be valued in the books?</a></li><li><a href="#checklist">Checklist</a></li><li><a href="#common-mistakes">What are the common mistakes?</a></li><li><a href="#questions-owners-ask">Questions owners ask</a></li></ol></nav>
+      <!-- cover:end -->
+      <div class="article-content reveal reveal-up delay-1">
+        <p>Set a reorder level for each item by multiplying the most you sell in a day by the longest your supplier takes to deliver; when stock falls to that number, order again. Then run a monthly list of items with no sale in your chosen window: that is your dead stock. Clear it by returning, bundling or marking it down, and record every write-off or free giveaway in your stock account, because GST blocks input tax credit on those goods.</p>
+
+        <div class="article-takeaways">
+          <h2 id="in-short">In short</h2>
+          <ul>
+            <li>Reorder level = highest daily sales &times; longest supplier delivery time. This is the formula used in ICAI&rsquo;s material costing practice questions.</li>
+            <li>Dead stock has no standard cut-off. Pick one window (for example 90 days without a sale), list those items every month, and act on the list.</li>
+            <li>GST law expects a stock account that shows goods lost, stolen, destroyed, written off or given away, and input tax credit is not available on those goods.</li>
+          </ul>
+        </div>
+
+        <h2 id="what-is-a-reorder-level">What is a reorder level, and how do you work it out?</h2>
+        <p>A reorder level is the stock count at which you place the next order, so new stock arrives before the shelf runs out. ICAI&rsquo;s practice material for material costing works it out as the maximum consumption per day multiplied by the maximum re-order period (<a href="https://live.icai.org/bos/vcc/pdf/Material_Cost.pdf" target="_blank" rel="noopener">ICAI Board of Studies</a>). For a shop, consumption is units sold and the re-order period is the days between placing an order and the goods reaching you.</p>
+        <p>The same material gives a ceiling, so you don&rsquo;t over-order: maximum stock level = reorder level + reorder quantity &minus; (minimum daily sales &times; shortest delivery time).</p>
+        <div class="article-example">
+          <p><strong>Example (made-up numbers).</strong> An item sells at most 12 units on a busy day, and the supplier takes at most 5 days. Reorder level = 12 &times; 5 = 60 units. You order 100 at a time; on a slow day you sell 4, and the fastest delivery is 2 days. Maximum level = 60 + 100 &minus; (4 &times; 2) = 152 units. If you ever hold more than 152, you ordered too much or sales have dropped.</p>
+        </div>
+
+        <h2 id="what-you-need">What do you need before you start?</h2>
+        <ul>
+          <li><strong>An item list</strong> with one line per item you sell (size and colour count as separate items if you reorder them separately).</li>
+          <li><strong>Sales per item for the last 90 days</strong>, from your billing software or sales book, so you can see the busiest day and the slowest.</li>
+          <li><strong>Delivery days per supplier</strong>: the usual time and the longest time in the last few orders.</li>
+          <li><strong>A fresh count of what is on the shelf and in the godown</strong>, so you start from real numbers.</li>
+        </ul>
+
+        <h2 id="steps">How do you set reorder levels, step by step?</h2>
+        <ol>
+          <li><strong>Count your stock.</strong> Count shelf and godown together and correct the stock register or billing software to match.</li>
+          <li><strong>Find each item&rsquo;s highest daily sales.</strong> Use the busiest normal day in the last 90 days, not a one-off festival spike, unless you are stocking for that festival.</li>
+          <li><strong>Note the longest delivery time</strong> for that item&rsquo;s supplier, in days.</li>
+          <li><strong>Multiply the two.</strong> That is the reorder level. Write it next to the item.</li>
+          <li><strong>Set the order quantity and the ceiling.</strong> Order enough to last until the next delivery cycle, and check it against the maximum level formula above.</li>
+          <li><strong>Put the levels where staff see them.</strong> A column in the stock register works; if your billing software has a reorder-level field, enter it there so low items show up on their own.</li>
+          <li><strong>Review once a month.</strong> Sales and supplier timings change; a level set in a busy season will over-order in a quiet one.</li>
+        </ol>
+
+        <h2 id="find-dead-stock">How do you find dead stock?</h2>
+        <p>Dead stock is stock that has stopped selling; slow stock still sells, just slowly. There is no official cut-off, so choose one window that suits your trade (fashion and phones age faster than hardware) and keep it fixed. Each month, list every item with no sale in that window, with its quantity and what it cost you. That one list, sorted by money tied up, tells you where to act first.</p>
+        <p>Accountants call the same idea an ageing analysis. ICAI&rsquo;s 2026 refresher material on AS 2 lists a missing ageing analysis, so slow-moving and obsolete stock is never identified, among the common errors in valuing inventory (<a href="https://www.eirc-icai.org/uploads/background_materials/AS%202_1777005077.pdf" target="_blank" rel="noopener">ICAI EIRC</a>).</p>
+
+        <h2 id="clear-dead-stock">What can you do with dead stock?</h2>
+        <ol>
+          <li><strong>Return or exchange it</strong> with the supplier, if your terms allow. Ask before the stock gets older.</li>
+          <li><strong>Bundle it</strong> with a fast seller, or move it to the branch or channel where it still sells.</li>
+          <li><strong>Mark it down</strong> to a price that clears it. Cash back today usually beats shelf space lost for another season.</li>
+          <li><strong>Give it away as a gift or free sample</strong> only knowing the tax effect: input tax credit is not available on goods disposed of by way of gift or free samples (CGST Act, section 17(5)(h)).</li>
+          <li><strong>Write it off</strong> when it can&rsquo;t be sold. The same clause blocks input tax credit on goods lost, stolen, destroyed or written off, so ask your CA how to reverse the credit and record it.</li>
+        </ol>
+        <p>Then lower or remove the item&rsquo;s reorder level, so the same stock doesn&rsquo;t come back.</p>
+
+        <h2 id="gst-stock-records">What does GST expect of your stock records?</h2>
+        <p>Every registered person must keep a true and correct account of the stock of goods at the principal place of business (<a href="https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter8/section35_v1.00.html" target="_blank" rel="noopener">CGST Act, section 35(1)</a>). Rule 56(2) spells out what the stock account shows: opening balance, receipts, supplies, goods lost, stolen, destroyed, written off or given away as gifts or free samples, and the closing balance. It applies to every registered person except those paying tax under the composition scheme of section 10 (<a href="https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter7/rule56_v1.00.html" target="_blank" rel="noopener">CGST Rules, rule 56</a>).</p>
+        <p>The risk of skipping it: where goods are not accounted for, section 35(6) lets the officer work out tax on them as if they had been supplied. A count that matches the register, with write-offs recorded, is the simplest defence. This is general information, not tax advice; your CA should confirm how it applies to you.</p>
+
+        <h2 id="value-dead-stock">How should dead stock be valued in the books?</h2>
+        <p>Under the accounting standard on inventories, AS 2, stock is valued at the lower of cost and net realisable value, usually item by item rather than in total (ICAI EIRC refresher material, April 2026). Net realisable value is roughly what you expect to sell it for, less the costs of selling it. So a box of last season&rsquo;s stock that cost &#8377;10,000 and will now fetch &#8377;4,000 should not sit in the books at &#8377;10,000 (example numbers). Your accountant decides the write-down; your monthly dead-stock list gives them what they need.</p>
+
+        <h2 id="checklist">Checklist</h2>
+        <ul>
+          <li>Shelf and godown counted, register corrected.</li>
+          <li>Reorder level written against every item you reorder.</li>
+          <li>Maximum level checked for your biggest-money items.</li>
+          <li>Dead-stock window chosen and written down (for example 90 days).</li>
+          <li>Dead-stock list run this month, sorted by money tied up.</li>
+          <li>Returns, bundles and markdowns decided for the top items on the list.</li>
+          <li>Write-offs and free giveaways entered in the stock account and passed to your CA for input tax credit.</li>
+          <li>Reorder levels of cleared items lowered or removed.</li>
+        </ul>
+
+        <h2 id="common-mistakes">What are the common mistakes?</h2>
+        <ul>
+          <li><strong>One reorder level for the whole shop.</strong> Fast and slow items need their own numbers.</li>
+          <li><strong>Setting levels in the festival rush</strong> and never revisiting them.</li>
+          <li><strong>Using the usual delivery time</strong> instead of the longest, so you run out whenever a supplier is late.</li>
+          <li><strong>Giving dead stock away without recording it</strong>, which leaves the register wrong and the credit unreversed.</li>
+          <li><strong>Carrying dead stock at cost</strong> year after year, so the books show a profit the shelf can&rsquo;t pay for.</li>
+        </ul>
+
+        <h2 id="questions-owners-ask">Questions owners ask</h2>
+        <details>
+          <summary>How do I calculate a reorder level for a shop?</summary>
+          <p>Multiply the most units of the item you sell in a day by the longest number of days your supplier takes to deliver. If an item sells up to 12 a day and delivery takes up to 5 days, the reorder level is 60. This is the maximum consumption times maximum re-order period formula used in ICAI&rsquo;s material costing practice questions.</p>
+        </details>
+        <details>
+          <summary>How long before stock counts as dead stock?</summary>
+          <p>There is no official cut-off. Pick one window that suits your trade, such as 90 days without a sale, keep it fixed, and list every item that crosses it each month, sorted by the money tied up.</p>
+        </details>
+        <details>
+          <summary>Can I claim GST input tax credit on stock I write off or give away?</summary>
+          <p>No. Section 17(5)(h) of the CGST Act says input tax credit is not available on goods lost, stolen, destroyed, written off or disposed of by way of gift or free samples. Rule 56(2) also expects these goods to appear in your stock account. Ask your CA how to reverse the credit.</p>
+        </details>
+
+        <div class="step-card article-cta">
+          <span class="sec-eyebrow">Ideator Labs advisory</span>
+          <h3 style="font-size:22px;font-weight:700;color:var(--text-primary);margin-bottom:10px;">Want to know how much money sits on your shelves?</h3>
+          <p style="font-size:14.5px;color:var(--text-secondary);line-height:1.6;margin-bottom:20px;">
+            Ideator Labs&rsquo; advisory starts with a free 25-minute call, then a fixed-fee diagnostic that finds where a business loses time or margin and what to fix first, then an optional build. The fee is agreed before we start.
+          </p>
+          <div class="article-cta-actions">
+            <a href="/contact/" class="btn-pill btn-primary">Book a free call <span class="arrow-slide">&rarr;</span></a>
+            <a href="/solutions/" class="btn-pill btn-secondary">How the diagnostic works</a>
+          </div>
+        </div>
+
+        <div class="article-sources">
+          <h2>Sources</h2>
+          <ul>
+            <li>CBIC, <a href="https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter8/section35_v1.00.html" target="_blank" rel="noopener">CGST Act, 2017, section 35: accounts and other records</a>: sub-section (1)(c) stock of goods; sub-section (6) tax on goods not accounted for (checked 2026-12-22).</li>
+            <li>CBIC, <a href="https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter5/section17_v1.00.html" target="_blank" rel="noopener">CGST Act, 2017, section 17: apportionment of credit and blocked credits</a>: clause (5)(h), goods lost, stolen, destroyed, written off or disposed of by way of gift or free samples (checked 2026-12-22).</li>
+            <li>CBIC, <a href="https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter7/rule56_v1.00.html" target="_blank" rel="noopener">CGST Rules, 2017, rule 56: maintenance of accounts by registered persons</a>: sub-rule (2), contents of the stock account; composition taxpayers excluded (checked 2026-12-22).</li>
+            <li>ICAI Board of Studies, <a href="https://live.icai.org/bos/vcc/pdf/Material_Cost.pdf" target="_blank" rel="noopener">Material cost: practice questions and solutions</a>: re-order level = maximum re-order period &times; maximum consumption per day; maximum stock level formula (checked 2026-12-22).</li>
+            <li>ICAI Eastern India Regional Council, <a href="https://www.eirc-icai.org/uploads/background_materials/AS%202_1777005077.pdf" target="_blank" rel="noopener">Refresher course on accounting standards: AS 2, valuation of inventories</a> (23 April 2026): para 5, lower of cost and net realisable value, item by item; missing ageing analysis listed among common errors (checked 2026-12-22). Training material, not the standard itself.</li>
+          </ul>
+        </div>
+        <p>Read next: <a href="/blog/retail/">all retail articles</a> &middot; <a href="/blog/what-is-stock-variance-in-a-restaurant.html">what is stock variance in a restaurant</a> &middot; <a href="/blog/evaluate-technology-for-your-business.html">how to tell if a new tool will pay off</a> &middot; <a href="/industries/#retail">retail at Ideator Labs</a>.</p>
+      </div>
+  <!-- related:start (written by scripts/build_blog.py) -->
+          <aside class="post-related" aria-label="Related articles">
+            <div class="post-related-head"><h2>Related</h2><a class="arrow-link" href="/blog/retail/">More on Retail &rarr;</a></div>
+            <div class="blog-grid"><a class="blog-card" href="/blog/ca-firms-reclaim-hours-with-ai.html" data-cluster="ca-firms">
+            <span class="blog-card-cover"><img src="/assets/images/blog/ca-firms-reclaim-hours-with-ai.svg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span>
+            <span class="blog-card-body">
+            <span class="blog-card-topic">CA and accounting firms</span>
+            <span class="blog-card-title">Where CA firms lose hours every week, and how AI gives them back</span>
+            <span class="blog-card-dek">The time goes into data work, not advice. Here is where it hides and how to win it back one task at a time.</span>
+            <span class="blog-card-meta">4 min read &middot; 17 Nov 2026<span class="blog-card-go" aria-hidden="true">Read &rarr;</span></span>
+            </span>
+          </a><a class="blog-card" href="/blog/d2c-true-margin-per-order.html" data-cluster="d2c">
+            <span class="blog-card-cover"><img src="/assets/images/blog/d2c-true-margin-per-order.svg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span>
+            <span class="blog-card-body">
+            <span class="blog-card-topic">D2C brands</span>
+            <span class="blog-card-title">Your D2C brand’s real problem isn’t ads, it’s true margin per order</span>
+            <span class="blog-card-dek">Before you change the ads, find out what each order really leaves you with.</span>
+            <span class="blog-card-meta">8 min read &middot; 20 Dec 2026<span class="blog-card-go" aria-hidden="true">Read &rarr;</span></span>
+            </span>
+          </a><a class="blog-card" href="/blog/furnitrail/furniture-showroom-walk-in-follow-up.html" data-cluster="furnitrail">
+            <span class="blog-card-cover"><img src="/assets/images/blog/furniture-showroom-walk-in-follow-up.svg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span>
+            <span class="blog-card-body">
+            <span class="blog-card-topic">FurniTrail</span>
+            <span class="blog-card-title">Why furniture showrooms lose walk-in buyers, and how to follow up</span>
+            <span class="blog-card-dek">What to capture at the door, what to send, and when.</span>
+            <span class="blog-card-meta">7 min read &middot; 19 Nov 2026<span class="blog-card-go" aria-hidden="true">Read &rarr;</span></span>
+            </span>
+          </a></div>
+            <p class="post-hww">How this article was researched and checked: <a href="/blog/how-we-write/">How we write</a>.</p>
+          </aside>
+          <!-- related:end -->
+        </article>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer-sec fx" data-shell="2"><div class="container"><div class="fx-top"><div class="fx-brand"><a href="/" class="brand-area" aria-label="Ideator Labs home"><svg class="brand-hex" viewBox="0 0 32 32" aria-hidden="true"><path class="bh-hex" d="M16 2.2 27.9 9.1v13.8L16 29.8 4.1 22.9V9.1z"/><path class="bh-net" d="M11 15.2 16 9.4l5 3.8z"/><rect class="bh-bar" x="9.5" y="17" width="3" height="6.4" rx="1.5"/><rect class="bh-bar" x="14.5" y="12.4" width="3" height="11" rx="1.5"/><rect class="bh-bar" x="19.5" y="15" width="3" height="8.4" rx="1.5"/><circle class="bh-node" cx="11" cy="15.2" r="1.5"/><circle class="bh-node bh-i" cx="16" cy="9.4" r="1.9"/><circle class="bh-node" cx="21" cy="13.2" r="1.5"/></svg><span>Ideator Labs</span></a><p>A studio for AI and data advisory, innovation and business intelligence. We build workflow products for sectors that still run on spreadsheets and WhatsApp.</p><div class="fx-social"><a href="https://github.com/ideatorlabs" target="_blank" rel="noopener" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a><a href="https://www.linkedin.com/company/ideator-labs" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a></div></div><div class="fx-cols"><div class="fx-col"><p class="fx-h">Products</p><ul><li><a href="/products/furnitrail/">FurniTrail</a></li><li><a href="/products/plumbline/">Plumbline</a></li><li><a href="/products/chairside/">Chairside</a></li><li><a href="/products/pollenrev/">PollenRev</a></li><li><a href="/products/docketbox/">Docketbox</a></li><li><a href="/products/profora/">Profora</a></li><li><a href="/products/carecadence/">CareCadence</a></li><li><a href="/products/cashtrail/">Cashtrail</a></li><li><a href="/products/taktline/">Taktline</a></li><li><a href="/products/freightproof/">FreightProof</a></li><li><a href="/products/">All products</a></li></ul></div><div class="fx-col"><p class="fx-h">Sectors</p><ul><li><a href="/industries/#furniture">Furniture showrooms</a></li><li><a href="/industries/#chains">QSR and café chains</a></li><li><a href="/industries/#salons">Salons and spas</a></li><li><a href="/industries/#retail">Sales teams and agencies</a></li><li><a href="/industries/#accounting">CA firms</a></li><li><a href="/industries/#healthcare">Clinics</a></li><li><a href="/industries/#finance">Lenders and credit teams</a></li><li><a href="/industries/#manufacturing">Manufacturing plants</a></li><li><a href="/industries/#logistics">Logistics and freight</a></li></ul></div><div class="fx-col"><p class="fx-h">Advisory</p><ul><li><a href="/solutions/">AI and data advisory</a></li><li><a href="/research/">Research</a></li><li><a href="/open-source/">Open source</a></li><li><a href="/open-source/#cortex">CORTEX</a></li><li><a href="/open-source/#yamcp">YAMCP</a></li></ul></div><div class="fx-col"><p class="fx-h">Resources</p><ul><li><a href="/blog/">Blog</a></li><li><a href="/blog/how-we-write/">How we write</a></li><li><a href="/blog/feed.xml">RSS feed</a></li><li><a href="/llms.txt">llms.txt</a></li></ul></div><div class="fx-col"><p class="fx-h">Company</p><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/contact/">Book a demo</a></li><li><a href="/security.html">Security</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/terms.html">Terms</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div></div></div><div class="footer-bottom-row"><div>&copy; 2026 Ideator Labs. Made in India.</div><div class="footer-legal-links"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/sitemap.xml">Sitemap</a></div></div></div></footer>
+
+  <!-- Search Modal -->
+  <div class="search-modal-backdrop" id="searchModalBackdrop" role="dialog" aria-modal="true" aria-label="Site Search">
+    <div class="search-modal">
+      <div class="search-input-box">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="search" id="globalSearchInput" placeholder="Search products, advisory, blog… (Esc to close)" aria-label="Search the site">
+      </div>
+      <div class="search-results-list" id="searchResultsList"></div>
+    </div>
+  </div>
+
+  <script src="/assets/js/main.js?v=20261222a"></script>
+  <script>
+    // Reading Progress Indicator
+    window.addEventListener('scroll', () => {
+      const bar = document.getElementById('readingProgress');
+      if (!bar) return;
+      const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = totalHeight > 0 ? (window.scrollY / totalHeight) * 100 : 0;
+      bar.style.width = Math.min(progress, 100) + '%';
+    }, { passive: true });
+  </script>
+</body>
+</html>

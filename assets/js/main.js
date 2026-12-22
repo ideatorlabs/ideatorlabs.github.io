@@ -39,6 +39,7 @@
     { title: "Data engineering articles", category: "Blog", url: "/blog/data-engineering/", desc: "How business data moves, breaks and gets fixed: feeds, pipelines and the checks that keep reports honest." },
     { title: "Innovation articles", category: "Blog", url: "/blog/innovation/", desc: "Picking, testing and shipping new tools without a big IT project, and knowing when not to." },
     { title: "Advisory articles", category: "Blog", url: "/blog/advisory/", desc: "How a fixed-fee diagnostic works, what it looks at, and how firms decide what to fix first." },
+    { title: "Retail articles", category: "Blog", url: "/blog/retail/", desc: "Showrooms and stores: following up with visitors, knowing what sells, and running the day on real numbers." },
     { title: "QSR and caf\u00e9 chains articles", category: "Blog", url: "/blog/qsr-chains/", desc: "Running many outlets on the same numbers: stock variance, cash, audits and licences, outlet by outlet." },
     { title: "CA and accounting firms articles", category: "Blog", url: "/blog/ca-firms/", desc: "Where accounting practices lose hours to matching, re-typing and chasing, and how to win them back." },
     { title: "D2C brands articles", category: "Blog", url: "/blog/d2c/", desc: "The real margin on each order, after returns, shipping, fees and ads." },
@@ -70,6 +71,7 @@
     { title: "What is an AI readiness diagnostic, and does a small firm need one?", category: "Blog", url: "/blog/what-is-an-ai-readiness-diagnostic.html", desc: "What it looks at, what you should get at the end, and when you can skip it." },
     { title: "How small businesses find, score and follow up B2B leads", category: "Blog", url: "/blog/pollenrev/find-score-follow-up-b2b-leads.html", desc: "Where leads come from, who to contact first, the outreach rules and follow-ups." },
     { title: "How many businesses use AI, and for what? What official surveys show", category: "Blog", url: "/blog/how-many-businesses-use-ai.html", desc: "Government and World Bank surveys from 2026, side by side: who uses AI, what for, and what holds the rest back." },
+    { title: "How a shop sets reorder levels and clears dead stock: a step-by-step guide", category: "Blog", url: "/blog/reorder-levels-dead-stock-retail-shop.html", desc: "Work out when to reorder each item, spot the stock that has stopped selling, and clear it the way GST and your books expect." },
     // blog:end
     { title: "Ideator Labs home", category: "Home", url: "/", desc: "A studio for AI and data advisory, innovation and business intelligence." },
     { title: "How we work", category: "Home", url: "/#approach", desc: "Research, then a small working prototype, then a product for that sector." },

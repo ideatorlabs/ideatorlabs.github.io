@@ -4,8 +4,17 @@
   <link href="https://ideatorlabs.github.io/blog/"/>
   <link rel="self" href="https://ideatorlabs.github.io/blog/feed.xml"/>
   <id>https://ideatorlabs.github.io/blog/</id>
-  <updated>2026-12-21T00:00:00Z</updated>
+  <updated>2026-12-22T00:00:00Z</updated>
   <author><name>Ideator Labs</name></author>
+  <entry>
+    <title>How a shop sets reorder levels and clears dead stock: a step-by-step guide</title>
+    <link href="https://ideatorlabs.github.io/blog/reorder-levels-dead-stock-retail-shop.html"/>
+    <id>https://ideatorlabs.github.io/blog/reorder-levels-dead-stock-retail-shop.html</id>
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Work out when to reorder each item, spot the stock that has stopped selling, and clear it the way GST and your books expect.</summary>
+    <category term="Retail"/>
+  </entry>
   <entry>
     <title>What is an AI readiness diagnostic, and does a small firm need one?</title>
     <link href="https://ideatorlabs.github.io/blog/what-is-an-ai-readiness-diagnostic.html"/>
