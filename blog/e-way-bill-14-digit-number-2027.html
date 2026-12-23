@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>14-digit e-way bill numbers from 1 Jan 2027 | Ideator Labs</title>
+  <meta name="description" content="From 1 January 2027 e-way bill numbers grow from 12 to 14 digits. Who it hits, what to test in spreadsheets, ERPs and transport systems, with GSTN sources.">
+  <link rel="canonical" href="https://ideatorlabs.github.io/blog/e-way-bill-14-digit-number-2027.html">
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Ideator Labs">
+  <meta property="og:title" content="E-way bill numbers go to 14 digits from 1 January 2027: what shippers and transporters should check">
+  <meta property="og:description" content="From 1 January 2027 e-way bill numbers grow from 12 to 14 digits. Who it hits, what to test in spreadsheets, ERPs and transport systems, with GSTN sources.">
+  <meta property="og:url" content="https://ideatorlabs.github.io/blog/e-way-bill-14-digit-number-2027.html">
+  <meta property="og:image" content="https://ideatorlabs.github.io/og-image.png">
+  <meta property="article:published_time" content="2026-12-23">
+  <meta property="article:modified_time" content="2026-12-23">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="E-way bill numbers go to 14 digits from 1 January 2027: what shippers and transporters should check">
+  <meta name="twitter:description" content="From 1 January 2027 e-way bill numbers grow from 12 to 14 digits. Who it hits, what to test in spreadsheets, ERPs and transport systems, with GSTN sources.">
+  <meta name="twitter:image" content="https://ideatorlabs.github.io/og-image.png">
+  <link rel="stylesheet" href="/assets/css/main.css?v=20261125a">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#FFFFFF">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "E-way bill numbers go to 14 digits from 1 January 2027: what shippers and transporters should check",
+      "description": "From 1 January 2027 e-way bill numbers grow from 12 to 14 digits. Who it hits, what to test in spreadsheets, ERPs and transport systems, with GSTN sources.",
+      "image": "https://ideatorlabs.github.io/og-image.png",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "about": {
+        "@type": "Thing",
+        "name": "E-way bill number format change (GST, India), effective 1 January 2027"
+      },
+      "mentions": {
+        "@type": "Service",
+        "@id": "https://ideatorlabs.github.io/solutions/#service",
+        "name": "Ideator Labs advisory"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://ideatorlabs.github.io/blog/e-way-bill-14-digit-number-2027.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://ideatorlabs.github.io/#organization",
+        "name": "Ideator Labs",
+        "url": "https://ideatorlabs.github.io/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://ideatorlabs.github.io/#organization",
+        "name": "Ideator Labs",
+        "url": "https://ideatorlabs.github.io/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ideatorlabs.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://ideatorlabs.github.io/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Logistics and supply chain",
+          "item": "https://ideatorlabs.github.io/blog/logistics/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "E-way bill numbers go to 14 digits from 1 January 2027: what shippers and transporters should check",
+          "item": "https://ideatorlabs.github.io/blog/e-way-bill-14-digit-number-2027.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "When do e-way bill numbers become 14 digits?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "From 1 January 2027, per GSTN's advisory of 4 November 2026. E-way bill numbers go from 12 to 14 digits and consolidated e-way bill numbers from 10 to 11 digits. NIC added the new formats to the e-way bill sandbox APIs on 23 November 2026."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to do anything if I make e-way bills on the portal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The portal itself handles the new number. The work is in what happens after: any spreadsheet, ERP, transport or billing system, form or report that stores, checks or matches e-way bill numbers must accept 14 digits, and both lengths while older bills are still in your records."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the 14-digit number change when an e-way bill is needed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. GSTN's advisory changes only the length of the number. It says nothing about when an e-way bill is required, its validity, or the details you fill in."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    #readingProgress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      background: #14161B;
+      z-index: 9999;
+      width: 0%;
+      transition: width 0.1s ease;
+    }
+    .article-wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 56px 24px 80px;
+    }
+    .article-meta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .article-meta-text {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+    .article-content {
+      font-size: 16.5px;
+      line-height: 1.8;
+      color: var(--text-secondary);
+    }
+    .article-content h2 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin: 40px 0 16px;
+    }
+    .article-content p {
+      margin-bottom: 20px;
+    }
+    .article-content details {
+      border-bottom: 1px solid var(--border-light);
+      padding: 10px 0;
+    }
+    .article-content summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .article-content details p {
+      margin: 10px 0 6px;
+    }
+    .article-content ul,
+    .article-content ol {
+      margin: 0 0 24px 24px;
+      display: grid;
+      gap: 10px;
+    }
+    .article-content li strong {
+      color: var(--text-primary);
+    }
+    .article-content a {
+      color: var(--accent-purple);
+      font-weight: 600;
+    }
+    .article-takeaways {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-left: 3px solid var(--accent-purple);
+      border-radius: 0 12px 12px 0;
+      padding: 20px 24px 4px;
+      margin: 8px 0 32px;
+    }
+    .article-takeaways h2 {
+      font-size: 17px;
+      margin: 0 0 10px;
+    }
+    .article-example {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 20px 24px 4px;
+      margin: 8px 0 28px;
+      font-size: 15.5px;
+    }
+    .article-sources {
+      border-top: 1px solid var(--border-light);
+      margin-top: 40px;
+      padding-top: 8px;
+      font-size: 14px;
+    }
+    .article-sources h2 {
+      font-size: 17px;
+      margin: 20px 0 10px;
+    }
+    .article-cta {
+      background: var(--bg-secondary);
+      margin: 48px 0 0;
+      padding: 32px;
+      border: 1px solid #CBD5E1;
+    }
+    .article-cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .table-scroll {
+      overflow-x: auto;
+      margin: 8px 0 24px;
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+    }
+    .compare-table {
+      width: 100%;
+      min-width: 640px;
+      border-collapse: collapse;
+      font-size: 14px;
+      line-height: 1.55;
+    }
+    .compare-table th,
+    .compare-table td {
+      text-align: left;
+      vertical-align: top;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border-light);
+    }
+    .compare-table tr:last-child td {
+      border-bottom: 0;
+    }
+  </style>
+  <link rel="alternate" type="application/atom+xml" title="Ideator Labs blog" href="/blog/feed.xml">
+</head>
+<body>
+
+  <div id="readingProgress" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="topbar">
+    <div class="container nav-wrap">
+      <a href="/" class="brand-area" aria-label="Ideator Labs Home">
+        <svg class="brand-hex" viewBox="0 0 32 32" aria-hidden="true"><path class="bh-hex" d="M16 2.2 27.9 9.1v13.8L16 29.8 4.1 22.9V9.1z"/><path class="bh-net" d="M11 15.2 16 9.4l5 3.8z"/><rect class="bh-bar" x="9.5" y="17" width="3" height="6.4" rx="1.5"/><rect class="bh-bar" x="14.5" y="12.4" width="3" height="11" rx="1.5"/><rect class="bh-bar" x="19.5" y="15" width="3" height="8.4" rx="1.5"/><circle class="bh-node" cx="11" cy="15.2" r="1.5"/><circle class="bh-node bh-i" cx="16" cy="9.4" r="1.9"/><circle class="bh-node" cx="21" cy="13.2" r="1.5"/></svg>
+        <span>Ideator Labs</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Primary Navigation" data-shell="2"><div class="nx-drop"><a href="/products/" aria-haspopup="true">Products<svg class="nx-chev" width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="nx-panel nx-wide" role="group" aria-label="Products"><p class="nx-head">Products by sector</p><ul class="nx-grid"><li><a class="nx-item" href="/products/furnitrail/"><span class="nx-mono" style="--mc:#1E4D3B;width:30px;height:30px" aria-hidden="true">F</span><span><b>FurniTrail</b><small>Showroom operations for furniture stores</small></span></a></li><li><a class="nx-item" href="/products/plumbline/"><span class="nx-mono" style="--mc:#0E3B43;width:30px;height:30px" aria-hidden="true">P</span><span><b>Plumbline</b><small>Operations suite for QSR and café chains</small></span></a></li><li><a class="nx-item" href="/products/chairside/"><span class="nx-mono" style="--mc:#6B2D55;width:30px;height:30px" aria-hidden="true">C</span><span><b>Chairside</b><small>Packages, due-backs and commission for salons</small></span></a></li><li><a class="nx-item" href="/products/pollenrev/"><span class="nx-mono" style="--mc:#3563D5;width:30px;height:30px" aria-hidden="true">P</span><span><b>PollenRev</b><small>Lead finding, outreach and deal pipeline</small></span></a></li><li><a class="nx-item" href="/products/docketbox/"><span class="nx-mono" style="--mc:#0F766E;width:30px;height:30px" aria-hidden="true">D</span><span><b>Docketbox</b><small>Compliance task tracker for CA firms</small></span></a></li><li><a class="nx-item" href="/products/profora/"><span class="nx-mono" style="--mc:#2350C8;width:30px;height:30px" aria-hidden="true">P</span><span><b>Profora</b><small>Profit leak tracking for D2C brands</small></span></a></li><li><a class="nx-item" href="/products/carecadence/"><span class="nx-mono" style="--mc:#BE123C;width:30px;height:30px" aria-hidden="true">C</span><span><b>CareCadence</b><small>Follow-ups, dues and claims for clinics</small></span></a></li><li><a class="nx-item" href="/products/cashtrail/"><span class="nx-mono" style="--mc:#047857;width:30px;height:30px" aria-hidden="true">C</span><span><b>Cashtrail</b><small>Bank statement review for credit teams</small></span></a></li><li><a class="nx-item" href="/products/taktline/"><span class="nx-mono" style="--mc:#C2410C;width:30px;height:30px" aria-hidden="true">T</span><span><b>Taktline</b><small>Stops, maintenance and stock for plants</small></span></a></li><li><a class="nx-item" href="/products/freightproof/"><span class="nx-mono" style="--mc:#B45309;width:30px;height:30px" aria-hidden="true">F</span><span><b>FreightProof</b><small>Freight bill claims tracked to recovery</small></span></a></li></ul><a class="nx-all" href="/products/">All products &rarr;</a></div></div><a href="/solutions/">Advisory</a><div class="nx-drop"><a href="/industries/" aria-haspopup="true">Sectors<svg class="nx-chev" width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="nx-panel" role="group" aria-label="Sectors"><p class="nx-head">Who we build for</p><ul class="nx-list"><li><a class="nx-item nx-plain" href="/industries/#furniture"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Furniture showrooms</b></a></li><li><a class="nx-item nx-plain" href="/industries/#chains"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>QSR and café chains</b></a></li><li><a class="nx-item nx-plain" href="/industries/#salons"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Salons and spas</b></a></li><li><a class="nx-item nx-plain" href="/industries/#retail"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Sales teams and agencies</b></a></li><li><a class="nx-item nx-plain" href="/industries/#accounting"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>CA firms</b></a></li><li><a class="nx-item nx-plain" href="/industries/#healthcare"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Clinics</b></a></li><li><a class="nx-item nx-plain" href="/industries/#finance"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Lenders and credit teams</b></a></li><li><a class="nx-item nx-plain" href="/industries/#manufacturing"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Manufacturing plants</b></a></li><li><a class="nx-item nx-plain" href="/industries/#logistics"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Logistics and freight</b></a></li></ul><a class="nx-all" href="/industries/">All sectors &rarr;</a></div></div><a href="/research/">Research</a><a href="/open-source/">Open source</a><a href="/blog/" class="active">Blog</a><a href="/about/">About</a></nav>
+
+      <div class="nav-right">
+        <button class="btn-search" id="searchTrigger" aria-label="Search (Cmd+K)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+        <a href="/contact/" class="btn-nav-cta">
+          Talk to us &rarr;
+        </a>
+        <button class="nav-toggle-btn" id="mobileNavToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-drawer" id="mobileDrawer" data-shell="2"><details class="md-group"><summary>Products</summary><a class="md-sub" href="/products/furnitrail/"><span class="nx-mono" style="--mc:#1E4D3B;width:22px;height:22px" aria-hidden="true">F</span>FurniTrail</a><a class="md-sub" href="/products/plumbline/"><span class="nx-mono" style="--mc:#0E3B43;width:22px;height:22px" aria-hidden="true">P</span>Plumbline</a><a class="md-sub" href="/products/chairside/"><span class="nx-mono" style="--mc:#6B2D55;width:22px;height:22px" aria-hidden="true">C</span>Chairside</a><a class="md-sub" href="/products/pollenrev/"><span class="nx-mono" style="--mc:#3563D5;width:22px;height:22px" aria-hidden="true">P</span>PollenRev</a><a class="md-sub" href="/products/docketbox/"><span class="nx-mono" style="--mc:#0F766E;width:22px;height:22px" aria-hidden="true">D</span>Docketbox</a><a class="md-sub" href="/products/profora/"><span class="nx-mono" style="--mc:#2350C8;width:22px;height:22px" aria-hidden="true">P</span>Profora</a><a class="md-sub" href="/products/carecadence/"><span class="nx-mono" style="--mc:#BE123C;width:22px;height:22px" aria-hidden="true">C</span>CareCadence</a><a class="md-sub" href="/products/cashtrail/"><span class="nx-mono" style="--mc:#047857;width:22px;height:22px" aria-hidden="true">C</span>Cashtrail</a><a class="md-sub" href="/products/taktline/"><span class="nx-mono" style="--mc:#C2410C;width:22px;height:22px" aria-hidden="true">T</span>Taktline</a><a class="md-sub" href="/products/freightproof/"><span class="nx-mono" style="--mc:#B45309;width:22px;height:22px" aria-hidden="true">F</span>FreightProof</a><a class="md-sub" href="/products/">All products &rarr;</a></details><a href="/industries/">Sectors</a><a href="/solutions/">Advisory</a><a href="/research/">Research</a><a href="/open-source/">Open source</a><a href="/blog/">Blog</a><a href="/about/">About</a><a href="/contact/" class="md-cta">Talk to us &rarr;</a></div>
+
+  <main>
+
+    <article class="article-wrap post-grid">
+      <div class="reveal" style="margin-bottom:32px;">
+        <nav aria-label="Breadcrumb" style="font-size:13px;color:var(--text-muted);margin-bottom:16px;">
+            <a href="/" style="color:var(--text-muted);">Home</a> &rsaquo;
+            <a href="/blog/" style="color:var(--text-muted);">Blog</a> &rsaquo;
+            <a href="/blog/logistics/" style="color:var(--text-muted);">Logistics and supply chain</a>
+          </nav>
+        <div class="article-meta">
+          <span class="article-meta-text"><em>Logistics and supply chain</em> &middot; <em>News</em></span>
+          <span class="article-meta-text">Published <time datetime="2026-12-23">23 Dec 2026</time> &middot; Updated <time datetime="2026-12-23">23 Dec 2026</time> &middot; 8 min read</span>
+        </div>
+        <h1 class="sec-title" style="font-size:clamp(30px, 4.2vw, 44px);line-height:1.18;">
+          E-way bill numbers go to 14 digits from 1 January 2027: what shippers and transporters should check
+        </h1>
+        <p class="sec-subtitle" style="font-size:18px;margin-bottom:0;">
+          As of 23 December 2026: what GSTN changed, who it hits, and what to test in your spreadsheets, ERP and transport software before 1 January.
+        </p>
+      </div>
+      <!-- cover:start (written by scripts/build_blog.py) -->
+      <figure class="post-cover" data-cluster="logistics"><img src="/assets/images/blog/e-way-bill-14-digit-number-2027.svg" alt="" width="1200" height="630" fetchpriority="high"></figure>
+      <nav class="post-toc" aria-label="In this article"><span class="post-toc-title">In this article</span><ol><li><a href="#in-short">In short</a></li><li><a href="#what-changed">What exactly changes, and from when?</a></li><li><a href="#why">Why is GSTN making the number longer?</a></li><li><a href="#who-it-hits">Who does it affect?</a></li><li><a href="#what-to-check">What should you check before 1 January?</a></li><li><a href="#old-bills">What happens to e-way bills made before 1 January?</a></li><li><a href="#other-changes">What else changes on e-way bills and e-invoices around now?</a></li><li><a href="#common-mistakes">What are the common mistakes?</a></li><li><a href="#questions-owners-ask">Questions owners ask</a></li></ol></nav>
+      <!-- cover:end -->
+      <div class="article-content reveal reveal-up delay-1">
+        <p>From 1 January 2027, new e-way bill numbers will be 14 digits long instead of 12, and consolidated e-way bill numbers 11 digits instead of 10, according to <a href="https://einv-apisandbox.nic.in/downloads/ewb_no_14digits_advisory.pdf" target="_blank" rel="noopener">GSTN&rsquo;s advisory of 4 November 2026</a>. When you need an e-way bill does not change. What can break is any spreadsheet, ERP, transport system or form of yours that expects the old length, so test it before the first bill of the new year.</p>
+
+        <div class="article-takeaways">
+          <h2 id="in-short">In short</h2>
+          <ul>
+            <li>E-way bill number: 12 &rarr; 14 digits. Consolidated e-way bill number: 10 &rarr; 11 digits. From 1 January 2027.</li>
+            <li>The new formats have been in NIC&rsquo;s sandbox APIs since 23 November 2026, so software that talks to the e-way bill system can be tested now.</li>
+            <li>For some weeks your records will hold both lengths, because older bills stay valid and can be extended. Every check, lookup and report has to accept both.</li>
+          </ul>
+        </div>
+
+        <h2 id="what-changed">What exactly changes, and from when?</h2>
+        <p>GSTN&rsquo;s advisory, dated 4 November 2026, sets out two changes with effect from 1 January 2027. The advisory calls them &ldquo;proposed&rdquo;; NIC has since released them for testing, and its release notes list no later change to the date (checked 23 December 2026).</p>
+        <div class="table-scroll">
+          <table class="compare-table">
+            <thead><tr><th>Document</th><th>Number today</th><th>Number from 1 January 2027</th></tr></thead>
+            <tbody>
+              <tr><td>E-way bill (EWB)</td><td>12 digits</td><td>14 digits</td></tr>
+              <tr><td>Consolidated e-way bill (CEWB)</td><td>10 digits</td><td>11 digits</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The dates so far: GSTN advisory on 4 November 2026; the new formats in NIC&rsquo;s E-Way Bill 2 and E-Invoice 2 sandbox APIs on 23 November 2026, per the <a href="https://einv-apisandbox.nic.in/release-notes.html" target="_blank" rel="noopener">NIC e-invoice developer portal release notes</a>; live from 1 January 2027.</p>
+
+        <h2 id="why">Why is GSTN making the number longer?</h2>
+        <p>Because the current numbers are running out. The advisory says that, given the volume of e-way bills generated, the existing numbering capacity is expected to be exhausted. Nothing else about the e-way bill changes in this advisory: not when one is needed, its validity, or the Part A and Part B details.</p>
+
+        <h2 id="who-it-hits">Who does it affect?</h2>
+        <p>Anyone who generates, stores, checks or matches e-way bill numbers. GSTN addresses taxpayers, GST Suvidha Providers, ERP and software providers and API integrators by name. In practice that means:</p>
+        <ul>
+          <li><strong>Shippers</strong> (manufacturers, distributors, traders) who generate e-way bills through the portal, bulk Excel upload, an ERP or a GSP.</li>
+          <li><strong>Transporters</strong> who update Part B, change vehicles or make consolidated e-way bills for a truckload.</li>
+          <li><strong>3PLs, warehouses and courier aggregators</strong> who record the number against each consignment or LR.</li>
+          <li><strong>Accounts teams</strong> who match freight bills, invoices and e-way bills, and the CA firms who review them.</li>
+          <li><strong>Software vendors</strong>: ERP, billing, transport and warehouse systems, and anyone with an API connection to the e-way bill system.</li>
+        </ul>
+        <p>If you make every e-way bill by hand on the portal and never copy the number anywhere, there is little to do. Most businesses copy it somewhere.</p>
+
+        <h2 id="what-to-check">What should you check before 1 January?</h2>
+        <ol>
+          <li><strong>Find every place the number lives.</strong> Invoices, LRs and delivery challans, the dispatch register, the freight bill check, ERP fields, transport software, reports, and any form a driver or warehouse fills in.</li>
+          <li><strong>Remove fixed-length checks.</strong> A rule that says &ldquo;exactly 12 digits&rdquo; (or 10 for a consolidated bill) will reject every new number. Change it to accept 12 or 14 (10 or 11).</li>
+          <li><strong>Widen fields and columns.</strong> Database columns, ERP custom fields and print templates sized for 12 characters will cut the number off.</li>
+          <li><strong>Keep the number as text in spreadsheets.</strong> Excel turns long numbers into scientific notation (like 1.23E+15) unless the cell is formatted as text, and keeps only 15 significant digits, per <a href="https://support.microsoft.com/en-us/office/keeping-leading-zeros-and-large-numbers-1bf7b935-36e1-4985-842f-5dfa51f85fe7" target="_blank" rel="noopener">Microsoft&rsquo;s own help page</a>. Store e-way bill numbers as text so lookups and matches don&rsquo;t fail.</li>
+          <li><strong>Check imports and exports.</strong> CSV uploads, bulk-generation sheets and API responses should carry the full 14 digits without padding or rounding.</li>
+          <li><strong>Ask your software vendor in writing</strong> whether they have tested the new format in NIC&rsquo;s sandbox, and when their update goes live.</li>
+          <li><strong>Plan the first week.</strong> Have someone check the first few e-way bills of 1 January end to end: generated, printed, matched to the invoice and the freight bill.</li>
+        </ol>
+
+        <h2 id="old-bills">What happens to e-way bills made before 1 January?</h2>
+        <p>The advisory does not say they will be renumbered, so assume they keep their 12 digits. They will sit next to 14-digit numbers in your records for a while: an e-way bill can be extended for up to 360 days from the date it was generated, under the limits in <a href="https://docs.ewaybillgst.gov.in/Documents/Advisory_on_Updates_to_EWB-updated.pdf" target="_blank" rel="noopener">the NIC/GSTN advisory on e-way bill updates</a> that took effect in January 2025. Any search, report or match has to handle both lengths.</p>
+
+        <h2 id="other-changes">What else changes on e-way bills and e-invoices around now?</h2>
+        <ul>
+          <li><strong>Metro rail as a transport mode</strong> (from 1 November 2026). Notification 05/2026&ndash;Central Tax added metro rail under rule 138(2A) of the CGST Rules; the e-way bill system now offers it as a mode, and the transport document number is mandatory when it is chosen (<a href="https://docs.ewaybillgst.gov.in/Documents/MetroAdvisory.pdf" target="_blank" rel="noopener">GSTN advisory, 20 November 2026</a>).</li>
+          <li><strong>E-invoices for reverse-charge self-invoices</strong> (from 1 January 2027). Businesses with aggregate annual turnover of &#8377;5 crore and above, the current e-invoicing threshold, must report self-invoices for specified purchases from unregistered persons (supply type RCMDOM) and for import of services (RCMIMP) to an invoice registration portal. Reporting has been voluntary since 15 December 2026 and is mandatory from 1 January 2027 (<a href="https://einv-apisandbox.nic.in/downloads/RCM%20Advisory.pdf" target="_blank" rel="noopener">GSTN advisory, 16 October 2026</a>; <a href="https://einv-apisandbox.nic.in/downloads/RCM%20Advisory%2001012027.pdf" target="_blank" rel="noopener">GSTN advisory, 17 November 2026</a>). NIC&rsquo;s release notes say no e-way bill is generated from these invoices. The exact scope is in Notification 04/2026&ndash;Central Tax; ask your CA which of your purchases it covers.</li>
+        </ul>
+
+        <h2 id="common-mistakes">What are the common mistakes?</h2>
+        <ul>
+          <li><strong>Assuming the portal change is enough.</strong> The portal will issue the new number; your own systems still have to accept it.</li>
+          <li><strong>Testing only new bills.</strong> Reports and matches that mix old 12-digit and new 14-digit numbers break more often than generation does.</li>
+          <li><strong>Leaving numbers in General-format cells</strong>, where they show as scientific notation and stop matching.</li>
+          <li><strong>Waiting for the vendor to call.</strong> Ask now, with the date in writing.</li>
+        </ul>
+
+        <h2 id="questions-owners-ask">Questions owners ask</h2>
+        <details>
+          <summary>When do e-way bill numbers become 14 digits?</summary>
+          <p>From 1 January 2027, per GSTN&rsquo;s advisory of 4 November 2026. E-way bill numbers go from 12 to 14 digits and consolidated e-way bill numbers from 10 to 11 digits. NIC added the new formats to the e-way bill sandbox APIs on 23 November 2026.</p>
+        </details>
+        <details>
+          <summary>Do I need to do anything if I make e-way bills on the portal?</summary>
+          <p>The portal itself handles the new number. The work is in what happens after: any spreadsheet, ERP, transport or billing system, form or report that stores, checks or matches e-way bill numbers must accept 14 digits, and both lengths while older bills are still in your records.</p>
+        </details>
+        <details>
+          <summary>Does the 14-digit number change when an e-way bill is needed?</summary>
+          <p>No. GSTN&rsquo;s advisory changes only the length of the number. It says nothing about when an e-way bill is required, its validity, or the details you fill in.</p>
+        </details>
+
+        <div class="step-card article-cta">
+          <span class="sec-eyebrow">Ideator Labs advisory</span>
+          <h3 style="font-size:22px;font-weight:700;color:var(--text-primary);margin-bottom:10px;">Not sure where e-way bill numbers sit in your systems?</h3>
+          <p style="font-size:14.5px;color:var(--text-secondary);line-height:1.6;margin-bottom:20px;">
+            Ideator Labs&rsquo; advisory starts with a free 25-minute call, then a fixed-fee diagnostic that finds where a business loses time or margin and what to fix first, then an optional build. The fee is agreed before we start.
+          </p>
+          <div class="article-cta-actions">
+            <a href="/contact/" class="btn-pill btn-primary">Book a free call <span class="arrow-slide">&rarr;</span></a>
+            <a href="/solutions/" class="btn-pill btn-secondary">How the diagnostic works</a>
+          </div>
+        </div>
+
+        <p style="font-size:14px;color:var(--text-muted);">This is a summary of public GSTN and NIC notices as of 23 December 2026, not tax advice. Check the advisories and your CA before you change your process.</p>
+
+        <div class="article-sources">
+          <h2>Sources</h2>
+          <ul>
+            <li>GSTN, <a href="https://einv-apisandbox.nic.in/downloads/ewb_no_14digits_advisory.pdf" target="_blank" rel="noopener">Revision in e-way bill and consolidated e-way bill numbering formats w.e.f. 1 January 2027</a> (4 November 2026), as hosted on NIC&rsquo;s e-invoice developer portal (checked 2026-12-23). The GST portal&rsquo;s own news page refused our automated request.</li>
+            <li>NIC, <a href="https://einv-apisandbox.nic.in/release-notes.html" target="_blank" rel="noopener">e-invoice API developer portal: release notes</a>: 23 November 2026 (14-digit EWB and 11-digit CEWB in the sandbox APIs; metro rail mode) and 18 November 2026 (RCM self-invoice reporting dates) (checked 2026-12-23).</li>
+            <li>GSTN, <a href="https://docs.ewaybillgst.gov.in/Documents/MetroAdvisory.pdf" target="_blank" rel="noopener">Introduction of metro rail as an additional mode of transport in the e-way bill system</a> (20 November 2026), citing Notification 05/2026&ndash;Central Tax of 26 October 2026 (checked 2026-12-23).</li>
+            <li>GSTN, <a href="https://einv-apisandbox.nic.in/downloads/RCM%20Advisory.pdf" target="_blank" rel="noopener">Introduction of e-invoicing for recipient-generated self-invoices under reverse charge (RCMDOM, RCMIMP)</a> (16 October 2026) and <a href="https://einv-apisandbox.nic.in/downloads/RCM%20Advisory%2001012027.pdf" target="_blank" rel="noopener">Advisory on implementation from 1 January 2027</a> (17 November 2026), citing Notifications 04/2026 and 05/2026&ndash;Central Tax (checked 2026-12-23).</li>
+            <li>NIC / GSTN, <a href="https://docs.ewaybillgst.gov.in/Documents/Advisory_on_Updates_to_EWB-updated.pdf" target="_blank" rel="noopener">Updates to e-way bill and e-invoice systems</a> (effective 1 January 2025): 180-day limit on the base document date; extension up to 360 days from generation (checked 2026-12-23).</li>
+            <li>Microsoft Support, <a href="https://support.microsoft.com/en-us/office/keeping-leading-zeros-and-large-numbers-1bf7b935-36e1-4985-842f-5dfa51f85fe7" target="_blank" rel="noopener">Keeping leading zeros and large numbers</a> in Excel: 15 significant digits; scientific notation for long numbers (checked 2026-12-23).</li>
+          </ul>
+        </div>
+        <p>Read next: <a href="/blog/logistics/">all logistics articles</a> &middot; <a href="/blog/freightproof/freight-bill-audit-before-payment.html">how shippers check freight bills before paying</a> &middot; <a href="/blog/when-a-data-feed-breaks.html">why reports go wrong when a data feed breaks</a> &middot; <a href="/industries/#logistics">logistics at Ideator Labs</a>.</p>
+      </div>
+  <!-- related:start (written by scripts/build_blog.py) -->
+          <aside class="post-related" aria-label="Related articles">
+            <div class="post-related-head"><h2>Related</h2><a class="arrow-link" href="/blog/logistics/">More on Logistics and supply chain &rarr;</a></div>
+            <div class="blog-grid"><a class="blog-card" href="/blog/ca-firms-reclaim-hours-with-ai.html" data-cluster="ca-firms">
+            <span class="blog-card-cover"><img src="/assets/images/blog/ca-firms-reclaim-hours-with-ai.svg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span>
+            <span class="blog-card-body">
+            <span class="blog-card-topic">CA and accounting firms</span>
+            <span class="blog-card-title">Where CA firms lose hours every week, and how AI gives them back</span>
+            <span class="blog-card-dek">The time goes into data work, not advice. Here is where it hides and how to win it back one task at a time.</span>
+            <span class="blog-card-meta">4 min read &middot; 17 Nov 2026<span class="blog-card-go" aria-hidden="true">Read &rarr;</span></span>
+            </span>
+          </a><a class="blog-card" href="/blog/d2c-true-margin-per-order.html" data-cluster="d2c">
+            <span class="blog-card-cover"><img src="/assets/images/blog/d2c-true-margin-per-order.svg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span>
+            <span class="blog-card-body">
+            <span class="blog-card-topic">D2C brands</span>
+            <span class="blog-card-title">Your D2C brand’s real problem isn’t ads, it’s true margin per order</span>
+            <span class="blog-card-dek">Before you change the ads, find out what each order really leaves you with.</span>
+            <span class="blog-card-meta">8 min read &middot; 20 Dec 2026<span class="blog-card-go" aria-hidden="true">Read &rarr;</span></span>
+            </span>
+          </a><a class="blog-card" href="/blog/furnitrail/furniture-showroom-walk-in-follow-up.html" data-cluster="furnitrail">
+            <span class="blog-card-cover"><img src="/assets/images/blog/furniture-showroom-walk-in-follow-up.svg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span>
+            <span class="blog-card-body">
+            <span class="blog-card-topic">FurniTrail</span>
+            <span class="blog-card-title">Why furniture showrooms lose walk-in buyers, and how to follow up</span>
+            <span class="blog-card-dek">What to capture at the door, what to send, and when.</span>
+            <span class="blog-card-meta">7 min read &middot; 19 Nov 2026<span class="blog-card-go" aria-hidden="true">Read &rarr;</span></span>
+            </span>
+          </a></div>
+            <p class="post-hww">How this article was researched and checked: <a href="/blog/how-we-write/">How we write</a>.</p>
+          </aside>
+          <!-- related:end -->
+        </article>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer-sec fx" data-shell="2"><div class="container"><div class="fx-top"><div class="fx-brand"><a href="/" class="brand-area" aria-label="Ideator Labs home"><svg class="brand-hex" viewBox="0 0 32 32" aria-hidden="true"><path class="bh-hex" d="M16 2.2 27.9 9.1v13.8L16 29.8 4.1 22.9V9.1z"/><path class="bh-net" d="M11 15.2 16 9.4l5 3.8z"/><rect class="bh-bar" x="9.5" y="17" width="3" height="6.4" rx="1.5"/><rect class="bh-bar" x="14.5" y="12.4" width="3" height="11" rx="1.5"/><rect class="bh-bar" x="19.5" y="15" width="3" height="8.4" rx="1.5"/><circle class="bh-node" cx="11" cy="15.2" r="1.5"/><circle class="bh-node bh-i" cx="16" cy="9.4" r="1.9"/><circle class="bh-node" cx="21" cy="13.2" r="1.5"/></svg><span>Ideator Labs</span></a><p>A studio for AI and data advisory, innovation and business intelligence. We build workflow products for sectors that still run on spreadsheets and WhatsApp.</p><div class="fx-social"><a href="https://github.com/ideatorlabs" target="_blank" rel="noopener" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a><a href="https://www.linkedin.com/company/ideator-labs" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a></div></div><div class="fx-cols"><div class="fx-col"><p class="fx-h">Products</p><ul><li><a href="/products/furnitrail/">FurniTrail</a></li><li><a href="/products/plumbline/">Plumbline</a></li><li><a href="/products/chairside/">Chairside</a></li><li><a href="/products/pollenrev/">PollenRev</a></li><li><a href="/products/docketbox/">Docketbox</a></li><li><a href="/products/profora/">Profora</a></li><li><a href="/products/carecadence/">CareCadence</a></li><li><a href="/products/cashtrail/">Cashtrail</a></li><li><a href="/products/taktline/">Taktline</a></li><li><a href="/products/freightproof/">FreightProof</a></li><li><a href="/products/">All products</a></li></ul></div><div class="fx-col"><p class="fx-h">Sectors</p><ul><li><a href="/industries/#furniture">Furniture showrooms</a></li><li><a href="/industries/#chains">QSR and café chains</a></li><li><a href="/industries/#salons">Salons and spas</a></li><li><a href="/industries/#retail">Sales teams and agencies</a></li><li><a href="/industries/#accounting">CA firms</a></li><li><a href="/industries/#healthcare">Clinics</a></li><li><a href="/industries/#finance">Lenders and credit teams</a></li><li><a href="/industries/#manufacturing">Manufacturing plants</a></li><li><a href="/industries/#logistics">Logistics and freight</a></li></ul></div><div class="fx-col"><p class="fx-h">Advisory</p><ul><li><a href="/solutions/">AI and data advisory</a></li><li><a href="/research/">Research</a></li><li><a href="/open-source/">Open source</a></li><li><a href="/open-source/#cortex">CORTEX</a></li><li><a href="/open-source/#yamcp">YAMCP</a></li></ul></div><div class="fx-col"><p class="fx-h">Resources</p><ul><li><a href="/blog/">Blog</a></li><li><a href="/blog/how-we-write/">How we write</a></li><li><a href="/blog/feed.xml">RSS feed</a></li><li><a href="/llms.txt">llms.txt</a></li></ul></div><div class="fx-col"><p class="fx-h">Company</p><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/contact/">Book a demo</a></li><li><a href="/security.html">Security</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/terms.html">Terms</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div></div></div><div class="footer-bottom-row"><div>&copy; 2026 Ideator Labs. Made in India.</div><div class="footer-legal-links"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/sitemap.xml">Sitemap</a></div></div></div></footer>
+
+  <!-- Search Modal -->
+  <div class="search-modal-backdrop" id="searchModalBackdrop" role="dialog" aria-modal="true" aria-label="Site Search">
+    <div class="search-modal">
+      <div class="search-input-box">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="search" id="globalSearchInput" placeholder="Search products, advisory, blog… (Esc to close)" aria-label="Search the site">
+      </div>
+      <div class="search-results-list" id="searchResultsList"></div>
+    </div>
+  </div>
+
+  <script src="/assets/js/main.js?v=20261223a"></script>
+  <script>
+    // Reading Progress Indicator
+    window.addEventListener('scroll', () => {
+      const bar = document.getElementById('readingProgress');
+      if (!bar) return;
+      const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = totalHeight > 0 ? (window.scrollY / totalHeight) * 100 : 0;
+      bar.style.width = Math.min(progress, 100) + '%';
+    }, { passive: true });
+  </script>
+</body>
+</html>

@@ -37,6 +37,7 @@ Sectors we work in today, with the product made for each: retail (FurniTrail), Q
 - [QSR and café chains](https://ideatorlabs.github.io/blog/qsr-chains/): Running many outlets on the same numbers: stock variance, cash, audits and licences, outlet by outlet.
 - [CA and accounting firms](https://ideatorlabs.github.io/blog/ca-firms/): Where accounting practices lose hours to matching, re-typing and chasing, and how to win them back.
 - [D2C brands](https://ideatorlabs.github.io/blog/d2c/): The real margin on each order, after returns, shipping, fees and ads.
+- [Logistics and supply chain](https://ideatorlabs.github.io/blog/logistics/): Orders, stock and shipments in one view, with delays flagged before customers notice.
 - [FurniTrail](https://ideatorlabs.github.io/blog/furnitrail/): For furniture showroom owners: turning walk-in visitors into buyers with timely, personal follow-up.
 - [PollenRev](https://ideatorlabs.github.io/blog/pollenrev/): For small sales teams: finding the right leads, writing the first message and keeping every deal moving.
 - [Plumbline](https://ideatorlabs.github.io/blog/plumbline/): For QSR and café chain operators: audits, stock variance, cash and supply across every outlet, each issue closed with proof.
@@ -66,6 +67,7 @@ Sectors we work in today, with the product made for each: retail (FurniTrail), Q
 - [How small businesses find, score and follow up B2B leads](https://ideatorlabs.github.io/blog/pollenrev/find-score-follow-up-b2b-leads.html): Where leads come from, who to contact first, the outreach rules and follow-ups.
 - [How many businesses use AI, and for what? What official surveys show](https://ideatorlabs.github.io/blog/how-many-businesses-use-ai.html): Government and World Bank surveys from 2026, side by side: who uses AI, what for, and what holds the rest back.
 - [How a shop sets reorder levels and clears dead stock: a step-by-step guide](https://ideatorlabs.github.io/blog/reorder-levels-dead-stock-retail-shop.html): Work out when to reorder each item, spot the stock that has stopped selling, and clear it the way GST and your books expect.
+- [E-way bill numbers go to 14 digits from 1 January 2027: what shippers and transporters should check](https://ideatorlabs.github.io/blog/e-way-bill-14-digit-number-2027.html): As of 23 December 2026: what GSTN changed, who it hits, and what to test in your spreadsheets, ERP and transport software before 1 January.
 
 ## Company
 

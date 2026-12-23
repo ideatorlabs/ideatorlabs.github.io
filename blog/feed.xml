@@ -4,8 +4,17 @@
   <link href="https://ideatorlabs.github.io/blog/"/>
   <link rel="self" href="https://ideatorlabs.github.io/blog/feed.xml"/>
   <id>https://ideatorlabs.github.io/blog/</id>
-  <updated>2026-12-22T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
   <author><name>Ideator Labs</name></author>
+  <entry>
+    <title>E-way bill numbers go to 14 digits from 1 January 2027: what shippers and transporters should check</title>
+    <link href="https://ideatorlabs.github.io/blog/e-way-bill-14-digit-number-2027.html"/>
+    <id>https://ideatorlabs.github.io/blog/e-way-bill-14-digit-number-2027.html</id>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>As of 23 December 2026: what GSTN changed, who it hits, and what to test in your spreadsheets, ERP and transport software before 1 January.</summary>
+    <category term="Logistics and supply chain"/>
+  </entry>
   <entry>
     <title>How a shop sets reorder levels and clears dead stock: a step-by-step guide</title>
     <link href="https://ideatorlabs.github.io/blog/reorder-levels-dead-stock-retail-shop.html"/>

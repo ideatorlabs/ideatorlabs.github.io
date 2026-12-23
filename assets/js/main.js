@@ -43,6 +43,7 @@
     { title: "QSR and caf\u00e9 chains articles", category: "Blog", url: "/blog/qsr-chains/", desc: "Running many outlets on the same numbers: stock variance, cash, audits and licences, outlet by outlet." },
     { title: "CA and accounting firms articles", category: "Blog", url: "/blog/ca-firms/", desc: "Where accounting practices lose hours to matching, re-typing and chasing, and how to win them back." },
     { title: "D2C brands articles", category: "Blog", url: "/blog/d2c/", desc: "The real margin on each order, after returns, shipping, fees and ads." },
+    { title: "Logistics and supply chain articles", category: "Blog", url: "/blog/logistics/", desc: "Orders, stock and shipments in one view, with delays flagged before customers notice." },
     { title: "FurniTrail articles", category: "Blog", url: "/blog/furnitrail/", desc: "For furniture showroom owners: turning walk-in visitors into buyers with timely, personal follow-up." },
     { title: "PollenRev articles", category: "Blog", url: "/blog/pollenrev/", desc: "For small sales teams: finding the right leads, writing the first message and keeping every deal moving." },
     { title: "Plumbline articles", category: "Blog", url: "/blog/plumbline/", desc: "For QSR and caf\u00e9 chain operators: audits, stock variance, cash and supply across every outlet, each issue closed with proof." },
@@ -72,6 +73,7 @@
     { title: "How small businesses find, score and follow up B2B leads", category: "Blog", url: "/blog/pollenrev/find-score-follow-up-b2b-leads.html", desc: "Where leads come from, who to contact first, the outreach rules and follow-ups." },
     { title: "How many businesses use AI, and for what? What official surveys show", category: "Blog", url: "/blog/how-many-businesses-use-ai.html", desc: "Government and World Bank surveys from 2026, side by side: who uses AI, what for, and what holds the rest back." },
     { title: "How a shop sets reorder levels and clears dead stock: a step-by-step guide", category: "Blog", url: "/blog/reorder-levels-dead-stock-retail-shop.html", desc: "Work out when to reorder each item, spot the stock that has stopped selling, and clear it the way GST and your books expect." },
+    { title: "E-way bill numbers go to 14 digits from 1 January 2027: what shippers and transporters should check", category: "Blog", url: "/blog/e-way-bill-14-digit-number-2027.html", desc: "As of 23 December 2026: what GSTN changed, who it hits, and what to test in your spreadsheets, ERP and transport software before 1 January." },
     // blog:end
     { title: "Ideator Labs home", category: "Home", url: "/", desc: "A studio for AI and data advisory, innovation and business intelligence." },
     { title: "How we work", category: "Home", url: "/#approach", desc: "Research, then a small working prototype, then a product for that sector." },
