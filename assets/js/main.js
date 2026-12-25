@@ -44,6 +44,7 @@
     { title: "B2B companies and agencies articles", category: "Blog", url: "/blog/b2b-agencies/", desc: "Finding, reaching and winning other businesses with a small team." },
     { title: "CA and accounting firms articles", category: "Blog", url: "/blog/ca-firms/", desc: "Where accounting practices lose hours to matching, re-typing and chasing, and how to win them back." },
     { title: "D2C brands articles", category: "Blog", url: "/blog/d2c/", desc: "The real margin on each order, after returns, shipping, fees and ads." },
+    { title: "Finance articles", category: "Blog", url: "/blog/finance/", desc: "Documents, reports and follow-ups in lending, insurance and wealth, with one trusted set of numbers." },
     { title: "Logistics and supply chain articles", category: "Blog", url: "/blog/logistics/", desc: "Orders, stock and shipments in one view, with delays flagged before customers notice." },
     { title: "FurniTrail articles", category: "Blog", url: "/blog/furnitrail/", desc: "For furniture showroom owners: turning walk-in visitors into buyers with timely, personal follow-up." },
     { title: "PollenRev articles", category: "Blog", url: "/blog/pollenrev/", desc: "For small sales teams: finding the right leads, writing the first message and keeping every deal moving." },
@@ -76,6 +77,7 @@
     { title: "How a shop sets reorder levels and clears dead stock: a step-by-step guide", category: "Blog", url: "/blog/reorder-levels-dead-stock-retail-shop.html", desc: "Work out when to reorder each item, spot the stock that has stopped selling, and clear it the way GST and your books expect." },
     { title: "E-way bill numbers go to 14 digits from 1 January 2027: what shippers and transporters should check", category: "Blog", url: "/blog/e-way-bill-14-digit-number-2027.html", desc: "As of 23 December 2026: what GSTN changed, who it hits, and what to test in your spreadsheets, ERP and transport software before 1 January." },
     { title: "Spreadsheet or CRM for a small B2B sales team in India? The options compared", category: "Blog", url: "/blog/spreadsheet-vs-crm-small-b2b-sales-team.html", desc: "When a shared sheet is enough, when it stops working, and what four CRMs offer free or at their lowest price, as of 24 December 2026." },
+    { title: "What is a lending service provider (LSP) under RBI\u2019s digital lending rules?", category: "Blog", url: "/blog/what-is-a-lending-service-provider-rbi.html", desc: "Who counts as an LSP, where the rules sit after RBI\u2019s November 2025 consolidation, and what lenders and their partners have to get right, as of 25 December 2026." },
     // blog:end
     { title: "Ideator Labs home", category: "Home", url: "/", desc: "A studio for AI and data advisory, innovation and business intelligence." },
     { title: "How we work", category: "Home", url: "/#approach", desc: "Research, then a small working prototype, then a product for that sector." },

@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What is a lending service provider (LSP)? | Ideator Labs</title>
+  <meta name="description" content="An LSP does a bank’s or NBFC’s digital lending work for it. RBI’s definition, where the rules sit after November 2025, and what lenders and LSPs must do.">
+  <link rel="canonical" href="https://ideatorlabs.github.io/blog/what-is-a-lending-service-provider-rbi.html">
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Ideator Labs">
+  <meta property="og:title" content="What is a lending service provider (LSP) under RBI’s digital lending rules?">
+  <meta property="og:description" content="An LSP does a bank’s or NBFC’s digital lending work for it. RBI’s definition, where the rules sit after November 2025, and what lenders and LSPs must do.">
+  <meta property="og:url" content="https://ideatorlabs.github.io/blog/what-is-a-lending-service-provider-rbi.html">
+  <meta property="og:image" content="https://ideatorlabs.github.io/og-image.png">
+  <meta property="article:published_time" content="2026-12-25">
+  <meta property="article:modified_time" content="2026-12-25">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="What is a lending service provider (LSP) under RBI’s digital lending rules?">
+  <meta name="twitter:description" content="An LSP does a bank’s or NBFC’s digital lending work for it. RBI’s definition, where the rules sit after November 2025, and what lenders and LSPs must do.">
+  <meta name="twitter:image" content="https://ideatorlabs.github.io/og-image.png">
+  <link rel="stylesheet" href="/assets/css/main.css?v=20261125a">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#FFFFFF">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "What is a lending service provider (LSP) under RBI’s digital lending rules?",
+      "description": "An LSP does a bank’s or NBFC’s digital lending work for it. RBI’s definition, where the rules sit after November 2025, and what lenders and LSPs must do.",
+      "image": "https://ideatorlabs.github.io/og-image.png",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "about": {
+        "@type": "Thing",
+        "name": "Lending service provider (LSP) under RBI digital lending rules (India)"
+      },
+      "mentions": {
+        "@type": "Service",
+        "@id": "https://ideatorlabs.github.io/solutions/#service",
+        "name": "Ideator Labs advisory"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://ideatorlabs.github.io/blog/what-is-a-lending-service-provider-rbi.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://ideatorlabs.github.io/#organization",
+        "name": "Ideator Labs",
+        "url": "https://ideatorlabs.github.io/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://ideatorlabs.github.io/#organization",
+        "name": "Ideator Labs",
+        "url": "https://ideatorlabs.github.io/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ideatorlabs.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://ideatorlabs.github.io/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Finance",
+          "item": "https://ideatorlabs.github.io/blog/finance/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "What is a lending service provider (LSP) under RBI’s digital lending rules?",
+          "item": "https://ideatorlabs.github.io/blog/what-is-a-lending-service-provider-rbi.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is a DSA a lending service provider?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If the DSA does any of a bank’s or NBFC’s digital lending functions for it, such as sourcing, onboarding, servicing, monitoring or recovering loans through an app or web journey, it fits RBI’s definition of an LSP, and the lender has to hold it to the digital lending rules. Work that is not digital lending sits outside that chapter."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can an LSP charge the borrower a fee?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Under RBI’s digital lending rules, any fee, charge or reimbursement due to an LSP is paid directly by the lender and is not charged to or collected from the borrower by the LSP, including from recovery money."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a loan app read my contacts or call logs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Lenders must make sure their own and their LSPs’ apps do not access files and media, contact lists, call logs or telephony functions. Camera, microphone or location can be used once, with explicit consent, for onboarding or KYC only."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    #readingProgress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      background: #14161B;
+      z-index: 9999;
+      width: 0%;
+      transition: width 0.1s ease;
+    }
+    .article-wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 56px 24px 80px;
+    }
+    .article-meta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .article-meta-text {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+    .article-content {
+      font-size: 16.5px;
+      line-height: 1.8;
+      color: var(--text-secondary);
+    }
+    .article-content h2 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin: 40px 0 16px;
+    }
+    .article-content p {
+      margin-bottom: 20px;
+    }
+    .article-content details {
+      border-bottom: 1px solid var(--border-light);
+      padding: 10px 0;
+    }
+    .article-content summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .article-content details p {
+      margin: 10px 0 6px;
+    }
+    .article-content ul,
+    .article-content ol {
+      margin: 0 0 24px 24px;
+      display: grid;
+      gap: 10px;
+    }
+    .article-content li strong {
+      color: var(--text-primary);
+    }
+    .article-content a {
+      color: var(--accent-purple);
+      font-weight: 600;
+    }
+    .article-takeaways {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-left: 3px solid var(--accent-purple);
+      border-radius: 0 12px 12px 0;
+      padding: 20px 24px 4px;
+      margin: 8px 0 32px;
+    }
+    .article-takeaways h2 {
+      font-size: 17px;
+      margin: 0 0 10px;
+    }
+    .article-example {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 20px 24px 4px;
+      margin: 8px 0 28px;
+      font-size: 15.5px;
+    }
+    .article-sources {
+      border-top: 1px solid var(--border-light);
+      margin-top: 40px;
+      padding-top: 8px;
+      font-size: 14px;
+    }
+    .article-sources h2 {
+      font-size: 17px;
+      margin: 20px 0 10px;
+    }
+    .article-cta {
+      background: var(--bg-secondary);
+      margin: 48px 0 0;
+      padding: 32px;
+      border: 1px solid #CBD5E1;
+    }
+    .article-cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .table-scroll {
+      overflow-x: auto;
+      margin: 8px 0 24px;
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+    }
+    .compare-table {
+      width: 100%;
+      min-width: 640px;
+      border-collapse: collapse;
+      font-size: 14px;
+      line-height: 1.55;
+    }
+    .compare-table th,
+    .compare-table td {
+      text-align: left;
+      vertical-align: top;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border-light);
+    }
+    .compare-table tr:last-child td {
+      border-bottom: 0;
+    }
+  </style>
+  <link rel="alternate" type="application/atom+xml" title="Ideator Labs blog" href="/blog/feed.xml">
+</head>
+<body>
+
+  <div id="readingProgress" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="topbar">
+    <div class="container nav-wrap">
+      <a href="/" class="brand-area" aria-label="Ideator Labs Home">
+        <svg class="brand-hex" viewBox="0 0 32 32" aria-hidden="true"><path class="bh-hex" d="M16 2.2 27.9 9.1v13.8L16 29.8 4.1 22.9V9.1z"/><path class="bh-net" d="M11 15.2 16 9.4l5 3.8z"/><rect class="bh-bar" x="9.5" y="17" width="3" height="6.4" rx="1.5"/><rect class="bh-bar" x="14.5" y="12.4" width="3" height="11" rx="1.5"/><rect class="bh-bar" x="19.5" y="15" width="3" height="8.4" rx="1.5"/><circle class="bh-node" cx="11" cy="15.2" r="1.5"/><circle class="bh-node bh-i" cx="16" cy="9.4" r="1.9"/><circle class="bh-node" cx="21" cy="13.2" r="1.5"/></svg>
+        <span>Ideator Labs</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Primary Navigation" data-shell="2"><div class="nx-drop"><a href="/products/" aria-haspopup="true">Products<svg class="nx-chev" width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="nx-panel nx-wide" role="group" aria-label="Products"><p class="nx-head">Products by sector</p><ul class="nx-grid"><li><a class="nx-item" href="/products/furnitrail/"><span class="nx-mono" style="--mc:#1E4D3B;width:30px;height:30px" aria-hidden="true">F</span><span><b>FurniTrail</b><small>Showroom operations for furniture stores</small></span></a></li><li><a class="nx-item" href="/products/plumbline/"><span class="nx-mono" style="--mc:#0E3B43;width:30px;height:30px" aria-hidden="true">P</span><span><b>Plumbline</b><small>Operations suite for QSR and café chains</small></span></a></li><li><a class="nx-item" href="/products/chairside/"><span class="nx-mono" style="--mc:#6B2D55;width:30px;height:30px" aria-hidden="true">C</span><span><b>Chairside</b><small>Packages, due-backs and commission for salons</small></span></a></li><li><a class="nx-item" href="/products/pollenrev/"><span class="nx-mono" style="--mc:#3563D5;width:30px;height:30px" aria-hidden="true">P</span><span><b>PollenRev</b><small>Lead finding, outreach and deal pipeline</small></span></a></li><li><a class="nx-item" href="/products/docketbox/"><span class="nx-mono" style="--mc:#0F766E;width:30px;height:30px" aria-hidden="true">D</span><span><b>Docketbox</b><small>Compliance task tracker for CA firms</small></span></a></li><li><a class="nx-item" href="/products/profora/"><span class="nx-mono" style="--mc:#2350C8;width:30px;height:30px" aria-hidden="true">P</span><span><b>Profora</b><small>Profit leak tracking for D2C brands</small></span></a></li><li><a class="nx-item" href="/products/carecadence/"><span class="nx-mono" style="--mc:#BE123C;width:30px;height:30px" aria-hidden="true">C</span><span><b>CareCadence</b><small>Follow-ups, dues and claims for clinics</small></span></a></li><li><a class="nx-item" href="/products/cashtrail/"><span class="nx-mono" style="--mc:#047857;width:30px;height:30px" aria-hidden="true">C</span><span><b>Cashtrail</b><small>Bank statement review for credit teams</small></span></a></li><li><a class="nx-item" href="/products/taktline/"><span class="nx-mono" style="--mc:#C2410C;width:30px;height:30px" aria-hidden="true">T</span><span><b>Taktline</b><small>Stops, maintenance and stock for plants</small></span></a></li><li><a class="nx-item" href="/products/freightproof/"><span class="nx-mono" style="--mc:#B45309;width:30px;height:30px" aria-hidden="true">F</span><span><b>FreightProof</b><small>Freight bill claims tracked to recovery</small></span></a></li></ul><a class="nx-all" href="/products/">All products &rarr;</a></div></div><a href="/solutions/">Advisory</a><div class="nx-drop"><a href="/industries/" aria-haspopup="true">Sectors<svg class="nx-chev" width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="nx-panel" role="group" aria-label="Sectors"><p class="nx-head">Who we build for</p><ul class="nx-list"><li><a class="nx-item nx-plain" href="/industries/#furniture"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Furniture showrooms</b></a></li><li><a class="nx-item nx-plain" href="/industries/#chains"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>QSR and café chains</b></a></li><li><a class="nx-item nx-plain" href="/industries/#salons"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Salons and spas</b></a></li><li><a class="nx-item nx-plain" href="/industries/#retail"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Sales teams and agencies</b></a></li><li><a class="nx-item nx-plain" href="/industries/#accounting"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>CA firms</b></a></li><li><a class="nx-item nx-plain" href="/industries/#healthcare"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Clinics</b></a></li><li><a class="nx-item nx-plain" href="/industries/#finance"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Lenders and credit teams</b></a></li><li><a class="nx-item nx-plain" href="/industries/#manufacturing"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Manufacturing plants</b></a></li><li><a class="nx-item nx-plain" href="/industries/#logistics"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Logistics and freight</b></a></li></ul><a class="nx-all" href="/industries/">All sectors &rarr;</a></div></div><a href="/research/">Research</a><a href="/open-source/">Open source</a><a href="/blog/" class="active">Blog</a><a href="/about/">About</a></nav>
+
+      <div class="nav-right">
+        <button class="btn-search" id="searchTrigger" aria-label="Search (Cmd+K)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+        <a href="/contact/" class="btn-nav-cta">
+          Talk to us &rarr;
+        </a>
+        <button class="nav-toggle-btn" id="mobileNavToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-drawer" id="mobileDrawer" data-shell="2"><details class="md-group"><summary>Products</summary><a class="md-sub" href="/products/furnitrail/"><span class="nx-mono" style="--mc:#1E4D3B;width:22px;height:22px" aria-hidden="true">F</span>FurniTrail</a><a class="md-sub" href="/products/plumbline/"><span class="nx-mono" style="--mc:#0E3B43;width:22px;height:22px" aria-hidden="true">P</span>Plumbline</a><a class="md-sub" href="/products/chairside/"><span class="nx-mono" style="--mc:#6B2D55;width:22px;height:22px" aria-hidden="true">C</span>Chairside</a><a class="md-sub" href="/products/pollenrev/"><span class="nx-mono" style="--mc:#3563D5;width:22px;height:22px" aria-hidden="true">P</span>PollenRev</a><a class="md-sub" href="/products/docketbox/"><span class="nx-mono" style="--mc:#0F766E;width:22px;height:22px" aria-hidden="true">D</span>Docketbox</a><a class="md-sub" href="/products/profora/"><span class="nx-mono" style="--mc:#2350C8;width:22px;height:22px" aria-hidden="true">P</span>Profora</a><a class="md-sub" href="/products/carecadence/"><span class="nx-mono" style="--mc:#BE123C;width:22px;height:22px" aria-hidden="true">C</span>CareCadence</a><a class="md-sub" href="/products/cashtrail/"><span class="nx-mono" style="--mc:#047857;width:22px;height:22px" aria-hidden="true">C</span>Cashtrail</a><a class="md-sub" href="/products/taktline/"><span class="nx-mono" style="--mc:#C2410C;width:22px;height:22px" aria-hidden="true">T</span>Taktline</a><a class="md-sub" href="/products/freightproof/"><span class="nx-mono" style="--mc:#B45309;width:22px;height:22px" aria-hidden="true">F</span>FreightProof</a><a class="md-sub" href="/products/">All products &rarr;</a></details><a href="/industries/">Sectors</a><a href="/solutions/">Advisory</a><a href="/research/">Research</a><a href="/open-source/">Open source</a><a href="/blog/">Blog</a><a href="/about/">About</a><a href="/contact/" class="md-cta">Talk to us &rarr;</a></div>
+
+  <main>
+
+    <article class="article-wrap post-grid">
+      <div class="reveal" style="margin-bottom:32px;">
+        <nav aria-label="Breadcrumb" style="font-size:13px;color:var(--text-muted);margin-bottom:16px;">
+            <a href="/" style="color:var(--text-muted);">Home</a> &rsaquo;
+            <a href="/blog/" style="color:var(--text-muted);">Blog</a> &rsaquo;
+            <a href="/blog/finance/" style="color:var(--text-muted);">Finance</a>
+          </nav>
+        <div class="article-meta">
+          <span class="article-meta-text"><em>Finance</em> &middot; <em>Answer</em></span>
+          <span class="article-meta-text">Published <time datetime="2026-12-25">25 Dec 2026</time> &middot; Updated <time datetime="2026-12-25">25 Dec 2026</time> &middot; 9 min read</span>
+        </div>
+        <h1 class="sec-title" style="font-size:clamp(30px, 4.2vw, 44px);line-height:1.18;">
+          What is a lending service provider (LSP) under RBI&rsquo;s digital lending rules?
+        </h1>
+        <p class="sec-subtitle" style="font-size:18px;margin-bottom:0;">
+          As of 25 December 2026: who counts as an LSP, where the rules sit after RBI&rsquo;s November 2025 consolidation, and what lenders and their partners have to get right.
+        </p>
+      </div>
+      <!-- cover:start (written by scripts/build_blog.py) -->
+      <figure class="post-cover" data-cluster="finance"><img src="/assets/images/blog/what-is-a-lending-service-provider-rbi.svg" alt="" width="1200" height="630" fetchpriority="high"></figure>
+      <nav class="post-toc" aria-label="In this article"><span class="post-toc-title">In this article</span><ol><li><a href="#in-short">In short</a></li><li><a href="#definition">What exactly does RBI’s definition say?</a></li><li><a href="#where-the-rules-sit">Where do the rules sit now?</a></li><li><a href="#who-counts">Who counts as an LSP, and who doesn’t?</a></li><li><a href="#lender-duties">What does the lender have to do about its LSPs?</a></li><li><a href="#checklist">What should an LSP or DSA check this month?</a></li><li><a href="#questions-owners-ask">Questions owners ask</a></li></ol></nav>
+      <!-- cover:end -->
+      <div class="article-content reveal reveal-up delay-1">
+        <p>A lending service provider (LSP) is an agent that does one or more of a lender&rsquo;s digital lending jobs on its behalf: finding customers, work around underwriting and pricing, servicing, monitoring or recovering loans. That is the Reserve Bank of India&rsquo;s definition, now in the <a href="https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12957" target="_blank" rel="noopener">Credit Facilities Directions, 2025 for NBFCs</a> (and a matching one for banks). Loan apps, fintech platforms and DSAs that source or service loans digitally for a bank or NBFC are LSPs, and the lender stays fully responsible for everything they do.</p>
+
+        <div class="article-takeaways">
+          <h2 id="in-short">In short</h2>
+          <ul>
+            <li>An LSP works for the lender, not the borrower. Another bank or NBFC can be an LSP too.</li>
+            <li>Since 28 November 2025 the rules sit in each lender type&rsquo;s own Credit Facilities Directions. For NBFCs it is Chapter III, &ldquo;Digital Lending&rdquo;.</li>
+            <li>The hard lines: loan money goes straight between the borrower&rsquo;s and the lender&rsquo;s bank accounts, the LSP is paid by the lender (never by the borrower), and the LSP&rsquo;s app may not read contacts, call logs or files.</li>
+          </ul>
+        </div>
+
+        <h2 id="definition">What exactly does RBI&rsquo;s definition say?</h2>
+        <p>The NBFC Directions define an LSP as an agent of the NBFC (including another lender) who carries out one or more of its digital lending functions, or part of them, in five areas, in line with RBI&rsquo;s outsourcing rules:</p>
+        <ul>
+          <li><strong>Customer acquisition</strong>: finding and onboarding borrowers.</li>
+          <li><strong>Services incidental to underwriting and pricing</strong>: collecting documents and data the lender uses to decide.</li>
+          <li><strong>Servicing</strong> of the loan after it is given.</li>
+          <li><strong>Monitoring</strong> a loan or a loan portfolio.</li>
+          <li><strong>Recovery</strong> of a specific loan or portfolio.</li>
+        </ul>
+        <p>&ldquo;Digital lending&rdquo; in the same Directions means a remote and automated lending process, largely using digital technology, from acquisition and credit assessment to approval, disbursal, recovery and customer service. A digital lending app (DLA) is the mobile or web app, the lender&rsquo;s or the LSP&rsquo;s, through which that happens.</p>
+
+        <h2 id="where-the-rules-sit">Where do the rules sit now?</h2>
+        <p>RBI first set these rules out together in the <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12848&amp;Mode=0" target="_blank" rel="noopener">Reserve Bank of India (Digital Lending) Directions, 2025</a>, dated 8 May 2025. On 28 November 2025 RBI issued consolidated Directions for each type of lender, and the digital lending rules moved into the credit facilities set for each one:</p>
+        <div class="table-scroll">
+          <table class="compare-table">
+            <thead><tr><th>Lender</th><th>Where the LSP rules are now</th><th>Version on RBI&rsquo;s site</th></tr></thead>
+            <tbody>
+              <tr><td>NBFCs (including housing finance companies)</td><td><a href="https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12957" target="_blank" rel="noopener">NBFCs &ndash; Credit Facilities Directions, 2025</a>, Chapter III</td><td>Updated as on 15 July 2026</td></tr>
+              <tr><td>Commercial banks</td><td><a href="https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13156" target="_blank" rel="noopener">Commercial Banks &ndash; Credit Facilities Directions, 2025</a></td><td>Updated as on 1 October 2026</td></tr>
+              <tr><td>Small finance banks, co-operative banks, RRBs, local area banks, all-India financial institutions</td><td>Their own Credit Facilities Directions, 2025, listed on <a href="https://www.rbi.org.in/Scripts/BS_ViewMasterDirections.aspx" target="_blank" rel="noopener">RBI&rsquo;s Master Directions page</a></td><td>Various (1 April or 1 October 2026)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The definition of an LSP reads the same in the 8 May 2025 Directions, the NBFC Directions and the commercial bank Directions (checked 25 December 2026). If an older contract, policy or vendor deck quotes the 2025 Digital Lending Directions or the 2022 guidelines, update the reference to the Directions that apply to your lender.</p>
+
+        <h2 id="who-counts">Who counts as an LSP, and who doesn&rsquo;t?</h2>
+        <ul>
+          <li><strong>Usually an LSP:</strong> a loan app or fintech platform that brings borrowers to a bank or NBFC; a DSA or connector that sources and onboards loans through an app or web journey; a collection agency working digital loans; a marketplace showing offers from several lenders; another bank or NBFC doing any of the five jobs for a lender.</li>
+          <li><strong>Not an LSP just for moving money:</strong> a company offering only payment aggregator services is outside the definition. A payment aggregator that also does LSP work has to follow the digital lending rules for that work.</li>
+          <li><strong>Not covered by this chapter:</strong> work that is not digital lending. If you source loans only on paper, ask your lender which of its other rules apply to you.</li>
+        </ul>
+
+        <h2 id="lender-duties">What does the lender have to do about its LSPs?</h2>
+        <p>The NBFC Directions put every duty on the NBFC, which then passes most of them to the LSP by contract. Paragraph numbers below are from the NBFC Credit Facilities Directions (version updated as on 15 July 2026).</p>
+        <div class="table-scroll">
+          <table class="compare-table">
+            <thead><tr><th>Area</th><th>What the rule says</th><th>What it means for an LSP</th></tr></thead>
+            <tbody>
+              <tr><td>Contract and checks (para 6)</td><td>A written agreement with roles and obligations; enhanced due diligence before signing; periodic review; the lender stays fully liable for the LSP&rsquo;s acts.</td><td>Expect a due diligence questionnaire on technology, data privacy, conduct with borrowers and past record, and periodic reviews after.</td></tr>
+              <tr><td>Several lenders (para 7)</td><td>Show every matching loan offer with lender name, amount, tenor, APR, monthly repayment and penal charges, a link to each KFS, and the names of lenders that did not match. No dark patterns.</td><td>A marketplace cannot push one lender. Ranking is allowed only on a metric disclosed in advance.</td></tr>
+              <tr><td>Disclosures (para 9)</td><td>A Key Fact Statement; signed loan documents sent to the borrower automatically; the lender&rsquo;s website lists its LSPs, their apps and what each does.</td><td>Your app has to link to the lender&rsquo;s website. Recovery agent details go to the borrower by email or SMS before the agent makes contact.</td></tr>
+              <tr><td>Money flows (para 10)</td><td>Disbursal only into the borrower&rsquo;s bank account; repayment straight into the lender&rsquo;s account; no pass-through or pool account; LSP fees paid by the lender.</td><td>An LSP may not touch loan money or charge the borrower its own fee. Cash collected on a bad loan is credited in full the same day.</td></tr>
+              <tr><td>Cooling-off (para 11)</td><td>The borrower can exit by repaying principal and proportionate APR, without penalty, within a period set by the lender of at least one day.</td><td>Your journey and messages must show this option.</td></tr>
+              <tr><td>Complaints (para 12)</td><td>The lender and any LSP that deals with borrowers name a nodal grievance officer, shown on the websites, the app and the KFS.</td><td>Name one and publish the contact. Unresolved complaints after 30 days can go to RBI&rsquo;s complaint portal.</td></tr>
+              <tr><td>Data (paras 13&ndash;15)</td><td>Need-based collection with explicit consent; no access to files and media, contacts, call logs or telephony; one-time camera, microphone or location access for onboarding or KYC only. LSPs keep only basic data. Servers in India; data processed abroad comes back within 24 hours.</td><td>Audit your app permissions and what your servers keep. Publish a privacy policy.</td></tr>
+              <tr><td>App reporting (para 18)</td><td>The lender reports every app it uses, its own or its LSPs&rsquo;, on RBI&rsquo;s CIMS portal; RBI publishes the list automatically without verifying it.</td><td>Being on that list is not RBI registration or approval, and may not be marketed as one.</td></tr>
+              <tr><td>Loss guarantees (paras 19&ndash;24)</td><td>A default loss guarantee (DLG) only from an LSP incorporated as a company; cover capped at 5% of the amount disbursed in the portfolio.</td><td>A partnership or proprietorship cannot give a DLG.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="checklist">What should an LSP or DSA check this month?</h2>
+        <ol>
+          <li><strong>Read your lender agreements</strong> and note which of the five jobs you do for each lender.</li>
+          <li><strong>Check the lender&rsquo;s website</strong> lists you, your app and your activities correctly.</li>
+          <li><strong>Trace the money.</strong> No loan amount, repayment or fee should pass through your account or be charged to the borrower by you.</li>
+          <li><strong>Audit app permissions</strong> against paragraph 13: contacts, call logs, files and media should be off.</li>
+          <li><strong>Check where data is stored</strong> and what you keep beyond name, address and contact details.</li>
+          <li><strong>Publish your grievance officer</strong> on your site and app, and your privacy policy.</li>
+          <li><strong>Update old references</strong> in contracts and policies from the 2022 guidelines or 2025 Digital Lending Directions to the Credit Facilities Directions that apply.</li>
+        </ol>
+
+        <h2 id="questions-owners-ask">Questions owners ask</h2>
+        <details>
+          <summary>Is a DSA a lending service provider?</summary>
+          <p>If the DSA does any of a bank&rsquo;s or NBFC&rsquo;s digital lending functions for it, such as sourcing, onboarding, servicing, monitoring or recovering loans through an app or web journey, it fits RBI&rsquo;s definition of an LSP, and the lender has to hold it to the digital lending rules. Work that is not digital lending sits outside that chapter.</p>
+        </details>
+        <details>
+          <summary>Can an LSP charge the borrower a fee?</summary>
+          <p>No. Under RBI&rsquo;s digital lending rules, any fee, charge or reimbursement due to an LSP is paid directly by the lender and is not charged to or collected from the borrower by the LSP, including from recovery money.</p>
+        </details>
+        <details>
+          <summary>Can a loan app read my contacts or call logs?</summary>
+          <p>No. Lenders must make sure their own and their LSPs&rsquo; apps do not access files and media, contact lists, call logs or telephony functions. Camera, microphone or location can be used once, with explicit consent, for onboarding or KYC only.</p>
+        </details>
+
+        <div class="step-card article-cta">
+          <span class="sec-eyebrow">Ideator Labs advisory</span>
+          <h3 style="font-size:22px;font-weight:700;color:var(--text-primary);margin-bottom:10px;">Not sure your lending process would pass these checks?</h3>
+          <p style="font-size:14.5px;color:var(--text-secondary);line-height:1.6;margin-bottom:20px;">
+            Ideator Labs&rsquo; advisory starts with a free 25-minute call, then a fixed-fee diagnostic that finds where a business loses time or margin and what to fix first, then an optional build. The fee is agreed before we start.
+          </p>
+          <div class="article-cta-actions">
+            <a href="/contact/" class="btn-pill btn-primary">Book a free call <span class="arrow-slide">&rarr;</span></a>
+            <a href="/solutions/" class="btn-pill btn-secondary">How the diagnostic works</a>
+          </div>
+        </div>
+
+        <p style="font-size:14px;color:var(--text-muted);">This is a summary of RBI Directions as published on RBI&rsquo;s website on 25 December 2026, not legal advice. Read the Directions that apply to your lender and check with your compliance team before you change your process.</p>
+
+        <div class="article-sources">
+          <h2>Sources</h2>
+          <ul>
+            <li>Reserve Bank of India, <a href="https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12957" target="_blank" rel="noopener">Reserve Bank of India (Non-Banking Financial Companies &ndash; Credit Facilities) Directions, 2025</a>, RBI/DOR/2025-26/347, 28 November 2025, updated as on 15 July 2026: definitions (LSP, digital lending, DLA), Chapter III paragraphs 6&ndash;24, and paragraph 112 on repeal (checked 2026-12-25).</li>
+            <li>Reserve Bank of India, <a href="https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13156" target="_blank" rel="noopener">Reserve Bank of India (Commercial Banks &ndash; Credit Facilities) Directions, 2025</a>, RBI/DOR/2025-26/154, 28 November 2025, updated as on 1 October 2026: definition of LSP for banks (checked 2026-12-25).</li>
+            <li>Reserve Bank of India, <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12848&amp;Mode=0" target="_blank" rel="noopener">Reserve Bank of India (Digital Lending) Directions, 2025</a>, RBI/2025-26/36, 8 May 2025: the earlier single set of digital lending rules and the same LSP definition (checked 2026-12-25).</li>
+            <li>Reserve Bank of India, <a href="https://www.rbi.org.in/Scripts/BS_ViewMasterDirections.aspx" target="_blank" rel="noopener">Master Directions</a> list: the Credit Facilities Directions for each lender type and their update dates (checked 2026-12-25).</li>
+          </ul>
+        </div>
+        <p>Read next: <a href="/blog/finance/">all finance articles</a> &middot; <a href="/blog/cashtrail/spot-edited-bank-statements-before-sanction.html">how credit teams spot edited bank statements before sanction</a> &middot; <a href="/blog/what-is-an-ai-readiness-diagnostic.html">what an AI readiness diagnostic checks</a> &middot; <a href="/industries/#finance">finance at Ideator Labs</a>.</p>
+      </div>
+  <!-- related:start (written by scripts/build_blog.py) -->
+          <aside class="post-related" aria-label="Related articles">
+            <div class="post-related-head"><h2>Related</h2><a class="arrow-link" href="/blog/finance/">More on Finance &rarr;</a></div>
+            <div class="blog-grid"><a class="blog-card" href="/blog/ca-firms-reclaim-hours-with-ai.html" data-cluster="ca-firms">
+            <span class="blog-card-cover"><img src="/assets/images/blog/ca-firms-reclaim-hours-with-ai.svg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span>
+            <span class="blog-card-body">
+            <span class="blog-card-topic">CA and accounting firms</span>
+            <span class="blog-card-title">Where CA firms lose hours every week, and how AI gives them back</span>
+            <span class="blog-card-dek">The time goes into data work, not advice. Here is where it hides and how to win it back one task at a time.</span>
+            <span class="blog-card-meta">4 min read &middot; 17 Nov 2026<span class="blog-card-go" aria-hidden="true">Read &rarr;</span></span>
+            </span>
+          </a><a class="blog-card" href="/blog/d2c-true-margin-per-order.html" data-cluster="d2c">
+            <span class="blog-card-cover"><img src="/assets/images/blog/d2c-true-margin-per-order.svg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span>
+            <span class="blog-card-body">
+            <span class="blog-card-topic">D2C brands</span>
+            <span class="blog-card-title">Your D2C brand’s real problem isn’t ads, it’s true margin per order</span>
+            <span class="blog-card-dek">Before you change the ads, find out what each order really leaves you with.</span>
+            <span class="blog-card-meta">8 min read &middot; 20 Dec 2026<span class="blog-card-go" aria-hidden="true">Read &rarr;</span></span>
+            </span>
+          </a><a class="blog-card" href="/blog/furnitrail/furniture-showroom-walk-in-follow-up.html" data-cluster="furnitrail">
+            <span class="blog-card-cover"><img src="/assets/images/blog/furniture-showroom-walk-in-follow-up.svg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span>
+            <span class="blog-card-body">
+            <span class="blog-card-topic">FurniTrail</span>
+            <span class="blog-card-title">Why furniture showrooms lose walk-in buyers, and how to follow up</span>
+            <span class="blog-card-dek">What to capture at the door, what to send, and when.</span>
+            <span class="blog-card-meta">7 min read &middot; 19 Nov 2026<span class="blog-card-go" aria-hidden="true">Read &rarr;</span></span>
+            </span>
+          </a></div>
+            <p class="post-hww">How this article was researched and checked: <a href="/blog/how-we-write/">How we write</a>.</p>
+          </aside>
+          <!-- related:end -->
+        </article>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer-sec fx" data-shell="2"><div class="container"><div class="fx-top"><div class="fx-brand"><a href="/" class="brand-area" aria-label="Ideator Labs home"><svg class="brand-hex" viewBox="0 0 32 32" aria-hidden="true"><path class="bh-hex" d="M16 2.2 27.9 9.1v13.8L16 29.8 4.1 22.9V9.1z"/><path class="bh-net" d="M11 15.2 16 9.4l5 3.8z"/><rect class="bh-bar" x="9.5" y="17" width="3" height="6.4" rx="1.5"/><rect class="bh-bar" x="14.5" y="12.4" width="3" height="11" rx="1.5"/><rect class="bh-bar" x="19.5" y="15" width="3" height="8.4" rx="1.5"/><circle class="bh-node" cx="11" cy="15.2" r="1.5"/><circle class="bh-node bh-i" cx="16" cy="9.4" r="1.9"/><circle class="bh-node" cx="21" cy="13.2" r="1.5"/></svg><span>Ideator Labs</span></a><p>A studio for AI and data advisory, innovation and business intelligence. We build workflow products for sectors that still run on spreadsheets and WhatsApp.</p><div class="fx-social"><a href="https://github.com/ideatorlabs" target="_blank" rel="noopener" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a><a href="https://www.linkedin.com/company/ideator-labs" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a></div></div><div class="fx-cols"><div class="fx-col"><p class="fx-h">Products</p><ul><li><a href="/products/furnitrail/">FurniTrail</a></li><li><a href="/products/plumbline/">Plumbline</a></li><li><a href="/products/chairside/">Chairside</a></li><li><a href="/products/pollenrev/">PollenRev</a></li><li><a href="/products/docketbox/">Docketbox</a></li><li><a href="/products/profora/">Profora</a></li><li><a href="/products/carecadence/">CareCadence</a></li><li><a href="/products/cashtrail/">Cashtrail</a></li><li><a href="/products/taktline/">Taktline</a></li><li><a href="/products/freightproof/">FreightProof</a></li><li><a href="/products/">All products</a></li></ul></div><div class="fx-col"><p class="fx-h">Sectors</p><ul><li><a href="/industries/#furniture">Furniture showrooms</a></li><li><a href="/industries/#chains">QSR and café chains</a></li><li><a href="/industries/#salons">Salons and spas</a></li><li><a href="/industries/#retail">Sales teams and agencies</a></li><li><a href="/industries/#accounting">CA firms</a></li><li><a href="/industries/#healthcare">Clinics</a></li><li><a href="/industries/#finance">Lenders and credit teams</a></li><li><a href="/industries/#manufacturing">Manufacturing plants</a></li><li><a href="/industries/#logistics">Logistics and freight</a></li></ul></div><div class="fx-col"><p class="fx-h">Advisory</p><ul><li><a href="/solutions/">AI and data advisory</a></li><li><a href="/research/">Research</a></li><li><a href="/open-source/">Open source</a></li><li><a href="/open-source/#cortex">CORTEX</a></li><li><a href="/open-source/#yamcp">YAMCP</a></li></ul></div><div class="fx-col"><p class="fx-h">Resources</p><ul><li><a href="/blog/">Blog</a></li><li><a href="/blog/how-we-write/">How we write</a></li><li><a href="/blog/feed.xml">RSS feed</a></li><li><a href="/llms.txt">llms.txt</a></li></ul></div><div class="fx-col"><p class="fx-h">Company</p><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/contact/">Book a demo</a></li><li><a href="/security.html">Security</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/terms.html">Terms</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div></div></div><div class="footer-bottom-row"><div>&copy; 2026 Ideator Labs. Made in India.</div><div class="footer-legal-links"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/sitemap.xml">Sitemap</a></div></div></div></footer>
+
+  <!-- Search Modal -->
+  <div class="search-modal-backdrop" id="searchModalBackdrop" role="dialog" aria-modal="true" aria-label="Site Search">
+    <div class="search-modal">
+      <div class="search-input-box">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="search" id="globalSearchInput" placeholder="Search products, advisory, blog… (Esc to close)" aria-label="Search the site">
+      </div>
+      <div class="search-results-list" id="searchResultsList"></div>
+    </div>
+  </div>
+
+  <script src="/assets/js/main.js?v=20261225a"></script>
+  <script>
+    // Reading Progress Indicator
+    window.addEventListener('scroll', () => {
+      const bar = document.getElementById('readingProgress');
+      if (!bar) return;
+      const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = totalHeight > 0 ? (window.scrollY / totalHeight) * 100 : 0;
+      bar.style.width = Math.min(progress, 100) + '%';
+    }, { passive: true });
+  </script>
+</body>
+</html>
