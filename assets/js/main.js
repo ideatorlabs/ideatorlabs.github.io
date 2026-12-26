@@ -46,7 +46,7 @@
     { title: "D2C brands articles", category: "Blog", url: "/blog/d2c/", desc: "The real margin on each order, after returns, shipping, fees and ads." },
     { title: "Finance articles", category: "Blog", url: "/blog/finance/", desc: "Documents, reports and follow-ups in lending, insurance and wealth, with one trusted set of numbers." },
     { title: "Logistics and supply chain articles", category: "Blog", url: "/blog/logistics/", desc: "Orders, stock and shipments in one view, with delays flagged before customers notice." },
-    { title: "FurniTrail articles", category: "Blog", url: "/blog/furnitrail/", desc: "For furniture showroom owners: turning walk-in visitors into buyers with timely, personal follow-up." },
+    { title: "FurniTrail articles", category: "Blog", url: "/blog/furnitrail/", desc: "For furniture showroom owners: walk-in follow-up, quotations, deliveries and complaints, each tracked to a close." },
     { title: "PollenRev articles", category: "Blog", url: "/blog/pollenrev/", desc: "For small sales teams: finding the right leads, writing the first message and keeping every deal moving." },
     { title: "Plumbline articles", category: "Blog", url: "/blog/plumbline/", desc: "For QSR and caf\u00e9 chain operators: audits, stock variance, cash and supply across every outlet, each issue closed with proof." },
     { title: "Chairside articles", category: "Blog", url: "/blog/chairside/", desc: "For salon and spa owners: packages, regular clients coming back on time, and commission everyone trusts." },
@@ -78,6 +78,7 @@
     { title: "E-way bill numbers go to 14 digits from 1 January 2027: what shippers and transporters should check", category: "Blog", url: "/blog/e-way-bill-14-digit-number-2027.html", desc: "As of 23 December 2026: what GSTN changed, who it hits, and what to test in your spreadsheets, ERP and transport software before 1 January." },
     { title: "Spreadsheet or CRM for a small B2B sales team in India? The options compared", category: "Blog", url: "/blog/spreadsheet-vs-crm-small-b2b-sales-team.html", desc: "When a shared sheet is enough, when it stops working, and what four CRMs offer free or at their lowest price, as of 24 December 2026." },
     { title: "What is a lending service provider (LSP) under RBI\u2019s digital lending rules?", category: "Blog", url: "/blog/what-is-a-lending-service-provider-rbi.html", desc: "Who counts as an LSP, where the rules sit after RBI\u2019s November 2025 consolidation, and what lenders and their partners have to get right, as of 25 December 2026." },
+    { title: "Furniture delivery damage and complaints: how a showroom closes them before they become a case", category: "Blog", url: "/blog/furnitrail/furniture-delivery-damage-complaints.html", desc: "What the crew should record at delivery, what Indian consumer law lets a buyer claim, and a routine that closes each complaint with proof." },
     // blog:end
     { title: "Ideator Labs home", category: "Home", url: "/", desc: "A studio for AI and data advisory, innovation and business intelligence." },
     { title: "How we work", category: "Home", url: "/#approach", desc: "Research, then a small working prototype, then a product for that sector." },

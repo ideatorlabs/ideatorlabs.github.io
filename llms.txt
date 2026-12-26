@@ -40,7 +40,7 @@ Sectors we work in today, with the product made for each: retail (FurniTrail), Q
 - [D2C brands](https://ideatorlabs.github.io/blog/d2c/): The real margin on each order, after returns, shipping, fees and ads.
 - [Finance](https://ideatorlabs.github.io/blog/finance/): Documents, reports and follow-ups in lending, insurance and wealth, with one trusted set of numbers.
 - [Logistics and supply chain](https://ideatorlabs.github.io/blog/logistics/): Orders, stock and shipments in one view, with delays flagged before customers notice.
-- [FurniTrail](https://ideatorlabs.github.io/blog/furnitrail/): For furniture showroom owners: turning walk-in visitors into buyers with timely, personal follow-up.
+- [FurniTrail](https://ideatorlabs.github.io/blog/furnitrail/): For furniture showroom owners: walk-in follow-up, quotations, deliveries and complaints, each tracked to a close.
 - [PollenRev](https://ideatorlabs.github.io/blog/pollenrev/): For small sales teams: finding the right leads, writing the first message and keeping every deal moving.
 - [Plumbline](https://ideatorlabs.github.io/blog/plumbline/): For QSR and café chain operators: audits, stock variance, cash and supply across every outlet, each issue closed with proof.
 - [Chairside](https://ideatorlabs.github.io/blog/chairside/): For salon and spa owners: packages, regular clients coming back on time, and commission everyone trusts.
@@ -72,6 +72,7 @@ Sectors we work in today, with the product made for each: retail (FurniTrail), Q
 - [E-way bill numbers go to 14 digits from 1 January 2027: what shippers and transporters should check](https://ideatorlabs.github.io/blog/e-way-bill-14-digit-number-2027.html): As of 23 December 2026: what GSTN changed, who it hits, and what to test in your spreadsheets, ERP and transport software before 1 January.
 - [Spreadsheet or CRM for a small B2B sales team in India? The options compared](https://ideatorlabs.github.io/blog/spreadsheet-vs-crm-small-b2b-sales-team.html): When a shared sheet is enough, when it stops working, and what four CRMs offer free or at their lowest price, as of 24 December 2026.
 - [What is a lending service provider (LSP) under RBI’s digital lending rules?](https://ideatorlabs.github.io/blog/what-is-a-lending-service-provider-rbi.html): Who counts as an LSP, where the rules sit after RBI’s November 2025 consolidation, and what lenders and their partners have to get right, as of 25 December 2026.
+- [Furniture delivery damage and complaints: how a showroom closes them before they become a case](https://ideatorlabs.github.io/blog/furnitrail/furniture-delivery-damage-complaints.html): What the crew should record at delivery, what Indian consumer law lets a buyer claim, and a routine that closes each complaint with proof.
 
 ## Company
 
