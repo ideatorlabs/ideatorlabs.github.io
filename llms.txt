@@ -31,6 +31,7 @@ Sectors we work in today, with the product made for each: retail (FurniTrail), Q
 - [How we write](https://ideatorlabs.github.io/blog/how-we-write/): How articles are researched, checked and corrected.
 - [AI](https://ideatorlabs.github.io/blog/ai/): Where AI earns its keep in a real business: what it can take over, what it can't, and how to check it worked.
 - [Data engineering](https://ideatorlabs.github.io/blog/data-engineering/): How business data moves, breaks and gets fixed: feeds, pipelines and the checks that keep reports honest.
+- [Business intelligence](https://ideatorlabs.github.io/blog/business-intelligence/): Turning numbers into decisions: which figures matter, how to trust them, and how to read them every week.
 - [Innovation](https://ideatorlabs.github.io/blog/innovation/): Picking, testing and shipping new tools without a big IT project, and knowing when not to.
 - [Advisory](https://ideatorlabs.github.io/blog/advisory/): How a fixed-fee diagnostic works, what it looks at, and how firms decide what to fix first.
 - [Retail](https://ideatorlabs.github.io/blog/retail/): Showrooms and stores: following up with visitors, knowing what sells, and running the day on real numbers.
@@ -73,6 +74,7 @@ Sectors we work in today, with the product made for each: retail (FurniTrail), Q
 - [Spreadsheet or CRM for a small B2B sales team in India? The options compared](https://ideatorlabs.github.io/blog/spreadsheet-vs-crm-small-b2b-sales-team.html): When a shared sheet is enough, when it stops working, and what four CRMs offer free or at their lowest price, as of 24 December 2026.
 - [What is a lending service provider (LSP) under RBI’s digital lending rules?](https://ideatorlabs.github.io/blog/what-is-a-lending-service-provider-rbi.html): Who counts as an LSP, where the rules sit after RBI’s November 2025 consolidation, and what lenders and their partners have to get right, as of 25 December 2026.
 - [Furniture delivery damage and complaints: how a showroom closes them before they become a case](https://ideatorlabs.github.io/blog/furnitrail/furniture-delivery-damage-complaints.html): What the crew should record at delivery, what Indian consumer law lets a buyer claim, and a routine that closes each complaint with proof.
+- [How many businesses use their data to make decisions? What official surveys show](https://ideatorlabs.github.io/blog/how-many-businesses-use-their-data.html): Government surveys from the EU, the UK and India, side by side: who analyses their numbers, who only collects them, and where a small business should start.
 
 ## Company
 

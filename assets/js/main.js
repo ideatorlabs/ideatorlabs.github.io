@@ -37,6 +37,7 @@
     { title: "Blog", category: "Blog", url: "/blog/", desc: "Plain articles on AI, data, business intelligence and our sectors." },
     { title: "AI articles", category: "Blog", url: "/blog/ai/", desc: "Where AI earns its keep in a real business: what it can take over, what it can't, and how to check it worked." },
     { title: "Data engineering articles", category: "Blog", url: "/blog/data-engineering/", desc: "How business data moves, breaks and gets fixed: feeds, pipelines and the checks that keep reports honest." },
+    { title: "Business intelligence articles", category: "Blog", url: "/blog/business-intelligence/", desc: "Turning numbers into decisions: which figures matter, how to trust them, and how to read them every week." },
     { title: "Innovation articles", category: "Blog", url: "/blog/innovation/", desc: "Picking, testing and shipping new tools without a big IT project, and knowing when not to." },
     { title: "Advisory articles", category: "Blog", url: "/blog/advisory/", desc: "How a fixed-fee diagnostic works, what it looks at, and how firms decide what to fix first." },
     { title: "Retail articles", category: "Blog", url: "/blog/retail/", desc: "Showrooms and stores: following up with visitors, knowing what sells, and running the day on real numbers." },
@@ -79,6 +80,7 @@
     { title: "Spreadsheet or CRM for a small B2B sales team in India? The options compared", category: "Blog", url: "/blog/spreadsheet-vs-crm-small-b2b-sales-team.html", desc: "When a shared sheet is enough, when it stops working, and what four CRMs offer free or at their lowest price, as of 24 December 2026." },
     { title: "What is a lending service provider (LSP) under RBI\u2019s digital lending rules?", category: "Blog", url: "/blog/what-is-a-lending-service-provider-rbi.html", desc: "Who counts as an LSP, where the rules sit after RBI\u2019s November 2025 consolidation, and what lenders and their partners have to get right, as of 25 December 2026." },
     { title: "Furniture delivery damage and complaints: how a showroom closes them before they become a case", category: "Blog", url: "/blog/furnitrail/furniture-delivery-damage-complaints.html", desc: "What the crew should record at delivery, what Indian consumer law lets a buyer claim, and a routine that closes each complaint with proof." },
+    { title: "How many businesses use their data to make decisions? What official surveys show", category: "Blog", url: "/blog/how-many-businesses-use-their-data.html", desc: "Government surveys from the EU, the UK and India, side by side: who analyses their numbers, who only collects them, and where a small business should start." },
     // blog:end
     { title: "Ideator Labs home", category: "Home", url: "/", desc: "A studio for AI and data advisory, innovation and business intelligence." },
     { title: "How we work", category: "Home", url: "/#approach", desc: "Research, then a small working prototype, then a product for that sector." },
