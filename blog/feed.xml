@@ -4,8 +4,17 @@
   <link href="https://ideatorlabs.github.io/blog/"/>
   <link rel="self" href="https://ideatorlabs.github.io/blog/feed.xml"/>
   <id>https://ideatorlabs.github.io/blog/</id>
-  <updated>2026-12-28T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <author><name>Ideator Labs</name></author>
+  <entry>
+    <title>Which machine stop should a small plant fix first? A four-week routine</title>
+    <link href="https://ideatorlabs.github.io/blog/which-machine-stop-to-fix-first.html"/>
+    <id>https://ideatorlabs.github.io/blog/which-machine-stop-to-fix-first.html</id>
+    <published>2026-12-29T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>Four weeks of plain stop records, one ranking in rupees, one fix at a time. A routine for plants with a register and a spreadsheet.</summary>
+    <category term="Manufacturing"/>
+  </entry>
   <entry>
     <title>How many businesses use their data to make decisions? What official surveys show</title>
     <link href="https://ideatorlabs.github.io/blog/how-many-businesses-use-their-data.html"/>

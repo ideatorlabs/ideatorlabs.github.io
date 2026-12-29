@@ -2090,7 +2090,7 @@ main article.post-grid > .post-related { grid-column: 1 / -1; }
 .article-takeaways { box-shadow: 0 14px 30px -26px rgba(37, 79, 170, .55); }
 @media (max-width: 1000px) {
   main article.article-wrap.post-grid { display: block; max-width: 760px; }
-  .post-toc { position: static; margin: 0 0 32px; padding: 16px 18px; border: 1px solid var(--border-light); border-radius: 14px; background: var(--bg-secondary); }
+  main article.post-grid > .post-toc { position: static; margin: 0 0 32px; padding: 16px 18px; border: 1px solid var(--border-light); border-radius: 14px; background: var(--bg-secondary); }
   .post-cover { margin-bottom: 28px; border-radius: 16px; }
 }
 @media (max-width: 760px) {

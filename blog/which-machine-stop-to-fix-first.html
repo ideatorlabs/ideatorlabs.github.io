@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Machine downtime: which stop to fix first | Ideator Labs</title>
+  <meta name="description" content="Log every machine stop for four weeks, rank the causes by rupees lost instead of by count, fix one, then check it stayed fixed. With a worked example.">
+  <link rel="canonical" href="https://ideatorlabs.github.io/blog/which-machine-stop-to-fix-first.html">
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Ideator Labs">
+  <meta property="og:title" content="Which machine stop should a small plant fix first? A four-week routine">
+  <meta property="og:description" content="Log every machine stop for four weeks, rank the causes by rupees lost instead of by count, fix one, then check it stayed fixed. With a worked example.">
+  <meta property="og:url" content="https://ideatorlabs.github.io/blog/which-machine-stop-to-fix-first.html">
+  <meta property="og:image" content="https://ideatorlabs.github.io/og-image.png">
+  <meta property="article:published_time" content="2026-12-29">
+  <meta property="article:modified_time" content="2026-12-29">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Which machine stop should a small plant fix first? A four-week routine">
+  <meta name="twitter:description" content="Log every machine stop for four weeks, rank the causes by rupees lost instead of by count, fix one, then check it stayed fixed. With a worked example.">
+  <meta name="twitter:image" content="https://ideatorlabs.github.io/og-image.png">
+  <link rel="stylesheet" href="/assets/css/main.css?v=20261229a">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#FFFFFF">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Which machine stop should a small plant fix first? A four-week routine",
+      "description": "Log every machine stop for four weeks, rank the causes by rupees lost instead of by count, fix one, then check it stayed fixed. With a worked example.",
+      "image": "https://ideatorlabs.github.io/og-image.png",
+      "datePublished": "2026-12-29",
+      "dateModified": "2026-12-29",
+      "about": {
+        "@type": "Thing",
+        "name": "Machine downtime in small manufacturing plants"
+      },
+      "mentions": {
+        "@type": "SoftwareApplication",
+        "name": "Taktline",
+        "url": "https://ideatorlabs.github.io/products/taktline/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://ideatorlabs.github.io/blog/which-machine-stop-to-fix-first.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://ideatorlabs.github.io/#organization",
+        "name": "Ideator Labs",
+        "url": "https://ideatorlabs.github.io/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://ideatorlabs.github.io/#organization",
+        "name": "Ideator Labs",
+        "url": "https://ideatorlabs.github.io/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ideatorlabs.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://ideatorlabs.github.io/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Manufacturing",
+          "item": "https://ideatorlabs.github.io/blog/manufacturing/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Which machine stop should a small plant fix first? A four-week routine",
+          "item": "https://ideatorlabs.github.io/blog/which-machine-stop-to-fix-first.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Should we fix the most frequent stop or the longest one?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Neither by default. Work out what each cause cost in rupees over four weeks, then fix the costliest one you can remove. A cause that stops the machine often can cost less than one that stops your busiest machine three times."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long should we log stops before deciding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Four weeks is our suggestion. A shorter period can mislead, because one bad week or one odd order can push a cause to the top. If something is unsafe, don’t wait for the log: stop and fix it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we need software to do this?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A register at each machine and one spreadsheet are enough to rank causes. Software starts to earn its fee when you run several shifts, when stops reach the owner days late, or when agreed fixes are forgotten."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    #readingProgress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      background: #14161B;
+      z-index: 9999;
+      width: 0%;
+      transition: width 0.1s ease;
+    }
+    .article-wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 56px 24px 80px;
+    }
+    .article-meta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .article-meta-text {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+    .article-content {
+      font-size: 16.5px;
+      line-height: 1.8;
+      color: var(--text-secondary);
+    }
+    .article-content h2 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin: 40px 0 16px;
+    }
+    .article-content p {
+      margin-bottom: 20px;
+    }
+    .article-content details {
+      border-bottom: 1px solid var(--border-light);
+      padding: 10px 0;
+    }
+    .article-content summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .article-content details p {
+      margin: 10px 0 6px;
+    }
+    .article-content ul,
+    .article-content ol {
+      margin: 0 0 24px 24px;
+      display: grid;
+      gap: 10px;
+    }
+    .article-content li strong {
+      color: var(--text-primary);
+    }
+    .article-content a {
+      color: var(--accent-purple);
+      font-weight: 600;
+    }
+    .article-takeaways {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-left: 3px solid var(--accent-purple);
+      border-radius: 0 12px 12px 0;
+      padding: 20px 24px 4px;
+      margin: 8px 0 32px;
+    }
+    .article-takeaways h2 {
+      font-size: 17px;
+      margin: 0 0 10px;
+    }
+    .article-example {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 20px 24px 4px;
+      margin: 8px 0 28px;
+      font-size: 15.5px;
+    }
+    .article-sources {
+      border-top: 1px solid var(--border-light);
+      margin-top: 40px;
+      padding-top: 8px;
+      font-size: 14px;
+    }
+    .article-sources h2 {
+      font-size: 17px;
+      margin: 20px 0 10px;
+    }
+    .article-cta {
+      background: var(--bg-secondary);
+      margin: 48px 0 0;
+      padding: 32px;
+      border: 1px solid #CBD5E1;
+    }
+    .article-cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .table-scroll {
+      overflow-x: auto;
+      margin: 8px 0 24px;
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+    }
+    .compare-table {
+      width: 100%;
+      min-width: 640px;
+      border-collapse: collapse;
+      font-size: 14px;
+      line-height: 1.55;
+    }
+    .compare-table th,
+    .compare-table td {
+      text-align: left;
+      vertical-align: top;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border-light);
+    }
+    .compare-table tr:last-child td {
+      border-bottom: 0;
+    }
+  </style>
+  <link rel="alternate" type="application/atom+xml" title="Ideator Labs blog" href="/blog/feed.xml">
+</head>
+<body>
+
+  <div id="readingProgress" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="topbar">
+    <div class="container nav-wrap">
+      <a href="/" class="brand-area" aria-label="Ideator Labs Home">
+        <svg class="brand-hex" viewBox="0 0 32 32" aria-hidden="true"><path class="bh-hex" d="M16 2.2 27.9 9.1v13.8L16 29.8 4.1 22.9V9.1z"/><path class="bh-net" d="M11 15.2 16 9.4l5 3.8z"/><rect class="bh-bar" x="9.5" y="17" width="3" height="6.4" rx="1.5"/><rect class="bh-bar" x="14.5" y="12.4" width="3" height="11" rx="1.5"/><rect class="bh-bar" x="19.5" y="15" width="3" height="8.4" rx="1.5"/><circle class="bh-node" cx="11" cy="15.2" r="1.5"/><circle class="bh-node bh-i" cx="16" cy="9.4" r="1.9"/><circle class="bh-node" cx="21" cy="13.2" r="1.5"/></svg>
+        <span>Ideator Labs</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Primary Navigation" data-shell="2"><div class="nx-drop"><a href="/products/" aria-haspopup="true">Products<svg class="nx-chev" width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="nx-panel nx-wide" role="group" aria-label="Products"><p class="nx-head">Products by sector</p><ul class="nx-grid"><li><a class="nx-item" href="/products/furnitrail/"><span class="nx-mono" style="--mc:#1E4D3B;width:30px;height:30px" aria-hidden="true">F</span><span><b>FurniTrail</b><small>Showroom operations for furniture stores</small></span></a></li><li><a class="nx-item" href="/products/plumbline/"><span class="nx-mono" style="--mc:#0E3B43;width:30px;height:30px" aria-hidden="true">P</span><span><b>Plumbline</b><small>Operations suite for QSR and café chains</small></span></a></li><li><a class="nx-item" href="/products/chairside/"><span class="nx-mono" style="--mc:#6B2D55;width:30px;height:30px" aria-hidden="true">C</span><span><b>Chairside</b><small>Packages, due-backs and commission for salons</small></span></a></li><li><a class="nx-item" href="/products/pollenrev/"><span class="nx-mono" style="--mc:#3563D5;width:30px;height:30px" aria-hidden="true">P</span><span><b>PollenRev</b><small>Lead finding, outreach and deal pipeline</small></span></a></li><li><a class="nx-item" href="/products/docketbox/"><span class="nx-mono" style="--mc:#0F766E;width:30px;height:30px" aria-hidden="true">D</span><span><b>Docketbox</b><small>Compliance task tracker for CA firms</small></span></a></li><li><a class="nx-item" href="/products/profora/"><span class="nx-mono" style="--mc:#2350C8;width:30px;height:30px" aria-hidden="true">P</span><span><b>Profora</b><small>Profit leak tracking for D2C brands</small></span></a></li><li><a class="nx-item" href="/products/carecadence/"><span class="nx-mono" style="--mc:#BE123C;width:30px;height:30px" aria-hidden="true">C</span><span><b>CareCadence</b><small>Follow-ups, dues and claims for clinics</small></span></a></li><li><a class="nx-item" href="/products/cashtrail/"><span class="nx-mono" style="--mc:#047857;width:30px;height:30px" aria-hidden="true">C</span><span><b>Cashtrail</b><small>Bank statement review for credit teams</small></span></a></li><li><a class="nx-item" href="/products/taktline/"><span class="nx-mono" style="--mc:#C2410C;width:30px;height:30px" aria-hidden="true">T</span><span><b>Taktline</b><small>Stops, maintenance and stock for plants</small></span></a></li><li><a class="nx-item" href="/products/freightproof/"><span class="nx-mono" style="--mc:#B45309;width:30px;height:30px" aria-hidden="true">F</span><span><b>FreightProof</b><small>Freight bill claims tracked to recovery</small></span></a></li></ul><a class="nx-all" href="/products/">All products &rarr;</a></div></div><a href="/solutions/">Advisory</a><div class="nx-drop"><a href="/industries/" aria-haspopup="true">Sectors<svg class="nx-chev" width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="nx-panel" role="group" aria-label="Sectors"><p class="nx-head">Who we build for</p><ul class="nx-list"><li><a class="nx-item nx-plain" href="/industries/#furniture"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Furniture showrooms</b></a></li><li><a class="nx-item nx-plain" href="/industries/#chains"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>QSR and café chains</b></a></li><li><a class="nx-item nx-plain" href="/industries/#salons"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Salons and spas</b></a></li><li><a class="nx-item nx-plain" href="/industries/#retail"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Sales teams and agencies</b></a></li><li><a class="nx-item nx-plain" href="/industries/#accounting"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>CA firms</b></a></li><li><a class="nx-item nx-plain" href="/industries/#healthcare"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Clinics</b></a></li><li><a class="nx-item nx-plain" href="/industries/#finance"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Lenders and credit teams</b></a></li><li><a class="nx-item nx-plain" href="/industries/#manufacturing"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Manufacturing plants</b></a></li><li><a class="nx-item nx-plain" href="/industries/#logistics"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Logistics and freight</b></a></li></ul><a class="nx-all" href="/industries/">All sectors &rarr;</a></div></div><a href="/research/">Research</a><a href="/open-source/">Open source</a><a href="/blog/" class="active">Blog</a><a href="/about/">About</a></nav>
+
+      <div class="nav-right">
+        <button class="btn-search" id="searchTrigger" aria-label="Search (Cmd+K)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+        <a href="/contact/" class="btn-nav-cta">
+          Talk to us &rarr;
+        </a>
+        <button class="nav-toggle-btn" id="mobileNavToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-drawer" id="mobileDrawer" data-shell="2"><details class="md-group"><summary>Products</summary><a class="md-sub" href="/products/furnitrail/"><span class="nx-mono" style="--mc:#1E4D3B;width:22px;height:22px" aria-hidden="true">F</span>FurniTrail</a><a class="md-sub" href="/products/plumbline/"><span class="nx-mono" style="--mc:#0E3B43;width:22px;height:22px" aria-hidden="true">P</span>Plumbline</a><a class="md-sub" href="/products/chairside/"><span class="nx-mono" style="--mc:#6B2D55;width:22px;height:22px" aria-hidden="true">C</span>Chairside</a><a class="md-sub" href="/products/pollenrev/"><span class="nx-mono" style="--mc:#3563D5;width:22px;height:22px" aria-hidden="true">P</span>PollenRev</a><a class="md-sub" href="/products/docketbox/"><span class="nx-mono" style="--mc:#0F766E;width:22px;height:22px" aria-hidden="true">D</span>Docketbox</a><a class="md-sub" href="/products/profora/"><span class="nx-mono" style="--mc:#2350C8;width:22px;height:22px" aria-hidden="true">P</span>Profora</a><a class="md-sub" href="/products/carecadence/"><span class="nx-mono" style="--mc:#BE123C;width:22px;height:22px" aria-hidden="true">C</span>CareCadence</a><a class="md-sub" href="/products/cashtrail/"><span class="nx-mono" style="--mc:#047857;width:22px;height:22px" aria-hidden="true">C</span>Cashtrail</a><a class="md-sub" href="/products/taktline/"><span class="nx-mono" style="--mc:#C2410C;width:22px;height:22px" aria-hidden="true">T</span>Taktline</a><a class="md-sub" href="/products/freightproof/"><span class="nx-mono" style="--mc:#B45309;width:22px;height:22px" aria-hidden="true">F</span>FreightProof</a><a class="md-sub" href="/products/">All products &rarr;</a></details><a href="/industries/">Sectors</a><a href="/solutions/">Advisory</a><a href="/research/">Research</a><a href="/open-source/">Open source</a><a href="/blog/">Blog</a><a href="/about/">About</a><a href="/contact/" class="md-cta">Talk to us &rarr;</a></div>
+
+  <main>
+
+    <article class="article-wrap post-grid">
+      <div class="reveal" style="margin-bottom:32px;">
+        <nav aria-label="Breadcrumb" style="font-size:13px;color:var(--text-muted);margin-bottom:16px;">
+            <a href="/" style="color:var(--text-muted);">Home</a> &rsaquo;
+            <a href="/blog/" style="color:var(--text-muted);">Blog</a> &rsaquo;
+            <a href="/blog/manufacturing/" style="color:var(--text-muted);">Manufacturing</a>
+          </nav>
+        <div class="article-meta">
+          <span class="article-meta-text"><em>Manufacturing</em> &middot; <em>Playbook</em></span>
+          <span class="article-meta-text">Published <time datetime="2026-12-29">29 Dec 2026</time> &middot; Updated <time datetime="2026-12-29">29 Dec 2026</time> &middot; 10 min read</span>
+        </div>
+        <h1 class="sec-title" style="font-size:clamp(30px, 4.2vw, 44px);line-height:1.18;">
+          Which machine stop should a small plant fix first? A four-week routine
+        </h1>
+        <p class="sec-subtitle" style="font-size:18px;margin-bottom:0;">
+          Four weeks of plain stop records, one ranking in rupees, one fix at a time. A routine for plants with a register and a spreadsheet.
+        </p>
+      </div>
+      <!-- cover:start (written by scripts/build_blog.py) -->
+      <figure class="post-cover" data-cluster="manufacturing"><img src="/assets/images/blog/which-machine-stop-to-fix-first.svg" alt="" width="1200" height="630" fetchpriority="high"></figure>
+      <nav class="post-toc" aria-label="In this article"><span class="post-toc-title">In this article</span><ol><li><a href="#in-short">In short</a></li><li><a href="#why-rank-stops-instead-of-only-logging-them">Why rank stops instead of only logging them?</a></li><li><a href="#what-you-need">What do you need before you start?</a></li><li><a href="#which-causes-should-be-on-the-list">Which causes should be on the list?</a></li><li><a href="#how-do-you-rank-the-stops">How do you rank the stops, step by step?</a></li><li><a href="#worked-example">What does the ranking look like? A worked example</a></li><li><a href="#how-do-you-fix-each-kind-of-stop">How do you fix each kind of stop?</a></li><li><a href="#how-do-you-know-the-fix-worked">How do you know the fix worked?</a></li><li><a href="#is-there-government-help">Is there government help for this?</a></li><li><a href="#checklist">Weekly checklist</a></li><li><a href="#questions-owners-ask">Questions owners ask</a></li></ol></nav>
+      <!-- cover:end -->
+      <div class="article-content reveal reveal-up delay-1">
+        <p>Fix the stop that costs the most rupees and that you can actually remove, not the one that happens most often or annoys people most. To find it, write down every stop for four weeks, add up the hours by machine and cause, and multiply by what an hour on that machine is worth. Then fix one cause, and check four weeks later that it went down.</p>
+
+        <div class="article-takeaways">
+          <h2 id="in-short">In short</h2>
+          <ul>
+            <li>Rank by rupees. The most frequent stop, the longest stop and the costliest stop are often three different things.</li>
+            <li>An hour lost on the machine everything waits for costs far more than an hour lost on one with time to spare.</li>
+            <li>Work on one cause at a time, with one name and one date, and measure the same line again after four weeks.</li>
+          </ul>
+        </div>
+
+        <h2 id="why-rank-stops-instead-of-only-logging-them">Why rank stops instead of only logging them?</h2>
+        <p>Because a log on its own changes nothing. Many plants already write stops in a register, and the register is opened only when something has gone badly wrong. In a <a href="https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026" target="_blank" rel="noopener">UK government survey</a>, 12% of manufacturers that handle digital data analysed it to learn something new, against 45% in finance and insurance. We found no matching Indian figure.</p>
+        <p>There is also a link between firefighting and lost time. In a <a href="https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.100-34.pdf" target="_blank" rel="noopener">US study by NIST</a>, the quarter of plants that leaned most on repairing things after they broke lost 13.0% of planned production time to unplanned stops. The quarter that leaned on it least lost 4.0%. Treat that as a pointer, not a target: only 71 plants answered, all in the US, and NIST itself warns that many of its differences are not statistically significant.</p>
+
+        <h2 id="what-you-need">What do you need before you start?</h2>
+        <ul>
+          <li><strong>A register or sheet at each machine.</strong> For every stop: machine, start time, end time, one cause. Our guide to <a href="/blog/taktline/measure-machine-downtime-late-deliveries.html">measuring machine downtime</a> covers how to log on the floor and how to find the stops nobody wrote down.</li>
+          <li><strong>A short list of causes,</strong> the same on every machine.</li>
+          <li><strong>One person who adds it up,</strong> on the same day each week.</li>
+          <li><strong>Twenty minutes a week</strong> with the owner or plant head and the supervisor.</li>
+        </ul>
+
+        <h2 id="which-causes-should-be-on-the-list">Which causes should be on the list?</h2>
+        <p>Eight at most, each pointing to a different person who can act. This list is our suggestion; change the words to the ones your floor uses.</p>
+        <div class="table-scroll">
+        <table class="compare-table">
+          <thead>
+            <tr><th>Cause</th><th>What it covers</th><th>Who can act on it</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Breakdown</td><td>The machine failed. Note the part.</td><td>Maintenance</td></tr>
+            <tr><td>Changeover</td><td>Changing the die, tool, mould or job</td><td>Supervisor and setter</td></tr>
+            <tr><td>No material</td><td>Input ran out or didn&rsquo;t arrive. Note the item.</td><td>Stores and purchase</td></tr>
+            <tr><td>No operator</td><td>Absent, on another machine, or not trained on this one</td><td>Supervisor</td></tr>
+            <tr><td>Quality</td><td>Stopped to adjust, sort or rework</td><td>Quality</td></tr>
+            <tr><td>Waiting for instructions</td><td>No job card, drawing or approval</td><td>Planning</td></tr>
+            <tr><td>Power</td><td>Supply cut or voltage problem</td><td>Owner</td></tr>
+            <tr><td>Other</td><td>Write two words</td><td>Reviewed weekly</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>Watch &ldquo;Other&rdquo;. If it becomes one of your biggest lines, the list is wrong: read the two-word notes and add the missing cause. <a href="https://support.minitab.com/minitab/help-and-how-to/quality-and-process-improvement/quality-tools/supporting-topics/pareto-chart-basics/" target="_blank" rel="noopener">Minitab&rsquo;s guide</a> to this kind of ranking gives the same warning.</p>
+        <p>Log power cuts instead of assuming they are the main problem. In <a href="https://data.worldbank.org/indicator/IC.ELC.OUTG.ZS?locations=IN" target="_blank" rel="noopener">World Bank surveys</a>, the share of Indian firms reporting any power outage in the past year fell from 55.4% in 2014 to 15.4% in 2025. Your area may be better or worse than that, and four weeks of records will tell you.</p>
+
+        <h2 id="how-do-you-rank-the-stops">How do you rank the stops, step by step?</h2>
+        <ol>
+          <li><strong>Log for four weeks before you rank.</strong> A short period can put the wrong cause on top, because one bad week looks like a pattern. Fix anything unsafe at once.</li>
+          <li><strong>Add up stops and hours for each machine and cause.</strong> &ldquo;Press 2, changeover&rdquo; is one line. &ldquo;Changeover&rdquo; across the whole plant is too broad to fix.</li>
+          <li><strong>Put a rupee value on an hour of each machine.</strong> Take the selling price of what it makes in an hour and subtract the material and other costs you only pay when it runs. If the machine has spare time and catches up by evening, use a much lower figure, because you lose little.</li>
+          <li><strong>Work out the cost of each line.</strong> Hours lost, times the value of an hour, plus scrap and repair bills.</li>
+          <li><strong>Sort from largest to smallest.</strong> This is a Pareto chart, a standard quality tool. Ranking by cost and not only by count is called a weighted one.</li>
+          <li><strong>Take the top three and ask one question.</strong> Can our own people remove most of this in a month? Start with the costliest one that gets a yes. For the rest, get a quote and compare it with what the line costs you each month.</li>
+        </ol>
+        <p>Small, easy fixes don&rsquo;t have to wait for the ranking. If ten minutes and a new sensor bracket will end a daily nuisance, do it this week.</p>
+
+        <h2 id="worked-example">What does the ranking look like? A worked example</h2>
+        <p><strong>Example, with made-up numbers.</strong> A small plant logs four weeks of stops. These are its four biggest lines. Everything the plant makes goes through the CNC machine, so an hour lost there is worth the most.</p>
+        <div class="table-scroll">
+        <table class="compare-table">
+          <thead>
+            <tr><th>Machine and cause</th><th>Stops</th><th>Hours lost</th><th>Value of an hour</th><th>Scrap and repairs</th><th>Cost in four weeks</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>CNC, coolant pump breakdown</td><td>3</td><td>9</td><td>&#8377;2,000</td><td>&#8377;4,000</td><td><strong>&#8377;22,000</strong></td></tr>
+            <tr><td>Press 2, die change</td><td>12</td><td>18</td><td>&#8377;600</td><td>&#8377;1,500</td><td>&#8377;12,300</td></tr>
+            <tr><td>Press 1, sensor trips</td><td>46</td><td>4</td><td>&#8377;600</td><td>&#8377;0</td><td>&#8377;2,400</td></tr>
+            <tr><td>Packing, no material</td><td>8</td><td>6</td><td>&#8377;300</td><td>&#8377;0</td><td>&#8377;1,800</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>Ask the floor and they will say Press 1, because it trips 46 times. Go by hours and you would pick the die change. In rupees it is the coolant pump, with three stops and more than half of the total. The plant replaces the worn pump, adds it to the monthly check, and moves on to the die change next.</p>
+
+        <h2 id="how-do-you-fix-each-kind-of-stop">How do you fix each kind of stop?</h2>
+        <ul>
+          <li><strong>Repeat breakdown:</strong> find which part fails and why, then put it on a planned check. Keep the spare if it takes days to arrive. Teach operators to report noise, vibration and leaks early.</li>
+          <li><strong>Changeover:</strong> film one. List what can be done while the machine still runs, such as fetching the die, bolts and first-piece gauge, and move it there. The formal name is SMED, and its aim is a setup under ten minutes.</li>
+          <li><strong>No material:</strong> set a level at which each item is reordered. The method in our <a href="/blog/reorder-levels-dead-stock-retail-shop.html">reorder level guide</a> is written for shops and works the same way for a store room.</li>
+          <li><strong>No operator:</strong> list who can run which machine, and train a second person on the one everything waits for.</li>
+          <li><strong>Quality or instructions:</strong> agree the first-piece check and the job card before the shift, not at the machine.</li>
+        </ul>
+        <p>Plan repair work for idle hours, and make the machine safe first: power off and locked off, stored pressure released, raised parts supported. The UK safety regulator&rsquo;s <a href="https://www.hse.gov.uk/work-equipment-machinery/maintenance.htm" target="_blank" rel="noopener">maintenance page</a> is a clear starting list. Your own state&rsquo;s factory safety rules still apply.</p>
+
+        <h2 id="how-do-you-know-the-fix-worked">How do you know the fix worked?</h2>
+        <p>Compare the same line, same machine and same cause, over the next four weeks. Write the fix, the name and the date next to it on the day it is done. If hours fell, make the new check part of the routine. If they didn&rsquo;t, you fixed a symptom, so go back and ask what fails first.</p>
+        <p>Expect the order of the list to change. When the top cause goes, the second becomes the first, and that is the routine working. Total hours lost may also rise in the first weeks because people are now writing down what they used to ignore.</p>
+
+        <h2 id="is-there-government-help">Is there government help for this?</h2>
+        <p>There is a scheme built for it, but check its current terms before you count on the money. The <a href="https://www.dcmsme.gov.in/schemes/clcs-tus/Approved%20MSME%20Competitive(LEAN)%20Scheme_Guidelines_07_10_2022.pdf" target="_blank" rel="noopener">MSME Competitive (Lean) Scheme</a> covers changeover reduction, preventive maintenance and similar methods for units with Udyam registration. Its 2022 guidelines set out three levels:</p>
+        <ul>
+          <li><strong>Basic:</strong> free online self-study, up to two months, done by a single unit.</li>
+          <li><strong>Intermediate:</strong> a consultant on site over six months, for a group of 4 to 10 units. Cost up to &#8377;1.2 lakh per unit, of which the unit pays 10%, up to &#8377;12,000 plus taxes.</li>
+          <li><strong>Advanced:</strong> twelve months, also as a group. Cost up to &#8377;2.4 lakh per unit, of which the unit pays 10%, up to &#8377;24,000 plus taxes.</li>
+        </ul>
+        <p>Those guidelines say their terms were valid until 31 March 2026. A <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026626903401.pdf" target="_blank" rel="noopener">government note from June 2026</a> still describes the scheme as active, with more than 65,000 units registered as of May 2026. As of 29 December 2026 we found no newer guidelines and could not open the scheme&rsquo;s own portal, so confirm the current support with your nearest MSME office.</p>
+
+        <h2 id="checklist">Weekly checklist</h2>
+        <ul>
+          <li>Every stop has a machine, a start, an end and one cause.</li>
+          <li>&ldquo;Other&rdquo; is not among the biggest lines.</li>
+          <li>Hours are added up by machine and cause, then turned into rupees.</li>
+          <li>One cause is being worked on, with one name and one date.</li>
+          <li>Last month&rsquo;s fix has been checked against the same line.</li>
+        </ul>
+
+        <h2 id="questions-owners-ask">Questions owners ask</h2>
+        <details>
+          <summary>Should we fix the most frequent stop or the longest one?</summary>
+          <p>Neither by default. Work out what each cause cost in rupees over four weeks, then fix the costliest one you can remove. A cause that stops the machine often can cost less than one that stops your busiest machine three times.</p>
+        </details>
+        <details>
+          <summary>How long should we log stops before deciding?</summary>
+          <p>Four weeks is our suggestion. A shorter period can mislead, because one bad week or one odd order can push a cause to the top. If something is unsafe, don&rsquo;t wait for the log: stop and fix it.</p>
+        </details>
+        <details>
+          <summary>Do we need software to do this?</summary>
+          <p>No. A register at each machine and one spreadsheet are enough to rank causes. Software starts to earn its fee when you run several shifts, when stops reach the owner days late, or when agreed fixes are forgotten.</p>
+        </details>
+
+        <div class="step-card article-cta">
+          <span class="sec-eyebrow">Taktline by Ideator Labs</span>
+          <h3 style="font-size:22px;font-weight:700;color:var(--text-primary);margin-bottom:10px;">Want each stop followed through to a fix?</h3>
+          <p style="font-size:14.5px;color:var(--text-secondary);line-height:1.6;margin-bottom:20px;">
+            Plant operations for manufacturers on Tally: machine stops, maintenance findings, reorders and late deliveries tracked to a verified close, with escalation to the owner.
+          </p>
+          <div class="article-cta-actions">
+            <a href="/products/taktline/" class="btn-pill btn-primary">See the product <span class="arrow-slide">&rarr;</span></a>
+            <a href="/industries/#manufacturing" class="btn-pill btn-secondary">Manufacturing</a>
+          </div>
+        </div>
+
+        <div class="article-sources">
+          <h2>Sources</h2>
+          <ul>
+            <li>US National Institute of Standards and Technology, <a href="https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.100-34.pdf" target="_blank" rel="noopener">Economics of Manufacturing Machinery Maintenance</a> (NIST AMS 100-34, PDF, June 2020): tables 3.2 and 7.2, 71 responses, downtime by share of reactive maintenance, and its own caution on small samples (checked 2026-12-29).</li>
+            <li>UK Department for Science, Innovation and Technology, <a href="https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026" target="_blank" rel="noopener">UK Business Data Survey 2026</a> (18 June 2026): section 1.5, data analysis by sector (checked 2026-12-29).</li>
+            <li>Minitab, <a href="https://support.minitab.com/minitab/help-and-how-to/quality-and-process-improvement/quality-tools/supporting-topics/pareto-chart-basics/" target="_blank" rel="noopener">Pareto chart basics</a>: ranking by cost as well as count, short periods, the &ldquo;other&rdquo; category, small easy problems; a statistics software vendor&rsquo;s help page (checked 2026-12-29).</li>
+            <li>World Bank, <a href="https://data.worldbank.org/indicator/IC.ELC.OUTG.ZS?locations=IN" target="_blank" rel="noopener">Firms experiencing electrical outages, India</a> (Enterprise Surveys): 55.4% in 2014, 19.9% in 2022, 15.4% in 2025 (checked 2026-12-29).</li>
+            <li>UK Health and Safety Executive, <a href="https://www.hse.gov.uk/work-equipment-machinery/maintenance.htm" target="_blank" rel="noopener">Maintenance of work equipment</a>: isolating, locking off and planning maintenance; UK guidance (checked 2026-12-29).</li>
+            <li>Ministry of MSME, <a href="https://www.dcmsme.gov.in/schemes/clcs-tus/Approved%20MSME%20Competitive(LEAN)%20Scheme_Guidelines_07_10_2022.pdf" target="_blank" rel="noopener">MSME Competitive (Lean) Scheme guidelines 2022</a> (PDF): levels, costs, group size, methods covered including SMED and TPM, validity to 31 March 2026 (checked 2026-12-29).</li>
+            <li>Press Information Bureau, <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026626903401.pdf" target="_blank" rel="noopener">note on MSMEs</a> (PDF, June 2026): Lean scheme registrations as of May 2026 (checked 2026-12-29).</li>
+          </ul>
+        </div>
+        <p>Read next: <a href="/blog/manufacturing/">all manufacturing articles</a> &middot; <a href="/blog/taktline/measure-machine-downtime-late-deliveries.html">how to measure machine downtime and late deliveries</a> &middot; <a href="/blog/how-many-businesses-use-their-data.html">how many businesses use their data</a> &middot; <a href="/industries/#manufacturing">manufacturing</a>.</p>
+      </div>
+      <!-- related:start (written by scripts/build_blog.py) -->
+          <aside class="post-related" aria-label="Related articles">
+            <div class="post-related-head"><h2>Related</h2><a class="arrow-link" href="/blog/manufacturing/">More on Manufacturing &rarr;</a></div>
+            <div class="blog-grid"><a class="blog-card" href="/blog/ca-firms-reclaim-hours-with-ai.html" data-cluster="ca-firms">
+            <span class="blog-card-cover"><img src="/assets/images/blog/ca-firms-reclaim-hours-with-ai.svg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span>
+            <span class="blog-card-body">
+            <span class="blog-card-topic">CA and accounting firms</span>
+            <span class="blog-card-title">Where CA firms lose hours every week, and how AI gives them back</span>
+            <span class="blog-card-dek">The time goes into data work, not advice. Here is where it hides and how to win it back one task at a time.</span>
+            <span class="blog-card-meta">8 min read &middot; 27 Dec 2026<span class="blog-card-go" aria-hidden="true">Read &rarr;</span></span>
+            </span>
+          </a><a class="blog-card" href="/blog/d2c-true-margin-per-order.html" data-cluster="d2c">
+            <span class="blog-card-cover"><img src="/assets/images/blog/d2c-true-margin-per-order.svg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span>
+            <span class="blog-card-body">
+            <span class="blog-card-topic">D2C brands</span>
+            <span class="blog-card-title">Your D2C brand’s real problem isn’t ads, it’s true margin per order</span>
+            <span class="blog-card-dek">Before you change the ads, find out what each order really leaves you with.</span>
+            <span class="blog-card-meta">8 min read &middot; 20 Dec 2026<span class="blog-card-go" aria-hidden="true">Read &rarr;</span></span>
+            </span>
+          </a><a class="blog-card" href="/blog/furnitrail/furniture-showroom-walk-in-follow-up.html" data-cluster="furnitrail">
+            <span class="blog-card-cover"><img src="/assets/images/blog/furniture-showroom-walk-in-follow-up.svg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span>
+            <span class="blog-card-body">
+            <span class="blog-card-topic">FurniTrail</span>
+            <span class="blog-card-title">Why furniture showrooms lose walk-in buyers, and how to follow up</span>
+            <span class="blog-card-dek">What to capture at the door, what to send, and when.</span>
+            <span class="blog-card-meta">7 min read &middot; 19 Nov 2026<span class="blog-card-go" aria-hidden="true">Read &rarr;</span></span>
+            </span>
+          </a></div>
+            <p class="post-hww">How this article was researched and checked: <a href="/blog/how-we-write/">How we write</a>.</p>
+          </aside>
+          <!-- related:end -->
+        </article>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer-sec fx" data-shell="2"><div class="container"><div class="fx-top"><div class="fx-brand"><a href="/" class="brand-area" aria-label="Ideator Labs home"><svg class="brand-hex" viewBox="0 0 32 32" aria-hidden="true"><path class="bh-hex" d="M16 2.2 27.9 9.1v13.8L16 29.8 4.1 22.9V9.1z"/><path class="bh-net" d="M11 15.2 16 9.4l5 3.8z"/><rect class="bh-bar" x="9.5" y="17" width="3" height="6.4" rx="1.5"/><rect class="bh-bar" x="14.5" y="12.4" width="3" height="11" rx="1.5"/><rect class="bh-bar" x="19.5" y="15" width="3" height="8.4" rx="1.5"/><circle class="bh-node" cx="11" cy="15.2" r="1.5"/><circle class="bh-node bh-i" cx="16" cy="9.4" r="1.9"/><circle class="bh-node" cx="21" cy="13.2" r="1.5"/></svg><span>Ideator Labs</span></a><p>A studio for AI and data advisory, innovation and business intelligence. We build workflow products for sectors that still run on spreadsheets and WhatsApp.</p><div class="fx-social"><a href="https://github.com/ideatorlabs" target="_blank" rel="noopener" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a><a href="https://www.linkedin.com/company/ideator-labs" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a></div></div><div class="fx-cols"><div class="fx-col"><p class="fx-h">Products</p><ul><li><a href="/products/furnitrail/">FurniTrail</a></li><li><a href="/products/plumbline/">Plumbline</a></li><li><a href="/products/chairside/">Chairside</a></li><li><a href="/products/pollenrev/">PollenRev</a></li><li><a href="/products/docketbox/">Docketbox</a></li><li><a href="/products/profora/">Profora</a></li><li><a href="/products/carecadence/">CareCadence</a></li><li><a href="/products/cashtrail/">Cashtrail</a></li><li><a href="/products/taktline/">Taktline</a></li><li><a href="/products/freightproof/">FreightProof</a></li><li><a href="/products/">All products</a></li></ul></div><div class="fx-col"><p class="fx-h">Sectors</p><ul><li><a href="/industries/#furniture">Furniture showrooms</a></li><li><a href="/industries/#chains">QSR and café chains</a></li><li><a href="/industries/#salons">Salons and spas</a></li><li><a href="/industries/#retail">Sales teams and agencies</a></li><li><a href="/industries/#accounting">CA firms</a></li><li><a href="/industries/#healthcare">Clinics</a></li><li><a href="/industries/#finance">Lenders and credit teams</a></li><li><a href="/industries/#manufacturing">Manufacturing plants</a></li><li><a href="/industries/#logistics">Logistics and freight</a></li></ul></div><div class="fx-col"><p class="fx-h">Advisory</p><ul><li><a href="/solutions/">AI and data advisory</a></li><li><a href="/research/">Research</a></li><li><a href="/open-source/">Open source</a></li><li><a href="/open-source/#cortex">CORTEX</a></li><li><a href="/open-source/#yamcp">YAMCP</a></li></ul></div><div class="fx-col"><p class="fx-h">Resources</p><ul><li><a href="/blog/">Blog</a></li><li><a href="/blog/how-we-write/">How we write</a></li><li><a href="/blog/feed.xml">RSS feed</a></li><li><a href="/llms.txt">llms.txt</a></li></ul></div><div class="fx-col"><p class="fx-h">Company</p><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/contact/">Book a demo</a></li><li><a href="/security.html">Security</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/terms.html">Terms</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div></div></div><div class="footer-bottom-row"><div>&copy; 2026 Ideator Labs. Made in India.</div><div class="footer-legal-links"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/sitemap.xml">Sitemap</a></div></div></div></footer>
+
+  <!-- Search Modal -->
+  <div class="search-modal-backdrop" id="searchModalBackdrop" role="dialog" aria-modal="true" aria-label="Site Search">
+    <div class="search-modal">
+      <div class="search-input-box">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="search" id="globalSearchInput" placeholder="Search products, advisory, blog… (Esc to close)" aria-label="Search the site">
+      </div>
+      <div class="search-results-list" id="searchResultsList"></div>
+    </div>
+  </div>
+
+  <script src="/assets/js/main.js?v=20261229a"></script>
+  <script>
+    // Reading Progress Indicator
+    window.addEventListener('scroll', () => {
+      const bar = document.getElementById('readingProgress');
+      if (!bar) return;
+      const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = totalHeight > 0 ? (window.scrollY / totalHeight) * 100 : 0;
+      bar.style.width = Math.min(progress, 100) + '%';
+    }, { passive: true });
+  </script>
+</body>
+</html>

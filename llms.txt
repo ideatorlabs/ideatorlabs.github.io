@@ -40,6 +40,7 @@ Sectors we work in today, with the product made for each: retail (FurniTrail), Q
 - [CA and accounting firms](https://ideatorlabs.github.io/blog/ca-firms/): Where accounting practices lose hours to matching, re-typing and chasing, and how to win them back.
 - [D2C brands](https://ideatorlabs.github.io/blog/d2c/): The real margin on each order, after returns, shipping, fees and ads.
 - [Finance](https://ideatorlabs.github.io/blog/finance/): Documents, reports and follow-ups in lending, insurance and wealth, with one trusted set of numbers.
+- [Manufacturing](https://ideatorlabs.github.io/blog/manufacturing/): Seeing output, downtime and stock as they happen, so problems are caught the same day.
 - [Logistics and supply chain](https://ideatorlabs.github.io/blog/logistics/): Orders, stock and shipments in one view, with delays flagged before customers notice.
 - [FurniTrail](https://ideatorlabs.github.io/blog/furnitrail/): For furniture showroom owners: walk-in follow-up, quotations, deliveries and complaints, each tracked to a close.
 - [PollenRev](https://ideatorlabs.github.io/blog/pollenrev/): For small sales teams: finding the right leads, writing the first message and keeping every deal moving.
@@ -75,6 +76,7 @@ Sectors we work in today, with the product made for each: retail (FurniTrail), Q
 - [What is a lending service provider (LSP) under RBI’s digital lending rules?](https://ideatorlabs.github.io/blog/what-is-a-lending-service-provider-rbi.html): Who counts as an LSP, where the rules sit after RBI’s November 2025 consolidation, and what lenders and their partners have to get right, as of 25 December 2026.
 - [Furniture delivery damage and complaints: how a showroom closes them before they become a case](https://ideatorlabs.github.io/blog/furnitrail/furniture-delivery-damage-complaints.html): What the crew should record at delivery, what Indian consumer law lets a buyer claim, and a routine that closes each complaint with proof.
 - [How many businesses use their data to make decisions? What official surveys show](https://ideatorlabs.github.io/blog/how-many-businesses-use-their-data.html): Government surveys from the EU, the UK and India, side by side: who analyses their numbers, who only collects them, and where a small business should start.
+- [Which machine stop should a small plant fix first? A four-week routine](https://ideatorlabs.github.io/blog/which-machine-stop-to-fix-first.html): Four weeks of plain stop records, one ranking in rupees, one fix at a time. A routine for plants with a register and a spreadsheet.
 
 ## Company
 

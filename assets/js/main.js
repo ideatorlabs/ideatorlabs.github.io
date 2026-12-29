@@ -46,6 +46,7 @@
     { title: "CA and accounting firms articles", category: "Blog", url: "/blog/ca-firms/", desc: "Where accounting practices lose hours to matching, re-typing and chasing, and how to win them back." },
     { title: "D2C brands articles", category: "Blog", url: "/blog/d2c/", desc: "The real margin on each order, after returns, shipping, fees and ads." },
     { title: "Finance articles", category: "Blog", url: "/blog/finance/", desc: "Documents, reports and follow-ups in lending, insurance and wealth, with one trusted set of numbers." },
+    { title: "Manufacturing articles", category: "Blog", url: "/blog/manufacturing/", desc: "Seeing output, downtime and stock as they happen, so problems are caught the same day." },
     { title: "Logistics and supply chain articles", category: "Blog", url: "/blog/logistics/", desc: "Orders, stock and shipments in one view, with delays flagged before customers notice." },
     { title: "FurniTrail articles", category: "Blog", url: "/blog/furnitrail/", desc: "For furniture showroom owners: walk-in follow-up, quotations, deliveries and complaints, each tracked to a close." },
     { title: "PollenRev articles", category: "Blog", url: "/blog/pollenrev/", desc: "For small sales teams: finding the right leads, writing the first message and keeping every deal moving." },
@@ -81,6 +82,7 @@
     { title: "What is a lending service provider (LSP) under RBI\u2019s digital lending rules?", category: "Blog", url: "/blog/what-is-a-lending-service-provider-rbi.html", desc: "Who counts as an LSP, where the rules sit after RBI\u2019s November 2025 consolidation, and what lenders and their partners have to get right, as of 25 December 2026." },
     { title: "Furniture delivery damage and complaints: how a showroom closes them before they become a case", category: "Blog", url: "/blog/furnitrail/furniture-delivery-damage-complaints.html", desc: "What the crew should record at delivery, what Indian consumer law lets a buyer claim, and a routine that closes each complaint with proof." },
     { title: "How many businesses use their data to make decisions? What official surveys show", category: "Blog", url: "/blog/how-many-businesses-use-their-data.html", desc: "Government surveys from the EU, the UK and India, side by side: who analyses their numbers, who only collects them, and where a small business should start." },
+    { title: "Which machine stop should a small plant fix first? A four-week routine", category: "Blog", url: "/blog/which-machine-stop-to-fix-first.html", desc: "Four weeks of plain stop records, one ranking in rupees, one fix at a time. A routine for plants with a register and a spreadsheet." },
     // blog:end
     { title: "Ideator Labs home", category: "Home", url: "/", desc: "A studio for AI and data advisory, innovation and business intelligence." },
     { title: "How we work", category: "Home", url: "/#approach", desc: "Research, then a small working prototype, then a product for that sector." },
@@ -339,7 +341,8 @@
       });
     }, {
       root: null,
-      threshold: 0.12,
+      // 0, not a share of the element: a long article never has 12% of itself on a phone screen, so it stayed hidden
+      threshold: 0,
       rootMargin: '0px 0px -40px 0px'
     });
 
