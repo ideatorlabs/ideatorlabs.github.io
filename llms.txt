@@ -77,6 +77,7 @@ Sectors we work in today, with the product made for each: retail (FurniTrail), Q
 - [Furniture delivery damage and complaints: how a showroom closes them before they become a case](https://ideatorlabs.github.io/blog/furnitrail/furniture-delivery-damage-complaints.html): What the crew should record at delivery, what Indian consumer law lets a buyer claim, and a routine that closes each complaint with proof.
 - [How many businesses use their data to make decisions? What official surveys show](https://ideatorlabs.github.io/blog/how-many-businesses-use-their-data.html): Government surveys from the EU, the UK and India, side by side: who analyses their numbers, who only collects them, and where a small business should start.
 - [Which machine stop should a small plant fix first? A four-week routine](https://ideatorlabs.github.io/blog/which-machine-stop-to-fix-first.html): Four weeks of plain stop records, one ranking in rupees, one fix at a time. A routine for plants with a register and a spreadsheet.
+- [Reverse-charge self-invoices need an e-invoice number from 1 January 2027: who it hits and what to do](https://ideatorlabs.github.io/blog/e-invoice-rcm-self-invoices-2027.html): As of 30 December 2026: which purchases now need an Invoice Reference Number, who is covered, and what accounts teams and CA firms should set up this week.
 
 ## Company
 
