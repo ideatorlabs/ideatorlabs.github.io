@@ -4,8 +4,26 @@
   <link href="https://ideatorlabs.github.io/blog/"/>
   <link rel="self" href="https://ideatorlabs.github.io/blog/feed.xml"/>
   <id>https://ideatorlabs.github.io/blog/</id>
-  <updated>2026-12-30T00:00:00Z</updated>
+  <updated>2026-12-31T00:00:00Z</updated>
   <author><name>Ideator Labs</name></author>
+  <entry>
+    <title>Where QSR chains lose money between outlets</title>
+    <link href="https://ideatorlabs.github.io/blog/plumbline/qsr-chain-money-leaks-between-outlets.html"/>
+    <id>https://ideatorlabs.github.io/blog/plumbline/qsr-chain-money-leaks-between-outlets.html</id>
+    <published>2026-11-24T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>Four leaks that show up outlet by outlet, and a weekly routine to catch each one.</summary>
+    <category term="Plumbline"/>
+  </entry>
+  <entry>
+    <title>Outlet audit apps for Indian QSR chains compared, and when paper is enough</title>
+    <link href="https://ideatorlabs.github.io/blog/outlet-audit-apps-qsr-chains-india.html"/>
+    <id>https://ideatorlabs.github.io/blog/outlet-audit-apps-qsr-chains-india.html</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>What five apps say about photo proof, offline use, fixes and price on their own pages, and when a printed checklist does the job.</summary>
+    <category term="QSR and café chains"/>
+  </entry>
   <entry>
     <title>E-way bill numbers go to 14 digits from 1 January 2027: what shippers and transporters should check</title>
     <link href="https://ideatorlabs.github.io/blog/e-way-bill-14-digit-number-2027.html"/>
@@ -194,15 +212,6 @@
     <updated>2026-11-24T00:00:00Z</updated>
     <summary>Five places bills go wrong, how to check each one, and how to get overpayments back.</summary>
     <category term="FreightProof"/>
-  </entry>
-  <entry>
-    <title>Where QSR chains lose money between outlets</title>
-    <link href="https://ideatorlabs.github.io/blog/plumbline/qsr-chain-money-leaks-between-outlets.html"/>
-    <id>https://ideatorlabs.github.io/blog/plumbline/qsr-chain-money-leaks-between-outlets.html</id>
-    <published>2026-11-24T00:00:00Z</published>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <summary>Four leaks that show up outlet by outlet, and a weekly routine to catch each one.</summary>
-    <category term="Plumbline"/>
   </entry>
   <entry>
     <title>Find the SKUs, ads and COD pincodes that lose money</title>
